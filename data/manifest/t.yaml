@@ -66556,6 +66556,9 @@ Thymesia:
       - 1767174291
       - 2064196756
     lutris: thymesia
+    steamExtra:
+      - 2117330
+      - 2118360
   installDir:
     Thymesia: {}
   launch:

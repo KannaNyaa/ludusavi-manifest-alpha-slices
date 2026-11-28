@@ -10447,10 +10447,16 @@ Legoland:
     gog: true
     steam: true
   files:
-    "<winDocuments>/Semisoft/Legrand Legacy/**/*.gd":
+    "<winDocuments>/Semisoft/Legrand Legacy/Save */Save.gd":
+      tags:
+        - save
       when:
         - os: windows
-          store: steam
+    "<winDocuments>/Semisoft/Legrand Legacy/Setting/GameSetting.gd":
+      tags:
+        - config
+      when:
+        - os: windows
   gog:
     id: 1335936125
   installDir:

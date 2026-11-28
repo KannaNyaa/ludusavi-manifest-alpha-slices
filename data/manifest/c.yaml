@@ -36180,24 +36180,29 @@ Command & Conquer Remastered Collection:
     id: 2229850
 "Command & Conquer: Red Alert 3":
   cloud:
-    origin: true
     steam: true
   files:
-    "<home>/Saved Games/Red Alert 3":
+    "<home>/Saved Games/Red Alert 3/<storeUserId>":
       tags:
         - save
       when:
         - os: windows
+        - os: windows
+          store: steam
     "<winAppData>/Red Alert 3/Profiles/<storeUserId>":
       tags:
         - config
       when:
         - os: windows
+        - os: windows
+          store: steam
     "<winDocuments>/Red Alert 3/Profiles/<storeUserId>":
       tags:
         - save
       when:
         - os: windows
+        - os: windows
+          store: steam
   id:
     lutris: command-and-conquer-red-alert-3
   installDir:

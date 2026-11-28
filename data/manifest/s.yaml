@@ -13748,6 +13748,18 @@ Seals of the Bygone:
         - os: windows
   id:
     lutris: search-and-rescue-vietnam-med-evac
+Search and Rescue 2:
+  files:
+    "<base>/dat":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<base>/saves":
+      tags:
+        - save
+      when:
+        - os: windows
 Search and Rescue 3:
   files:
     "<base>/dat":
@@ -50384,7 +50396,7 @@ Sonic Rumble Party:
       when:
         - os: windows
   id:
-    lutris: sonic-rumble
+    lutris: sonic-rumble-party
   installDir:
     SonicRumble: {}
   launch:

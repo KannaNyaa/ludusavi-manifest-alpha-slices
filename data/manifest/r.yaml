@@ -29597,17 +29597,17 @@ Robinson Crusoe and the Cursed Pirates:
     id: 579820
 Roblox:
   files:
-    "<winLocalAppData>/Packages/ROBLOXCORPORATION.ROBLOX_55nm5eh3cm0pr/LocalState/GlobalBasicSettings_13.xml":
-      tags:
-        - config
-      when:
-        - os: windows
-          store: microsoft
     "<winLocalAppData>/Roblox/GlobalBasicSettings_13.xml":
       tags:
         - config
       when:
         - os: windows
+    "<winLocalAppData>/RobloxPCGDK/GlobalBasicSettings_13.xml":
+      tags:
+        - config
+      when:
+        - os: windows
+          store: microsoft
   id:
     lutris: roblox
 Robo Boop:
