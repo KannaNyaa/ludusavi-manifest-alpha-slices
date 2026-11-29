@@ -34239,6 +34239,8 @@ Pro Office Calculator:
   steam:
     id: 914430
 Pro Pinball Ultra:
+  id:
+    lutris: pro-pinball-ultra
   installDir:
     Pro Pinball Ultra: {}
   launch:
@@ -34267,12 +34269,18 @@ Pro Pinball Ultra:
 "Pro Pinball: Big Race USA":
   gog:
     id: 1207658735
+  id:
+    lutris: pro-pinball-big-race-usa
 "Pro Pinball: Fantastic Journey":
   gog:
     id: 1207658736
+  id:
+    lutris: pro-pinball-fantastic-journey
 "Pro Pinball: Timeshock!":
   gog:
     id: 1207658737
+  id:
+    lutris: pro-pinball-timeshock
 Pro Rally 2001:
   files:
     "<base>/Data/Save":

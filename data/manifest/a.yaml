@@ -51725,6 +51725,8 @@ Austin Cooper S Racing:
       when:
         - os: windows
 Austin Powers Pinball:
+  id:
+    lutris: austin-powers-pinball
   registry:
     HKEY_LOCAL_MACHINE/SOFTWARE/Wildfire Studios/Austin Powers Pinball:
       tags:
@@ -51736,6 +51738,20 @@ Austin Powers Pinball:
       tags:
         - save
 Australia Did It:
+  files:
+    "<home>/AppData/LocalLow/Team Australia/Australia did it/Saves/*.json":
+      when:
+        - store: steam
+    "<winLocalAppData>/Team Australia/Australia did it/Saves/*.json.bak":
+      when:
+        - store: steam
+  installDir:
+    Australia did it: {}
+  launch:
+    "<base>/Australia did it.exe":
+      - when:
+          - os: windows
+            store: steam
   steam:
     id: 2396130
 Australian Football Coach:

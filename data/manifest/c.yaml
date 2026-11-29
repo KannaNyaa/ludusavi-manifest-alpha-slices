@@ -36180,29 +36180,24 @@ Command & Conquer Remastered Collection:
     id: 2229850
 "Command & Conquer: Red Alert 3":
   cloud:
+    origin: true
     steam: true
   files:
-    "<home>/Saved Games/Red Alert 3/<storeUserId>":
+    "<home>/Saved Games/Red Alert 3":
       tags:
         - save
       when:
         - os: windows
-        - os: windows
-          store: steam
     "<winAppData>/Red Alert 3/Profiles/<storeUserId>":
       tags:
         - config
       when:
         - os: windows
-        - os: windows
-          store: steam
     "<winDocuments>/Red Alert 3/Profiles/<storeUserId>":
       tags:
         - save
       when:
         - os: windows
-        - os: windows
-          store: steam
   id:
     lutris: command-and-conquer-red-alert-3
   installDir:
@@ -43117,6 +43112,22 @@ Cosmic Sugar VR:
     Cosmic Sugar VR: {}
   steam:
     id: 559010
+Cosmic Supremacy:
+  files:
+    "<base>/data/saves":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<winLocalAppData>/CosmicSupremacyResurgence":
+      tags:
+        - save
+      when:
+        - os: windows
+  registry:
+    HKEY_CURRENT_USER/Software/CosmicSupremacy:
+      tags:
+        - config
 Cosmic Top Secret:
   cloud:
     steam: true

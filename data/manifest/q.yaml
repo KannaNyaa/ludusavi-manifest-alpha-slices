@@ -3346,6 +3346,28 @@ Quiet Godo:
             store: steam
   steam:
     id: 1455380
+Quiet Rehabilitation:
+  cloud:
+    steam: true
+  files:
+    "<base>/qr/save/*.*":
+      when:
+        - store: steam
+  installDir:
+    Quiet Rehabilitation: {}
+  launch:
+    "<base>/hl2.exe":
+      - arguments: "-steam -game qr"
+        when:
+          - os: windows
+            store: steam
+    "<base>/hl2.sh":
+      - arguments: "-steam -game qr"
+        when:
+          - os: linux
+            store: steam
+  steam:
+    id: 1420310
 Quiet Sleep:
   installDir:
     Quiet Sleep: {}

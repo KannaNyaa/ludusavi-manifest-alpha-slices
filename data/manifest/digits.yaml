@@ -7046,7 +7046,13 @@
         - save
       when:
         - os: windows
-    "<winLocalAppData>/Packages/HoodedHorse.9Kings_znaey1dw2bdpr/SystemAppData/wgs":
+    "<winLocalAppData>/Packages/HoodedHorse.9Kings_znaey1dw2bdpr/Settings":
+      tags:
+        - config
+      when:
+        - os: windows
+          store: microsoft
+    "<winLocalAppData>/Packages/HoodedHorse.9Kings_znaey1dw2bdpr/SystemAppData/wgs/<storeUserId>":
       tags:
         - save
       when:

@@ -37747,6 +37747,18 @@ Ruine:
             store: steam
   steam:
     id: 1276790
+Ruined Nurse:
+  cloud:
+    steam: true
+  installDir:
+    Ruined Nurse: {}
+  launch:
+    "<base>/RuinedNurse.exe":
+      - when:
+          - os: windows
+            store: steam
+  steam:
+    id: 2785280
 Ruiner:
   cloud:
     epic: true

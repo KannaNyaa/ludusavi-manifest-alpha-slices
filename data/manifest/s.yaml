@@ -73314,6 +73314,7 @@ Starship Troopers - Terran Command:
       when:
         - os: windows
   id:
+    lutris: starship-troopers-extermination
     steamExtra:
       - 3205210
       - 3205220
@@ -73358,6 +73359,7 @@ Starship Troopers - Terran Command:
       - 1418607390
       - 1649592488
       - 1762634820
+    lutris: starship-troopers-terran-command
     steamExtra:
       - 1753940
       - 2139990
@@ -73393,6 +73395,8 @@ Starship Troopers - Terran Command:
         - os: windows
   gog:
     id: 1766747976
+  id:
+    lutris: starship-troopers-ultimate-bug-war
   installDir:
     StarshipTroopers_UltimateBugWar: {}
   launch:
@@ -95068,6 +95072,11 @@ Supercharged Robot VULKAISER:
             store: steam
   steam:
     id: 349680
+Supercross Kings:
+  registry:
+    HKEY_CURRENT_USER/SOFTWARE/The Dawn Interactive/Supercross Kings/1.00:
+      tags:
+        - config
 Superdimension Neptune VS Sega Hard Girls:
   cloud:
     steam: true

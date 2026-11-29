@@ -20167,6 +20167,10 @@ Flashback 2:
     "<base>/FB2.exe":
       - when:
           - store: steam
+  registry:
+    HKEY_CURRENT_USER/Software/Microids/Flashback 2:
+      tags:
+        - config
   steam:
     id: 2008420
 Flashing Lights - Police Fire EMS:
