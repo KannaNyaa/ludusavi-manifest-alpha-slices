@@ -1640,6 +1640,8 @@ SHATTER (2019):
   steam:
     id: 1181340
 SHE (Seraphim Helix Experiment):
+  alias: "SHE: Seraphim Helix Experiment"
+"SHE: Seraphim Helix Experiment":
   steam:
     id: 4686060
 SHEEP SLING:
@@ -32709,6 +32711,11 @@ Silkbulb test:
     lutris: silkbulb-test
   steam:
     id: 2468250
+Silkolene Honda Motocross GP:
+  registry:
+    HKEY_CURRENT_USER/SOFTWARE/The Dawn Interactive/Sikolene Honda Motocross GP/1.00:
+      tags:
+        - config
 Silly Polly Beast:
   cloud:
     steam: true

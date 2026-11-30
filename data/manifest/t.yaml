@@ -31431,13 +31431,15 @@ The Golf Club VR:
     The Golf Club VR: {}
   steam:
     id: 489600
-"The Golf Pro 2: Wentworth Edition":
+The Golf Pro 2:
   files:
     "<base>/saved":
       tags:
         - save
       when:
         - os: windows
+"The Golf Pro 2: Wentworth Edition":
+  alias: The Golf Pro 2
 The Good Life:
   installDir:
     The Good Life: {}

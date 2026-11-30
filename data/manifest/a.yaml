@@ -30612,12 +30612,6 @@ Ancestors Legacy:
       - 1470650389
   installDir:
     Ancestors The Humankind Odyssey: {}
-  launch:
-    "<base>/Ancestors/Binaries/Win64/Ancestors-Win64-Shipping.exe":
-      - when:
-          - bit: 64
-            os: windows
-            store: steam
   steam:
     id: 536270
 Ancestory:

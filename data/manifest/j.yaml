@@ -4660,6 +4660,12 @@ Joggernauts:
   cloud:
     steam: true
   files:
+    "<winLocalAppData>/Packages/FocusHomeInteractiveSA.BloodRunner_4hny5m903y3g0/SystemAppData/wgs/<storeUserId>":
+      tags:
+        - save
+      when:
+        - os: windows
+          store: microsoft
     "<winLocalAppData>/Saber/Toxic Commando/storage/EOS/user/<storeUserId>/Main/config":
       tags:
         - save

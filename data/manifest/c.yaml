@@ -3454,6 +3454,7 @@ Call of Duty Black Ops Cold War:
       when:
         - store: steam
   id:
+    lutris: call-of-duty-modern-warfare-remastered
     steamExtra:
       - 393100
   installDir:
@@ -55892,6 +55893,8 @@ Cue Club:
       when:
         - os: windows
 Cue Club 2:
+  id:
+    lutris: cue-club-2
   installDir:
     Cue Club 2: {}
   launch:

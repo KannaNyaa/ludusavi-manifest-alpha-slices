@@ -19836,6 +19836,8 @@ Restaurant Empire II:
         - os: windows
   gog:
     id: 1489865307
+  id:
+    lutris: restaurant-empire-ii
   installDir:
     Restaurant Empire 2: {}
   launch:
