@@ -9672,6 +9672,8 @@ Marathon:
         - config
       when:
         - os: windows
+  id:
+    lutris: marathon
   installDir:
     Classic Marathon: {}
   launch:
@@ -9737,6 +9739,8 @@ Marathon (2026):
         - config
       when:
         - os: windows
+  id:
+    lutris: marathon-2-durandal
   installDir:
     Classic Marathon 2: {}
   launch:
@@ -9777,6 +9781,8 @@ Marathon Infinity:
         - config
       when:
         - os: windows
+  id:
+    lutris: marathon-infinity
   installDir:
     Classic Marathon Infinity: {}
   launch:

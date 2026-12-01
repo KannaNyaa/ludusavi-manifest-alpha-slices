@@ -3985,6 +3985,35 @@ Take the Dream IX:
             store: steam
   steam:
     id: 428870
+Take-Out Weight Curling 2:
+  files:
+    "<base>/Data/*.sav":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<base>/Data/options.twc":
+      tags:
+        - config
+      when:
+        - os: windows
+Take-out Weight Curling:
+  files:
+    "<base>/Data/*.sav":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<base>/Data/index.twc":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<base>/Data/options.twc":
+      tags:
+        - config
+      when:
+        - os: windows
 "Takedown: Red Sabre":
   files:
     "<winDocuments>/My Games/UnrealEngine3/TakedownGame/Config":

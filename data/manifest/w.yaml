@@ -5761,6 +5761,13 @@ Warhalla:
   id:
     steamExtra:
       - 4759250
+  installDir:
+    DawnOfWar4: {}
+  launch:
+    "<base>/DawnOfWar4/DawnOfWar4.exe":
+      - when:
+          - os: windows
+            store: steam
   steam:
     id: 2272360
 "Warhammer 40,000: Dawn of War: Dark Crusade":

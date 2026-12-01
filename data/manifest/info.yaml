@@ -1,7 +1,7 @@
 # Ludusavi manifest shard index - generated file, do not edit.
 # https://github.com/mtkennerly/ludusavi-manifest for the source data.
 formatVersion: 1
-generatedAt: "2026-11-30T13:50:55Z"
+generatedAt: "2026-12-01T05:50:13Z"
 generator: "ludusavi-manifest-shards"
 
 source:
@@ -9,28 +9,28 @@ source:
   ref: "master"
   file: "data/manifest.yaml"
   url: "https://raw.githubusercontent.com/mtkennerly/ludusavi-manifest/master/data/manifest.yaml"
-  etag: "\"76f415afd22c5af5f25d7e69ffce2b6c37dfc582b009fd61cc30f5fb7ef0d02c\""
+  etag: "\"46091c51f07034c71d9d86cbec544d8c09bb1b812325147d3b7aff5d359e3d6c\""
   lastModified: ""
-  sha256: "f6dcfcfb38cb01e15e30170d6cf15964b45a2b4d17f8de5ae7d29eaf0bef9fcb"
-  sizeBytes: 17824221
-  lines: 887869
+  sha256: "bb6cc41b53b9dffbb701c455c9061cdef854a5e3c9ada543e8ecf2ae3333d2e9"
+  sizeBytes: 17825851
+  lines: 887955
 
 manifest:
-  games: 53597
+  games: 53602
   shards: 29
   files: 30
-  bytes: 17824333
-  withSaveTag: 13683
+  bytes: 17825963
+  withSaveTag: 13686
   sections:
     alias: 1136
-    cloud: 15793
-    files: 22661
-    gog: 5628
-    id: 10348
-    installDir: 44038
-    launch: 39771
+    cloud: 15795
+    files: 22664
+    gog: 5629
+    id: 10352
+    installDir: 44041
+    launch: 39774
     registry: 2865
-    steam: 49406
+    steam: 49409
 
 sharding:
   rule: "first-character"
@@ -146,8 +146,8 @@ shards:
     key: "M"
     group: "letter"
     games: 3190
-    bytes: 1029948
-    sha256: "d12aae68c5c39f9816d0a6ce236da9ec5652b9047fa767b6aa922022bc72c6c9"
+    bytes: 1030049
+    sha256: "e37a3789784bc1f8fb7a29986f6875022592d1a21515d30a8a6dc4bedf23ec20"
     first: "M Mania"
     last: "Möbius Front '83"
   - path: "n.yaml"
@@ -169,17 +169,17 @@ shards:
   - path: "p.yaml"
     key: "P"
     group: "letter"
-    games: 2682
-    bytes: 866552
-    sha256: "cb530d52f28114e7dbb4a331e80cfe22d0ed679eeee754e6960caa4bb4689968"
+    games: 2683
+    bytes: 867123
+    sha256: "036170717f04f7e696c9f9559a4fda67f6fbbbaf6e5b25c311b88408356ee90e"
     first: "P-3 Biotic"
     last: "Pył"
   - path: "q.yaml"
     key: "Q"
     group: "letter"
-    games: 204
-    bytes: 73051
-    sha256: "dd7bdb5c0deeacff3cc1e17d406e237a2525d07dd750d638e28353307b2feadc"
+    games: 205
+    bytes: 73097
+    sha256: "45ca144388ef0380f3a722ada32c0db8b3a64c24bac7a8ee14d652fc60077159"
     first: "Q"
     last: "Qybe"
   - path: "r.yaml"
@@ -209,9 +209,9 @@ shards:
   - path: "t.yaml"
     key: "T"
     group: "letter"
-    games: 5552
-    bytes: 1952662
-    sha256: "ef00f9c4328e4509acaf0a91e12e320ccfa7ed05bded0089e4fd33a58db82980"
+    games: 5554
+    bytes: 1953184
+    sha256: "7deef6936971d409067532a0f73e968fe88ef836ce9d643260693b37bbc46809"
     first: "T Simulator"
     last: "Tzompantli"
   - path: "u.yaml"
@@ -233,17 +233,17 @@ shards:
   - path: "v.yaml"
     key: "V"
     group: "letter"
-    games: 938
-    bytes: 262412
-    sha256: "03d2860f1b42319db27d569dfc162a8847d621bca4d6dedf3928dd6714b93752"
+    games: 939
+    bytes: 262656
+    sha256: "91c23dbba655d5a76b396fb95de9c1521e46b5706e043b38fcc8f80af1547208"
     first: "V"
     last: "Vzerthos: The Heir of Thunder"
   - path: "w.yaml"
     key: "W"
     group: "letter"
     games: 1719
-    bytes: 593013
-    sha256: "298a353ab07a115915e6f335979cb3e545b41ffd07e92f48b9f9a462e504487d"
+    bytes: 593159
+    sha256: "55734f1f2028f9bc7b204b111875c47f2d523971228b1ebd963337a26aa6db56"
     first: "W. T. B."
     last: "Włatcy móch: Wrzód na dópie"
   - path: "x.yaml"

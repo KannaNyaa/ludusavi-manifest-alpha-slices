@@ -1106,6 +1106,9 @@ Quadrilateral Cowboy:
             store: steam
   steam:
     id: 240440
+Quadrillion Carrots:
+  steam:
+    id: 5152560
 Quake:
   cloud:
     steam: true

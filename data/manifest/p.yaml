@@ -10221,6 +10221,35 @@ Pendula Swing Episode 1 - Tired and Retired:
 Pengame:
   steam:
     id: 494240
+Penguin Colony:
+  cloud:
+    steam: true
+  files:
+    "<home>/AppData/LocalLow/ORIGAME DIGITAL/Penguin Colony":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<home>/AppData/LocalLow/ORIGAME DIGITAL/Penguin Colony/PenguinColonySettings.es3":
+      tags:
+        - config
+      when:
+        - os: windows
+  gog:
+    id: 1793716431
+  id:
+    steamExtra:
+      - 5252670
+      - 5289930
+  installDir:
+    PenguinColony: {}
+  launch:
+    "<base>/Penguin Colony.exe":
+      - when:
+          - os: windows
+            store: steam
+  steam:
+    id: 3695930
 Penguin Kelvin:
   files:
     "<base>/current.sav":

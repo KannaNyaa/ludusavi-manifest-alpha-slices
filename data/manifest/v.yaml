@@ -2784,6 +2784,18 @@ Valortha:
             store: steam
   steam:
     id: 785850
+"Valthirian Arc: Hero School Story 2":
+  cloud:
+    steam: true
+  installDir:
+    Valthirian Arc Hero School Story 2: {}
+  launch:
+    "<base>/VAHSS4.exe":
+      - when:
+          - os: windows
+            store: steam
+  steam:
+    id: 1453640
 Valzar:
   cloud:
     steam: true
