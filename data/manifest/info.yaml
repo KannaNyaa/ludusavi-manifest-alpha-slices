@@ -1,7 +1,7 @@
 # Ludusavi manifest shard index - generated file, do not edit.
 # https://github.com/mtkennerly/ludusavi-manifest for the source data.
 formatVersion: 1
-generatedAt: "2026-12-01T05:50:13Z"
+generatedAt: "2026-12-02T06:59:13Z"
 generator: "ludusavi-manifest-shards"
 
 source:
@@ -9,26 +9,26 @@ source:
   ref: "master"
   file: "data/manifest.yaml"
   url: "https://raw.githubusercontent.com/mtkennerly/ludusavi-manifest/master/data/manifest.yaml"
-  etag: "\"46091c51f07034c71d9d86cbec544d8c09bb1b812325147d3b7aff5d359e3d6c\""
+  etag: "\"2e05b850b013ee519b617d58d25aca825663de1e5fa9cea4fcbb2e4f68029668\""
   lastModified: ""
-  sha256: "bb6cc41b53b9dffbb701c455c9061cdef854a5e3c9ada543e8ecf2ae3333d2e9"
-  sizeBytes: 17825851
-  lines: 887955
+  sha256: "d7ebe31d1edfd215854a60eab24772efd265ed06f4516d27a7be1cf275eec450"
+  sizeBytes: 17826970
+  lines: 888005
 
 manifest:
   games: 53602
   shards: 29
   files: 30
-  bytes: 17825963
-  withSaveTag: 13686
+  bytes: 17827082
+  withSaveTag: 13687
   sections:
     alias: 1136
     cloud: 15795
-    files: 22664
+    files: 22666
     gog: 5629
-    id: 10352
-    installDir: 44041
-    launch: 39774
+    id: 10355
+    installDir: 44043
+    launch: 39776
     registry: 2865
     steam: 49409
 
@@ -90,8 +90,8 @@ shards:
     key: "F"
     group: "letter"
     games: 2259
-    bytes: 764106
-    sha256: "c006f59350c939414c0d137f32275a187ba18dc43024438fcce5379b984f899b"
+    bytes: 764255
+    sha256: "120997769db064a0dd788854b3c1a7e6c29f256893d6bef9b53aa3a96dc57604"
     first: "F-1 Drive"
     last: "Fürst Marigor und die Tobis"
   - path: "g.yaml"
@@ -146,8 +146,8 @@ shards:
     key: "M"
     group: "letter"
     games: 3190
-    bytes: 1030049
-    sha256: "e37a3789784bc1f8fb7a29986f6875022592d1a21515d30a8a6dc4bedf23ec20"
+    bytes: 1030085
+    sha256: "65190407c9fbd4ca446faf9677631464578e324d5f71e675f4b16da8f785bfd7"
     first: "M Mania"
     last: "Möbius Front '83"
   - path: "n.yaml"
@@ -194,8 +194,8 @@ shards:
     key: "S"
     group: "letter"
     games: 5948
-    bytes: 2063607
-    sha256: "14ffab009c516a1422e478051b7dabdb4f6bee9dd8a72393767a5cda7c75e95a"
+    bytes: 2063757
+    sha256: "4bed884901787213457faf09c7f885b2b441af32a00964a93e2268982bd87b3f"
     first: "S-COPTER: Trials of Quick Fingers and Logic"
     last: "Söldner: Secret Wars Remastered"
   - path: "symbols.yaml"
@@ -210,8 +210,8 @@ shards:
     key: "T"
     group: "letter"
     games: 5554
-    bytes: 1953184
-    sha256: "7deef6936971d409067532a0f73e968fe88ef836ce9d643260693b37bbc46809"
+    bytes: 1953232
+    sha256: "f710254186d146e909c3b04f04c13d7087843f440f850354f137f29d810cf42d"
     first: "T Simulator"
     last: "Tzompantli"
   - path: "u.yaml"
@@ -242,8 +242,8 @@ shards:
     key: "W"
     group: "letter"
     games: 1719
-    bytes: 593159
-    sha256: "55734f1f2028f9bc7b204b111875c47f2d523971228b1ebd963337a26aa6db56"
+    bytes: 593895
+    sha256: "884e04111b03eb117b3e05663b02fc2d72ef18db0abe95d387e8552f73ef3d51"
     first: "W. T. B."
     last: "Włatcy móch: Wrzód na dópie"
   - path: "x.yaml"

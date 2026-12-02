@@ -71438,6 +71438,8 @@ Titanic VR:
           store: steam
   gog:
     id: 1792718486
+  id:
+    lutris: titanic-adventure-out-of-time
   installDir:
     Titanic - Adventure Out Of Time: {}
   steam:

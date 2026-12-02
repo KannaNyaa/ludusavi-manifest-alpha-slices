@@ -62687,6 +62687,12 @@ Spirited Drive:
         - save
       when:
         - os: windows
+    "<xdgData>/Spirited Drive":
+      tags:
+        - config
+        - save
+      when:
+        - os: linux
 Spirited Heart Deluxe:
   cloud:
     steam: true
@@ -75347,17 +75353,17 @@ SteamWorld Dig 2:
         - save
       when:
         - os: mac
-    "<winDocuments>/My Games/SteamWorld Dig 2/*.cfg":
+    "<winDocuments>/My Games/SteamWorld Dig 2/<storeUserId>/*.cfg":
       tags:
         - config
       when:
         - os: windows
-    "<winDocuments>/My Games/SteamWorld Dig 2/*.dat":
+    "<winDocuments>/My Games/SteamWorld Dig 2/<storeUserId>/*.dat":
       tags:
         - save
       when:
         - os: windows
-    "<winDocuments>/My Games/SteamWorld Dig 2/*.xml":
+    "<winDocuments>/My Games/SteamWorld Dig 2/<storeUserId>/*.xml":
       tags:
         - config
       when:

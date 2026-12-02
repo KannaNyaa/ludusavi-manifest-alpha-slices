@@ -5758,6 +5758,27 @@ Warhalla:
   steam:
     id: 285190
 "Warhammer 40,000: Dawn of War IV":
+  files:
+    "<winDocuments>/DawnOfWar4/Savegames":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<winDocuments>/DawnOfWar4/Schemes":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<winDocuments>/DawnOfWar4/UserProfile.bytes":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<winDocuments>/DawnOfWar4/game_settings.json":
+      tags:
+        - config
+      when:
+        - os: windows
   id:
     steamExtra:
       - 4759250
@@ -20904,6 +20925,19 @@ Winx Club:
       when:
         - os: windows
 "Winx Club: Moonlight Quest":
+  files:
+    "<home>/AppData/LocalLow/Balio Studio SRL/Winx Club - Moonlight Quest/*_steam.sav":
+      when:
+        - store: steam
+  id:
+    steamExtra:
+      - 5534070
+  installDir:
+    Winx Club - Moonlight Quest: {}
+  launch:
+    "<base>/WCMQ.exe":
+      - when:
+          - store: steam
   steam:
     id: 5189950
 Wipe Out VR:

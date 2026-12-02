@@ -44171,6 +44171,8 @@ MudRunner:
   steam:
     id: 675010
 "Mudang: Two Hearts":
+  id:
+    lutris: mudang-two-hearts
   steam:
     id: 2889030
 Mudborne:

@@ -11821,6 +11821,12 @@ Fearwoods:
     lutris: fearwoods
     steamExtra:
       - 4025550
+  installDir:
+    Fearwoods: {}
+  launch:
+    "<base>/Fearwoods/Binaries/Win64/Fearwoods-Win64-Shipping.exe":
+      - when:
+          - store: steam
   steam:
     id: 3296990
 "Feast Your Eyes: Little Marshmallow":
