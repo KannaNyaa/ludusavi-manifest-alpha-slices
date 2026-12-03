@@ -498,6 +498,18 @@ PCSX2:
         - save
       when:
         - os: linux
+PDC World Championship Darts:
+  files:
+    "<base>/Configure":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<base>/game.ini":
+      tags:
+        - config
+      when:
+        - os: windows
 PEG:
   cloud:
     steam: true
@@ -12744,6 +12756,11 @@ Peter World:
             store: steam
   steam:
     id: 730460
+Petit Planet:
+  registry:
+    HKEY_CURRENT_USER/Software/miHoYo/PetitPlanet:
+      tags:
+        - config
 Petoons Party:
   cloud:
     steam: true

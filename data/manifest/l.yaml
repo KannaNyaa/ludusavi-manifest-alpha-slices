@@ -15645,6 +15645,27 @@ Lil Tanks:
             store: steam
   steam:
     id: 658450
+"Lil' Guardsman":
+  cloud:
+    steam: true
+  installDir:
+    "Lil' Guardsman": {}
+  launch:
+    "<base>/LilGuardsman.app":
+      - when:
+          - os: mac
+            store: steam
+    "<base>/LilGuardsman.exe":
+      - when:
+          - bit: 64
+            os: windows
+            store: steam
+  registry:
+    HKEY_CURRENT_USER/Software/Hilltop Games/LilGuardsman:
+      tags:
+        - config
+  steam:
+    id: 1924360
 "Lil' Sherman":
   installDir:
     "lil' Sherman": {}

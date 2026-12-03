@@ -11664,8 +11664,41 @@ Hela:
 "Hela: Of Mice & Magic":
   cloud:
     steam: true
+  files:
+    "<winLocalAppData>/Hela/Saved/Config/WinGDK":
+      tags:
+        - config
+      when:
+        - os: windows
+          store: microsoft
+    "<winLocalAppData>/Hela/Saved/Config/Windows":
+      tags:
+        - config
+      when:
+        - os: windows
+          store: steam
+    "<winLocalAppData>/Hela/Saved/SaveGames":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<winLocalAppData>/Packages/My.comNetherlands.Hela_s4dj5qbx037em/SystemAppData/wgs":
+      tags:
+        - save
+      when:
+        - os: windows
+          store: microsoft
   id:
     lutris: hela-of-mice-and-magic
+  installDir:
+    Hela: {}
+  launch:
+    "<base>/Hela.exe":
+      - arguments: "-epicdeploymentid=5036f6e8a63f4f3383c3e3e22b32ce71 -epicsandboxid=594da186bb284333bf24478a4af5caa1"
+        when:
+          - bit: 64
+            os: windows
+            store: steam
   steam:
     id: 3161310
 Heldric - The legend of the shoemaker:

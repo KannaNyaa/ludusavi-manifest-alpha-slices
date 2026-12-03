@@ -32176,6 +32176,29 @@ Blooming Nightshade:
             store: steam
   steam:
     id: 1148400
+"Bloomtown: A Different Story":
+  cloud:
+    steam: true
+  files:
+    "<home>/AppData/LocalLow/Different Sense/Bloomtown a Different Story":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<home>/AppData/LocalLow/Different Sense/Bloomtown a Different Story/settings.dat":
+      tags:
+        - config
+      when:
+        - os: windows
+  installDir:
+    Bloomtown: {}
+  launch:
+    "<base>/Bloomtown a Different Story.exe":
+      - when:
+          - os: windows
+            store: steam
+  steam:
+    id: 2445990
 Bloons Adventure Time TD:
   files:
     "<root>/userdata/<storeUserId>/979060":
@@ -45981,6 +46004,31 @@ Budget Cuts:
     Budget Cuts 2 Mission Insolvency: {}
   steam:
     id: 1092430
+"Budgie's Bug Shop":
+  cloud:
+    steam: true
+  files:
+    "<home>/AppData/LocalLow/Moon Lagoon/Budgie's Bug Shop":
+      tags:
+        - config
+        - save
+      when:
+        - os: windows
+  id:
+    lutris: budgies-bug-shop
+  installDir:
+    "Budgie's Bug Shop": {}
+  launch:
+    "<base>/Budgie's Bug Shop.app":
+      - when:
+          - os: mac
+            store: steam
+    "<base>/Budgie's Bug Shop.exe":
+      - when:
+          - os: windows
+            store: steam
+  steam:
+    id: 4279120
 "Budo War Girl: Maid of Desire":
   installDir:
     maid of desire: {}

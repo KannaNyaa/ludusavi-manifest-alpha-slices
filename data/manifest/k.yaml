@@ -5849,6 +5849,118 @@ Killbox:
             store: steam
   steam:
     id: 652480
+Killdozer Simulator:
+  cloud:
+    steam: true
+  files:
+    "<winAppData>/KILLDOZER SIMULATOR/*.cfg*":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<winAppData>/KILLDOZER SIMULATOR/camera.cfg*":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<winAppData>/KILLDOZER SIMULATOR/daily":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<winAppData>/KILLDOZER SIMULATOR/environment.cfg*":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<winAppData>/KILLDOZER SIMULATOR/history":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<winAppData>/KILLDOZER SIMULATOR/map.cfg*":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<winAppData>/KILLDOZER SIMULATOR/replays":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<winAppData>/KILLDOZER SIMULATOR/sandbox":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<winAppData>/KILLDOZER SIMULATOR/settings.cfg*":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<xdgData>/KILLDOZER SIMULATOR/*.cfg*":
+      tags:
+        - save
+      when:
+        - os: linux
+    "<xdgData>/KILLDOZER SIMULATOR/camera.cfg*":
+      tags:
+        - config
+      when:
+        - os: linux
+    "<xdgData>/KILLDOZER SIMULATOR/daily":
+      tags:
+        - save
+      when:
+        - os: linux
+    "<xdgData>/KILLDOZER SIMULATOR/environment.cfg*":
+      tags:
+        - config
+      when:
+        - os: linux
+    "<xdgData>/KILLDOZER SIMULATOR/history":
+      tags:
+        - save
+      when:
+        - os: linux
+    "<xdgData>/KILLDOZER SIMULATOR/map.cfg*":
+      tags:
+        - config
+      when:
+        - os: linux
+    "<xdgData>/KILLDOZER SIMULATOR/replays":
+      tags:
+        - save
+      when:
+        - os: linux
+    "<xdgData>/KILLDOZER SIMULATOR/sandbox":
+      tags:
+        - save
+      when:
+        - os: linux
+    "<xdgData>/KILLDOZER SIMULATOR/settings.cfg*":
+      tags:
+        - config
+      when:
+        - os: linux
+  id:
+    steamExtra:
+      - 5421980
+  installDir:
+    KILLDOZER SIMULATOR: {}
+  launch:
+    "<base>/killdozer_simulator.exe":
+      - when:
+          - bit: 64
+            os: windows
+            store: steam
+    "<base>/killdozer_simulator.sh":
+      - when:
+          - bit: 64
+            os: linux
+            store: steam
+  steam:
+    id: 2849750
 Killer Backflip 5:
   steam:
     id: 831480

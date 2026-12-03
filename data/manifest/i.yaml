@@ -1219,6 +1219,11 @@ I Was a Teenage Exocolonist:
         - save
       when:
         - os: windows
+    "<winDocuments>/Exocolonist/Settings.json":
+      tags:
+        - config
+      when:
+        - os: windows
   gog:
     id: 1972250716
   id:

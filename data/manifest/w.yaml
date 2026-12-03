@@ -1954,6 +1954,15 @@ Wally and the FANTASTIC PREDATORS:
         - config
       when:
         - os: windows
+Waltz and Jam:
+  id:
+    lutris: waltz-and-jam
+    steamExtra:
+      - 2943400
+      - 5521250
+      - 5521610
+  steam:
+    id: 2686570
 Waltz of the Wizard:
   alias: Waltz of the Wizard (Legacy demo)
 Waltz of the Wizard (Legacy demo):

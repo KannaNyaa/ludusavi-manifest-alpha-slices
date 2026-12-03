@@ -47776,17 +47776,16 @@ Dreams in the Witch House:
     gog: true
     steam: true
   files:
-    "<home>/.local/share/ags/Dreams in the Witch House":
-      when:
-        - os: linux
-          store: steam
-    "<home>/Library/Application Support/Dreams in the Witch House":
-      when:
-        - os: mac
-          store: steam
     "<home>/Saved Games/Dreams in the Witch House":
+      tags:
+        - config
       when:
-        - store: steam
+        - os: windows
+    "<home>/Saved Games/Dreams in the Witch House/agssave.*":
+      tags:
+        - save
+      when:
+        - os: windows
   gog:
     id: 1123332294
   id:

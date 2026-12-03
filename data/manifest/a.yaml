@@ -22033,6 +22033,28 @@ Ale & Tale Tavern:
           - store: steam
   steam:
     id: 2683150
+Ale Abbey:
+  cloud:
+    steam: true
+  files:
+    "<home>/AppData/LocalLow/HammerAndRavens/AleAbbey":
+      tags:
+        - save
+      when:
+        - os: windows
+  installDir:
+    Ale Abbey: {}
+  launch:
+    "<base>/AleAbbey.exe":
+      - when:
+          - os: windows
+            store: steam
+  registry:
+    HKEY_CURRENT_USER/Software/HammerAndRavens/AleAbbey:
+      tags:
+        - config
+  steam:
+    id: 2789460
 Alea:
   installDir:
     Alea: {}
@@ -39690,6 +39712,28 @@ Arclight Cascade:
             store: steam
   steam:
     id: 391210
+Arco:
+  cloud:
+    steam: true
+  files:
+    "<winAppData>/arco/save":
+      tags:
+        - save
+      when:
+        - os: windows
+  installDir:
+    Arco: {}
+  launch:
+    "<base>/Arco.app":
+      - when:
+          - os: mac
+            store: steam
+    "<base>/arco.exe":
+      - when:
+          - os: windows
+            store: steam
+  steam:
+    id: 2366970
 Arcomage:
   files:
     "<base>/Data/Arcomage":

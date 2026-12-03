@@ -29202,6 +29202,11 @@ Roadwarden:
         - save
       when:
         - os: windows
+    "<winAppData>/RenPy/Roadwarden-Saves/persistent":
+      tags:
+        - config
+      when:
+        - os: windows
   gog:
     id: 1763268053
   id:

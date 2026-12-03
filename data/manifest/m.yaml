@@ -28646,6 +28646,24 @@ Mindball Play:
             store: steam
   steam:
     id: 446850
+Mindcop:
+  cloud:
+    steam: true
+  files:
+    "<winAppData>/Mindcop2_3/mc_save.dat":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<winAppData>/Mindcop2_3/mc_settings.dat":
+      tags:
+        - config
+      when:
+        - os: windows
+  installDir:
+    Mindcop: {}
+  steam:
+    id: 1517180
 Mindless Running:
   installDir:
     Mindless Running: {}
