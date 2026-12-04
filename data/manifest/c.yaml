@@ -28055,6 +28055,21 @@ Click & Click:
   steam:
     id: 1085380
 Click Bait:
+  installDir:
+    Click Bait: {}
+  launch:
+    "<base>/click-bait":
+      - when:
+          - os: linux
+            store: steam
+    "<base>/click-bait.app/Contents/MacOS/click-bait":
+      - when:
+          - os: mac
+            store: steam
+    "<base>/click-bait.exe":
+      - when:
+          - os: windows
+            store: steam
   steam:
     id: 5071780
 Click Commander:
@@ -50497,6 +50512,11 @@ Crongdor the Barbarian:
     id: 1546068368
   id:
     lutris: cronos-the-new-dawn
+    steamExtra:
+      - 3748510
+      - 3748540
+      - 3870690
+      - 4768180
   installDir:
     Cronos. The New Dawn: {}
   launch:

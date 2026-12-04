@@ -32521,6 +32521,12 @@ Hunger:
 Hunger (2026):
   cloud:
     epic: true
+  installDir:
+    Hunger: {}
+  launch:
+    "<base>/Hunger.exe":
+      - when:
+          - store: steam
   steam:
     id: 1752080
 Hunger Apartment:

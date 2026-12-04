@@ -1107,6 +1107,60 @@ Quadrilateral Cowboy:
   steam:
     id: 240440
 Quadrillion Carrots:
+  files:
+    "<home>/.config/unity3d/OWN IT SOLUTIONS/Quadrillion Carrots/Game/Global.ns.json":
+      when:
+        - os: linux
+          store: steam
+    "<home>/.config/unity3d/OWN IT SOLUTIONS/Quadrillion Carrots/Game/NewGamePlus.bin":
+      when:
+        - os: linux
+          store: steam
+    "<home>/.config/unity3d/OWN IT SOLUTIONS/Quadrillion Carrots/Game/World.bin":
+      when:
+        - os: linux
+          store: steam
+    "<home>/.config/unity3d/OWN IT SOLUTIONS/Quadrillion Carrots/Platform/Global.ns.json":
+      when:
+        - os: linux
+          store: steam
+    "<home>/.config/unity3d/OWN IT SOLUTIONS/Quadrillion Carrots/Platform/NewGamePlus.bin":
+      when:
+        - os: linux
+          store: steam
+    "<home>/.config/unity3d/OWN IT SOLUTIONS/Quadrillion Carrots/Platform/World.bin":
+      when:
+        - os: linux
+          store: steam
+    "<home>/AppData/LocalLow/OWN IT SOLUTIONS/Quadrillion Carrots/Game/Global.ns.json":
+      when:
+        - store: steam
+    "<home>/AppData/LocalLow/OWN IT SOLUTIONS/Quadrillion Carrots/Game/NewGamePlus.bin":
+      when:
+        - store: steam
+    "<home>/AppData/LocalLow/OWN IT SOLUTIONS/Quadrillion Carrots/Game/World.bin":
+      when:
+        - store: steam
+    "<home>/AppData/LocalLow/OWN IT SOLUTIONS/Quadrillion Carrots/Platform/Achievements.u.json":
+      when:
+        - store: steam
+    "<home>/OWN IT SOLUTIONS/Quadrillion Carrots/Platform/Achievements.u.json":
+      when:
+        - os: linux
+          store: steam
+  installDir:
+    Quadrillion Carrots: {}
+  launch:
+    "<base>/Quadrillion_Carrots.exe":
+      - when:
+          - bit: 64
+            os: windows
+            store: steam
+    "<base>/Quadrillion_Carrots.x86_64":
+      - when:
+          - bit: 64
+            os: linux
+            store: steam
   steam:
     id: 5152560
 Quake:

@@ -28304,6 +28304,7 @@ Guild Wars:
       - 29710
       - 4103450
       - 4103460
+      - 5149500
   installDir:
     Guild Wars: {}
   launch:
@@ -31317,3 +31318,11 @@ Géants disparus VR:
     GDVR: {}
   steam:
     id: 956880
+Gökbörü:
+  cloud:
+    steam: true
+  id:
+    steamExtra:
+      - 5534770
+  steam:
+    id: 4886790

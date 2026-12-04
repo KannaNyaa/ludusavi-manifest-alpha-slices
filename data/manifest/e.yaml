@@ -165,6 +165,17 @@ E3.14CENTER:
 EA SPORTS™ Madden NFL 27:
   alias: Madden NFL 27
 EA Sports College Football 27:
+  files:
+    "<winDocuments>/EA SPORTS College Football 27":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<winDocuments>/EA SPORTS College Football 27/saves":
+      tags:
+        - save
+      when:
+        - os: windows
   installDir:
     College Football 27: {}
   steam:
@@ -564,6 +575,8 @@ EFMB:
       tags:
         - save
 EFootball:
+  cloud:
+    steam: true
   files:
     "<winDocuments>/KONAMI/eFootball/MS":
       tags:
@@ -577,14 +590,6 @@ EFootball:
       when:
         - os: windows
           store: steam
-  installDir:
-    eFootball: {}
-  launch:
-    "<base>/eFootball/Binaries/Win64/eFootball.exe":
-      - when:
-          - store: steam
-  steam:
-    id: 1665460
 EFootball 2022:
   alias: EFootball
 EFootball 2023:
@@ -5047,6 +5052,19 @@ Edge of Insanity:
 Edge of Memories:
   cloud:
     steam: true
+  files:
+    "<root>/userdata/<storeUserId>/2738170/remote":
+      tags:
+        - config
+        - save
+      when:
+        - os: windows
+          store: steam
+    "<winLocalAppData>/Game/Saved/Config/Windows":
+      tags:
+        - config
+      when:
+        - os: windows
   id:
     lutris: edge-of-memories
     steamExtra:
@@ -13562,6 +13580,8 @@ Enigma of Fear:
         - save
       when:
         - os: windows
+  id:
+    lutris: enigma-of-fear
   installDir:
     Enigma of Fear: {}
   launch:

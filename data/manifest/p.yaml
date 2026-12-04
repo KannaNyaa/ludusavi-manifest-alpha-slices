@@ -11464,6 +11464,11 @@ Perfect Heist:
             store: steam
   steam:
     id: 787040
+Perfect Hosts:
+  cloud:
+    steam: true
+  steam:
+    id: 3589410
 Perfect Life VR:
   installDir:
     Perfect Life VR: {}

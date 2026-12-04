@@ -5777,6 +5777,8 @@ Warhalla:
   steam:
     id: 285190
 "Warhammer 40,000: Dawn of War IV":
+  cloud:
+    steam: true
   files:
     "<winDocuments>/DawnOfWar4/Savegames":
       tags:
@@ -8553,7 +8555,7 @@ Wars and Roses:
   installDir:
     Wars and Warriors - Joan of Arc: {}
   launch:
-    "<base>/joan.exe":
+    "<base>/JoanofArc.exe":
       - when:
           - os: windows
             store: steam

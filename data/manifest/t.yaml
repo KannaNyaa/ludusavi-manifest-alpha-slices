@@ -63951,6 +63951,11 @@ Thief Town:
         workingDir: "<base>/System"
   steam:
     id: 6980
+"Thief: Reign of Ash":
+  cloud:
+    steam: true
+  steam:
+    id: 4708820
 "Thief: The Dark Project":
   cloud:
     gog: true
@@ -63990,7 +63995,24 @@ Thief Town:
     id: 211600
 "Thief: The Dark Project Remastered":
   cloud:
+    gog: true
     steam: true
+  files:
+    "<home>/Saved Games/Nightdive Studios/Thief Remastered":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<home>/Saved Games/Nightdive Studios/Thief Remastered/*.sav":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<home>/Saved Games/Nightdive Studios/Thief Remastered/saves":
+      tags:
+        - save
+      when:
+        - os: windows
   gog:
     id: 1477689565
   id:
@@ -64002,6 +64024,14 @@ Thief Town:
     steamExtra:
       - 5407730
       - 5497820
+  installDir:
+    Thief The Dark Project Remastered: {}
+  launch:
+    "<base>/Thief1Remastered.exe":
+      - when:
+          - bit: 64
+            os: windows
+            store: steam
   steam:
     id: 4200960
 Thievery:

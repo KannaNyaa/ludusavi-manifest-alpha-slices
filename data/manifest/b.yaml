@@ -5605,7 +5605,8 @@ Banana:
   launch:
     "<base>/Banana.exe":
       - when:
-          - store: steam
+          - os: windows
+            store: steam
     "<base>/Banana.x86_64":
       - when:
           - os: linux
@@ -44082,6 +44083,8 @@ Broken Spell 2:
     steam: true
   gog:
     id: 1863760835
+  id:
+    lutris: broken-sword-the-smoking-mirror-reforged
   steam:
     id: 3335460
 "Broken Sword 2.5: The Return of the Templars":

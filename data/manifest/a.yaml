@@ -24094,6 +24094,9 @@ Alien Trilogy:
         - config
       when:
         - os: dos
+"Alien Trilogy: Definitive Edition":
+  steam:
+    id: 5023310
 Alien Weapon Test Grounds:
   installDir:
     Alien Weapon Test Grounds: {}
@@ -50999,8 +51002,41 @@ Attack on Titan 2:
   steam:
     id: 601050
 Attack on Titan 3:
+  files:
+    "<winLocalAppData>/KoeiTecmo/AOT3/<storeUserId>/AUTOSAVE/**/*.bin":
+      when:
+        - os: windows
+          store: steam
+    "<winLocalAppData>/KoeiTecmo/AOT3/<storeUserId>/COMMONSAVE/**/*.bin":
+      when:
+        - os: windows
+          store: steam
+    "<winLocalAppData>/KoeiTecmo/AOT3/<storeUserId>/SAVEDATA1/**/*.bin":
+      when:
+        - os: windows
+          store: steam
+    "<winLocalAppData>/KoeiTecmo/AOT3/<storeUserId>/SAVEDATA2/**/*.bin":
+      when:
+        - os: windows
+          store: steam
+    "<winLocalAppData>/KoeiTecmo/AOT3/<storeUserId>/SAVEDATA3/**/*.bin":
+      when:
+        - os: windows
+          store: steam
+    "<winLocalAppData>/KoeiTecmo/AOT3/<storeUserId>/SAVEDATA4/**/*.bin":
+      when:
+        - os: windows
+          store: steam
   id:
     lutris: attack-on-titan-3
+  installDir:
+    AOT3: {}
+  launch:
+    "<base>/AOT3.exe":
+      - when:
+          - bit: 64
+            os: windows
+            store: steam
   steam:
     id: 2916700
 Attack on Toys:

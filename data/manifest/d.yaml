@@ -7494,6 +7494,9 @@ Darksburg:
     Darksburg: {}
   steam:
     id: 939100
+"Darkshaper: Caesar":
+  steam:
+    id: 2532920
 Darksiders:
   cloud:
     steam: true
@@ -44116,6 +44119,27 @@ Dragon Quest III HD-2D Remake:
 "Dragon Quest Monsters: The Withered World":
   cloud:
     steam: true
+  files:
+    "<winLocalAppData>/SquareEnix/DRAGON QUEST MONSTERS ４/Steam/<storeUserId>/*.sav":
+      when:
+        - os: windows
+          store: steam
+  id:
+    steamExtra:
+      - 4445050
+      - 4445080
+      - 4445090
+      - 4445100
+      - 4445890
+      - 4863980
+  installDir:
+    DRAGON QUEST MONSTERS ４: {}
+  launch:
+    "<base>/DragonQuestMonsters4.exe":
+      - when:
+          - bit: 64
+            os: windows
+            store: steam
   steam:
     id: 3681610
 Dragon Quest Rivals Ace:
