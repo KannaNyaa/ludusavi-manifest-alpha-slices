@@ -64,6 +64,10 @@ A Bird Story:
   installDir:
     A Bird Story: {}
   launch:
+    "<base>/A Bird Story (SerenityForge)/A Bird Story.exe":
+      - when:
+          - os: windows
+            store: steam
     "<base>/A Bird Story.app/Contents/MacOS/steamshim_parent":
       - arguments: "A\\ Bird\\ Story.app/Contents/MacOS/mkxp --enableReset=false"
         when:
@@ -8765,7 +8769,7 @@ About Fishing:
   id:
     lutris: about-fishing
     steamExtra:
-      - 3940070
+      - 4362430
   steam:
     id: 3856530
 "About Love, Hate and the other ones":

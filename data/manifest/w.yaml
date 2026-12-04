@@ -1955,12 +1955,22 @@ Wally and the FANTASTIC PREDATORS:
       when:
         - os: windows
 Waltz and Jam:
+  files:
+    "<home>/AppData/LocalLow/Flyway Games/WaltzAndJam/Save/RELEASE/<storeUserId>/**/*.*":
+      when:
+        - store: steam
   id:
     lutris: waltz-and-jam
     steamExtra:
       - 2943400
       - 5521250
       - 5521610
+  installDir:
+    WaltzAndJam: {}
+  launch:
+    "<base>/WaltzAndJam.exe":
+      - when:
+          - store: steam
   steam:
     id: 2686570
 Waltz of the Wizard:
@@ -6912,6 +6922,8 @@ Warhammer Survivors:
         - os: windows
   gog:
     id: 1609408156
+  id:
+    lutris: warhammer-mark-of-chaos-gold-edition
   installDir:
     Warhammer Mark of Chaos - Gold Edition: {}
   launch:

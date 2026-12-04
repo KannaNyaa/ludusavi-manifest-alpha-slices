@@ -1335,6 +1335,8 @@ Ultima Defesa:
         - os: windows
   gog:
     id: 1207659093
+  id:
+    lutris: ultima-9-ascension
   installDir:
     Ultima IX: {}
   launch:

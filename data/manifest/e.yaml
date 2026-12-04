@@ -5050,7 +5050,18 @@ Edge of Memories:
   id:
     lutris: edge-of-memories
     steamExtra:
+      - 3896590
+      - 3896600
+      - 3896610
       - 4019510
+      - 5667340
+      - 5667350
+  installDir:
+    EdgeOfMemories: {}
+  launch:
+    "<base>/Game.exe":
+      - when:
+          - store: steam
   steam:
     id: 2738170
 Edge of Nowhere:

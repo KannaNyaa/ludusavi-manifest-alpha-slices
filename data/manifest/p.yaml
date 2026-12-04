@@ -510,6 +510,13 @@ PDC World Championship Darts:
         - config
       when:
         - os: windows
+PDC World Championship Darts 2008:
+  files:
+    "<winDocuments>/My Games/PDC World Championship Darts 2008/*.sav":
+      tags:
+        - save
+      when:
+        - os: windows
 PEG:
   cloud:
     steam: true

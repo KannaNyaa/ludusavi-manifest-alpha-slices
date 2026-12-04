@@ -24783,6 +24783,18 @@ Holiday Escape:
             store: steam
   steam:
     id: 911050
+Holiday Island:
+  files:
+    "<base>/MAPS/*.map":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<base>/MAPS/Last.map":
+      tags:
+        - config
+      when:
+        - os: windows
 "Holiday Simulator: Wacky Sleigh Ride":
   installDir:
     Holiday Simulator  Wacky Sleigh Ride: {}

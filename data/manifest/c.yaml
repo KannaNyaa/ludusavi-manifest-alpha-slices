@@ -811,6 +811,8 @@ CICADS 3301:
   steam:
     id: 953180
 CID the Dummy:
+  id:
+    lutris: cid-the-dummy
   installDir:
     CID The Dummy: {}
   launch:
@@ -45916,6 +45918,8 @@ Crash Dummy:
       when:
         - os: windows
           store: steam
+  id:
+    lutris: crash-dummy
   installDir:
     Crash Dummy: {}
   launch:

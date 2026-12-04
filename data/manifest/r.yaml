@@ -8234,6 +8234,23 @@ Rayman Legends:
   steam:
     id: 242550
 Rayman Legends Retold:
+  cloud:
+    uplay: true
+  files:
+    "<root>/savegames/<storeUserId>/5731":
+      tags:
+        - config
+        - save
+      when:
+        - os: windows
+          store: uplay
+  installDir:
+    Rayman Legends Retold: {}
+  launch:
+    "<base>/RaymanLegendsRetold_steam.exe":
+      - arguments: "-dx12 -uplay_steam_mode -upc_ucs_mode "
+        when:
+          - store: steam
   steam:
     id: 4084710
 Rayman M:
@@ -8304,6 +8321,25 @@ Rayman Origins:
         - config
   steam:
     id: 207490
+"Rayman Origins: Enhanced Edition":
+  cloud:
+    uplay: true
+  files:
+    "<winLocalAppData>/Ubisoft/Rayman Origins Enhanced Edition/<storeUserId>":
+      tags:
+        - config
+        - save
+      when:
+        - os: windows
+  installDir:
+    Rayman Origins Enhanced Edition: {}
+  launch:
+    "<base>/Rayman_Origins_Enhanced_Edition.exe":
+      - arguments: "-uplay_steam_mode -upc_ucs_mode -Alternative_ID=1"
+        when:
+          - store: steam
+  steam:
+    id: 4315530
 Rayman Premiers Clics:
   id:
     lutris: my-first-rayman

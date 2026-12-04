@@ -20588,6 +20588,16 @@ Gothic 3:
     gog: true
     steam: true
   files:
+    "<winDocuments>/Adanos":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<winDocuments>/Adanos/Settings.ini":
+      tags:
+        - config
+      when:
+        - os: windows
     "<winDocuments>/gothic3":
       tags:
         - save
@@ -20596,6 +20606,12 @@ Gothic 3:
     "<winDocuments>/gothic3/UserOptions.ini":
       tags:
         - config
+      when:
+        - os: windows
+    Adanos Engine only.:
+      tags:
+        - config
+        - save
       when:
         - os: windows
   gog:
