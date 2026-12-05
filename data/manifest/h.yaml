@@ -12777,10 +12777,14 @@ Hellbound:
       when:
         - os: windows
 "Hellboy: Web of Wyrd":
+  cloud:
+    steam: true
   files:
-    "<home>/AppData/LocalLow/UpstreamArcade/Hellboy/<storeUserId>":
+    "<winLocalAppData>Low/UpstreamArcade/Hellboy/<storeUserId>":
+      tags:
+        - save
       when:
-        - store: steam
+        - os: windows
   installDir:
     Hellboy Web of Wyrd: {}
   launch:
