@@ -1,7 +1,7 @@
 # Ludusavi manifest shard index - generated file, do not edit.
 # https://github.com/mtkennerly/ludusavi-manifest for the source data.
 formatVersion: 1
-generatedAt: "2026-12-05T12:05:41Z"
+generatedAt: "2026-12-05T22:20:14Z"
 generator: "ludusavi-manifest-shards"
 
 source:
@@ -9,26 +9,26 @@ source:
   ref: "master"
   file: "data/manifest.yaml"
   url: "https://raw.githubusercontent.com/mtkennerly/ludusavi-manifest/master/data/manifest.yaml"
-  etag: "\"ed1c4b9e22b2880087c0c4e13e9c9f42f6ef9d00608ca6308aa546010250d0ff\""
+  etag: "\"c83bdecb04f694fa9c2ae5c78b7cc6937e313af652654afc7d7b25217936633c\""
   lastModified: ""
-  sha256: "876b028a3b6b62a04830549bafbb95be363598e8e31ec4210e076424d2fd3e66"
-  sizeBytes: 17845465
-  lines: 888817
+  sha256: "9f94ee0a3ab13cabe98d7b68e0db34e6258a0c91d8697f8423d61ba9e1ce9057"
+  sizeBytes: 17845854
+  lines: 888835
 
 manifest:
   games: 53626
   shards: 29
   files: 30
-  bytes: 17845577
-  withSaveTag: 13705
+  bytes: 17845966
+  withSaveTag: 13707
   sections:
     alias: 1136
     cloud: 15814
-    files: 22689
+    files: 22690
     gog: 5631
     id: 10367
-    installDir: 44066
-    launch: 39798
+    installDir: 44067
+    launch: 39799
     registry: 2869
     steam: 49428
 
@@ -50,8 +50,8 @@ shards:
     key: "B"
     group: "letter"
     games: 3017
-    bytes: 991026
-    sha256: "cb630b004bd95e11c73b569f29f97cced96bdeb3234c22c33ecb5cd58e931b32"
+    bytes: 991258
+    sha256: "309add1b6fb5fb9435b5d99748b0d206b33e8177facd75ab7eeec66b57472170"
     first: "B"
     last: "B画少说"
   - path: "c.yaml"
@@ -170,8 +170,8 @@ shards:
     key: "P"
     group: "letter"
     games: 2687
-    bytes: 867682
-    sha256: "8e901844c2117d1b95ada381ec357bbec9ec803caaa1c15e66370a37dfd7fd0f"
+    bytes: 867713
+    sha256: "f4cd6ba62811cf6fe9705df9a2c48aea861b79e1b6650ab72974aa604677ad50"
     first: "P-3 Biotic"
     last: "Pył"
   - path: "q.yaml"
@@ -186,8 +186,8 @@ shards:
     key: "R"
     group: "letter"
     games: 2486
-    bytes: 819698
-    sha256: "4935f48957f7ac5af865db138a97efd157823e1de0300840a8c6797d0623a305"
+    bytes: 819824
+    sha256: "207162879905b1511618ce2d900634be5cf7963fa382e9c256ecbdcb3a5c2dab"
     first: "R Academy"
     last: "RŌA"
   - path: "s.yaml"

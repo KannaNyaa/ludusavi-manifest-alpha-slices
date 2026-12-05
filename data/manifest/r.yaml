@@ -8239,11 +8239,15 @@ Rayman Legends Retold:
   files:
     "<root>/savegames/<storeUserId>/5731":
       tags:
-        - config
         - save
       when:
         - os: windows
           store: uplay
+    "<winAppData>/Roaming/RaymanLegendsRetold/Persistent/graphic settings.cfg":
+      tags:
+        - config
+      when:
+        - os: windows
   installDir:
     Rayman Legends Retold: {}
   launch:

@@ -17399,6 +17399,18 @@ Berryblast Matchmaker:
   steam:
     id: 677110
 Berserk B.I.T.S:
+  files:
+    "<winLocalAppData>/Berserk_B_I_T_S":
+      tags:
+        - save
+      when:
+        - os: windows
+  installDir:
+    Berserk_B_I_T_S: {}
+  launch:
+    "<base>/Berserk B.I.T.S.exe":
+      - when:
+          - store: steam
   steam:
     id: 2348540
 Berserk Boy:

@@ -41873,9 +41873,11 @@ Puzzle Bobble Everybubble!:
   cloud:
     steam: true
   files:
-    "<base>/PuzzleBobble EveryBubble_Data/SaveData":
+    "<base>/PBEB/PuzzleBobble EveryBubble_Data/SaveData":
+      tags:
+        - save
       when:
-        - store: steam
+        - os: windows
   installDir:
     PBEB: {}
   launch:
