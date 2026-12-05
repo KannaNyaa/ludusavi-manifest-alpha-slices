@@ -10900,12 +10900,12 @@ Realpolitiks:
   installDir:
     Realpolitiks: {}
   launch:
-    "<base>/launcher-ia32.exe":
+    "<base>/Realpolitiks.exe":
       - when:
           - bit: 32
             os: windows
             store: steam
-    "<base>/launcher-x64.exe":
+    "<base>/SalientLauncher.exe":
       - when:
           - bit: 64
             os: windows

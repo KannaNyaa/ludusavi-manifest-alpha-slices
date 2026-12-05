@@ -41725,6 +41725,11 @@ Breathedge 2:
 Breathing Fear:
   steam:
     id: 535400
+Breathless:
+  cloud:
+    steam: true
+  steam:
+    id: 5685410
 Breed:
   files:
     "<base>/Breed.Cfg":

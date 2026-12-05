@@ -31911,6 +31911,48 @@ Dirt Bike Insanity:
   steam:
     id: 851940
 Dirt Town:
+  files:
+    "<home>/Library/Application Support/Dirt Town/<storeUserId>/player/**/*.toml":
+      when:
+        - store: steam
+    "<home>/Library/Application Support/Dirt Town/<storeUserId>/saves/*.save":
+      when:
+        - store: steam
+    "<home>/Library/Application Support/Dirt Town/<storeUserId>/sites/**/*.toml":
+      when:
+        - store: steam
+    "<home>/Library/Application Support/Dirt Town/<storeUserId>/workshop/**/*.toml":
+      when:
+        - store: steam
+    "<winAppData>/Dirt Town/<storeUserId>/player/**/*.toml":
+      when:
+        - os: windows
+          store: steam
+    "<winAppData>/Dirt Town/<storeUserId>/saves/*.save":
+      when:
+        - os: windows
+          store: steam
+    "<winAppData>/Dirt Town/<storeUserId>/sites/**/*.toml":
+      when:
+        - os: windows
+          store: steam
+    "<winAppData>/Dirt Town/<storeUserId>/workshop/**/*.toml":
+      when:
+        - os: windows
+          store: steam
+  installDir:
+    Dirt Town: {}
+  launch:
+    "<base>/Dirt Town":
+      - when:
+          - bit: 64
+            os: mac
+            store: steam
+    "<base>/dirttown.exe":
+      - when:
+          - bit: 64
+            os: windows
+            store: steam
   steam:
     id: 5275590
 Dirty Bomb:
@@ -52347,6 +52389,21 @@ Dummy!:
             store: steam
   steam:
     id: 754480
+Dumpster Gang:
+  cloud:
+    steam: true
+  files:
+    "<winLocalAppData>/RaccoonGame/Saved/SaveGames/<storeUserId>/*.sav":
+      when:
+        - store: steam
+  installDir:
+    Dumpster Gang: {}
+  launch:
+    "<base>/RaccoonGame/Binaries/Win64/RaccoonGame-Win64-Shipping.exe":
+      - when:
+          - store: steam
+  steam:
+    id: 2870790
 Dumpy & Bumpy:
   files:
     "<home>/AppData/Local/DumpyAndBumpy":

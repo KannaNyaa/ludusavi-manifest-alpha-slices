@@ -1166,6 +1166,24 @@ A Game About Digging A Hole:
     A Game About Digging A Hole: {}
   steam:
     id: 3244220
+A Game About Digging A Hole™ Together:
+  cloud:
+    steam: true
+  files:
+    "<winLocalAppData>/A Game About Digging A Hole Together/Saved/SaveGames/*.sav":
+      when:
+        - os: windows
+          store: steam
+        - os: linux
+          store: steam
+  installDir:
+    GRB: {}
+  launch:
+    "<base>/GRB.exe":
+      - when:
+          - store: steam
+  steam:
+    id: 4018610
 "A Game For You, Josh":
   installDir:
     A Game For You Josh: {}
@@ -40993,6 +41011,18 @@ Arkhelom 3D:
             store: steam
   steam:
     id: 373670
+Arkheron:
+  installDir:
+    Arkheron: {}
+  launch:
+    "<base>/arkheron-launcher.exe":
+      - arguments: "-platform=steam"
+        when:
+          - bit: 64
+            os: windows
+            store: steam
+  steam:
+    id: 3333850
 "Arknights: Endfield":
   installDir:
     Arknights Endfield: {}

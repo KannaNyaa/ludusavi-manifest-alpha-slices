@@ -32029,6 +32029,17 @@ FreeStyle Football:
             store: steam
   steam:
     id: 568810
+FreeStyle Football 2:
+  installDir:
+    Freestyle Football 2: {}
+  launch:
+    "<base>/fsf2.exe":
+      - when:
+          - bit: 64
+            os: windows
+            store: steam
+  steam:
+    id: 4004820
 Freebie:
   files:
     "<winLocalAppData>/Project_Freebie/settings.ini":

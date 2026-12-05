@@ -1955,10 +1955,14 @@ Wally and the FANTASTIC PREDATORS:
       when:
         - os: windows
 Waltz and Jam:
+  cloud:
+    steam: true
   files:
-    "<home>/AppData/LocalLow/Flyway Games/WaltzAndJam/Save/RELEASE/<storeUserId>/**/*.*":
+    "<home>/AppData/LocalLow/Flyway Games/WaltzAndJam/Save/RELEASE/<storeUserId>":
+      tags:
+        - save
       when:
-        - store: steam
+        - os: windows
   id:
     lutris: waltz-and-jam
     steamExtra:
@@ -1971,6 +1975,10 @@ Waltz and Jam:
     "<base>/WaltzAndJam.exe":
       - when:
           - store: steam
+  registry:
+    HKEY_CURRENT_USER/Software/Flyway Games/WaltzAndJam:
+      tags:
+        - config
   steam:
     id: 2686570
 Waltz of the Wizard:
