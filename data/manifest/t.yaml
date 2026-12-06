@@ -67512,7 +67512,7 @@ Tiger Woods PGA Tour 2003:
         - config
 Tiger Woods PGA Tour 2004:
   files:
-    "<winDocuments>/Tiger Woods PGA TOUR 2004/Save":
+    "<winDocuments>/Tiger Woods PGA TOUR 2004":
       tags:
         - save
       when:

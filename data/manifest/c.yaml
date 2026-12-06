@@ -50511,6 +50511,15 @@ Crongdor the Barbarian:
   gog:
     id: 1546068368
   id:
+    gogExtra:
+      - 1352382661
+      - 1457121381
+      - 1584580583
+      - 1681559682
+      - 1929077231
+      - 1986041047
+      - 2069960954
+      - 2123282476
     lutris: cronos-the-new-dawn
     steamExtra:
       - 3748510

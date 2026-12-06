@@ -1,7 +1,7 @@
 # Ludusavi manifest shard index - generated file, do not edit.
 # https://github.com/mtkennerly/ludusavi-manifest for the source data.
 formatVersion: 1
-generatedAt: "2026-12-06T12:01:48Z"
+generatedAt: "2026-12-06T22:23:43Z"
 generator: "ludusavi-manifest-shards"
 
 source:
@@ -9,24 +9,24 @@ source:
   ref: "master"
   file: "data/manifest.yaml"
   url: "https://raw.githubusercontent.com/mtkennerly/ludusavi-manifest/master/data/manifest.yaml"
-  etag: "\"c3698116fe9d2772ba4e888b19a421213738330043cc016c9141878cc8f83034\""
+  etag: "\"ace17e157e976bd0a12f4bef0c3ef70079dcf24dc51ede14572a880e5125b349\""
   lastModified: ""
-  sha256: "ca9a14bf71bdccded934792c18e6e3f54988e6c5f97cd203d5f84e6ff5a4437b"
-  sizeBytes: 17846941
-  lines: 888895
+  sha256: "a10de01e83f7ea3df3f97731bb680bef40e163a29c2a9eee1b79935f7302a651"
+  sizeBytes: 17847149
+  lines: 888907
 
 manifest:
   games: 53628
   shards: 29
   files: 30
-  bytes: 17847053
+  bytes: 17847261
   withSaveTag: 13710
   sections:
     alias: 1136
     cloud: 15818
     files: 22692
     gog: 5631
-    id: 10369
+    id: 10370
     installDir: 44069
     launch: 39801
     registry: 2869
@@ -42,8 +42,8 @@ shards:
     key: "A"
     group: "letter"
     games: 3326
-    bytes: 1120001
-    sha256: "69c7cd6bcf6b5877a8ec08750dc6b3490125c6c33310f2e3389d7fda57244739"
+    bytes: 1120048
+    sha256: "69b9a2ba021e79d0596b872eb06d3c8ea445f0db6cbfb25a4eefca254c01b2a4"
     first: "A Bastard's Tale"
     last: "Azusa RP Online"
   - path: "b.yaml"
@@ -58,8 +58,8 @@ shards:
     key: "C"
     group: "letter"
     games: 3506
-    bytes: 1193589
-    sha256: "26bd9a6d5dc6817972bc086e217bb9801eb00d91ab7c9587f93ae0ca6d8039aa"
+    bytes: 1193755
+    sha256: "1697d0d2f2197c78430a61e68efaad6f6afb07acc88a181f01f38caa58e92265"
     first: "C"
     last: "CyubeVR"
   - path: "d.yaml"
@@ -210,8 +210,8 @@ shards:
     key: "T"
     group: "letter"
     games: 5555
-    bytes: 1953741
-    sha256: "95e2c7d5ed8b26556f46e37ac2d47abaa95ce15f3e6f65218145557e71de3f7c"
+    bytes: 1953736
+    sha256: "3e66da2ebe4ee1b4e4a9b62247c1bb0cea73e23c3170372b5be4a2196c7f84a8"
     first: "T Simulator"
     last: "Tzompantli"
   - path: "u.yaml"
