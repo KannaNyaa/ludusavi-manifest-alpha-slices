@@ -69090,6 +69090,8 @@ Star Trucker:
   steam:
     id: 2380050
 Star Valor:
+  cloud:
+    steam: true
   files:
     "<root>/steamapps/common/Star Valor/Save_Data":
       tags:

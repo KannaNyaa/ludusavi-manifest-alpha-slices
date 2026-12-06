@@ -92,6 +92,54 @@ A Bird Story:
             store: steam
   steam:
     id: 327410
+"A Bird Story (16:9 remaster)":
+  cloud:
+    steam: true
+  files:
+    "<home>/AppData/LocalLow/Serenity Forge/A Bird Story/UserSettings.dat":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<home>/AppData/LocalLow/Serenity Forge/A Bird Story/s*.dat":
+      tags:
+        - save
+      when:
+        - os: windows
+  id:
+    steamExtra:
+      - 328230
+  installDir:
+    A Bird Story: {}
+  launch:
+    "<base>/A Bird Story (SerenityForge)/A Bird Story.exe":
+      - when:
+          - os: windows
+            store: steam
+    "<base>/A Bird Story.app/Contents/MacOS/steamshim_parent":
+      - arguments: "A\\ Bird\\ Story.app/Contents/MacOS/mkxp --enableReset=false"
+        when:
+          - os: mac
+            store: steam
+    "<base>/A Bird Story/A Bird Story.exe":
+      - when:
+          - os: windows
+            store: steam
+        workingDir: "<base>/A Bird Story"
+    "<base>/ABirdStory.amd64":
+      - arguments: "--enableReset=false"
+        when:
+          - bit: 64
+            os: linux
+            store: steam
+    "<base>/ABirdStory.x86":
+      - arguments: "--enableReset=false"
+        when:
+          - bit: 32
+            os: linux
+            store: steam
+  steam:
+    id: 327410
 A Blind Legend:
   cloud:
     steam: true
@@ -14628,6 +14676,31 @@ Aesthetic Melody:
             store: steam
   steam:
     id: 618360
+Aeterna Lucis:
+  cloud:
+    steam: true
+  files:
+    "<home>/AppData/LocalLow/Aeternum Game Studios/Aeterna Lucis/global":
+      tags:
+        - config
+        - save
+      when:
+        - os: windows
+  id:
+    lutris: aeterna-lucis
+    steamExtra:
+      - 3774290
+      - 5202680
+  installDir:
+    Aeterna Lucis: {}
+  launch:
+    "<base>/Aeterna Lucis.exe":
+      - when:
+          - bit: 64
+            os: windows
+            store: steam
+  steam:
+    id: 2710920
 Aeterna Noctis:
   files:
     "<home>/AppData/LocalLow/AeternaTheGame/Aeterna Noctis":
@@ -51093,31 +51166,15 @@ Attack on Titan 2:
   steam:
     id: 601050
 Attack on Titan 3:
+  cloud:
+    steam: true
   files:
-    "<winLocalAppData>/KoeiTecmo/AOT3/<storeUserId>/AUTOSAVE/**/*.bin":
+    "<winLocalAppData>/KoeiTecmo/AOT3/<storeUserId>":
+      tags:
+        - config
+        - save
       when:
         - os: windows
-          store: steam
-    "<winLocalAppData>/KoeiTecmo/AOT3/<storeUserId>/COMMONSAVE/**/*.bin":
-      when:
-        - os: windows
-          store: steam
-    "<winLocalAppData>/KoeiTecmo/AOT3/<storeUserId>/SAVEDATA1/**/*.bin":
-      when:
-        - os: windows
-          store: steam
-    "<winLocalAppData>/KoeiTecmo/AOT3/<storeUserId>/SAVEDATA2/**/*.bin":
-      when:
-        - os: windows
-          store: steam
-    "<winLocalAppData>/KoeiTecmo/AOT3/<storeUserId>/SAVEDATA3/**/*.bin":
-      when:
-        - os: windows
-          store: steam
-    "<winLocalAppData>/KoeiTecmo/AOT3/<storeUserId>/SAVEDATA4/**/*.bin":
-      when:
-        - os: windows
-          store: steam
   id:
     lutris: attack-on-titan-3
   installDir:

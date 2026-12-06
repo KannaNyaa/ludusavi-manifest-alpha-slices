@@ -968,10 +968,11 @@ I Misteri di Maggia:
   cloud:
     steam: true
   files:
-    "<winDocuments>/Savegames/I Misteri di Maggia/*.sav":
+    "<winDocuments>/Savegames/I Misteri di Maggia":
+      tags:
+        - config
       when:
         - os: windows
-          store: steam
   installDir:
     I Misteri di Maggia: {}
   launch:
