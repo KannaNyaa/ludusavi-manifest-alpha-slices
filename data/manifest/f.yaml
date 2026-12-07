@@ -18999,17 +18999,18 @@ Fistful of Frags:
   installDir:
     Fistful of Frags: {}
   launch:
-    "<base>/sdk/hl2.exe":
-      - arguments: "-steam -game ../fof"
-        when:
-          - os: windows
-            store: steam
     "<base>/sdk/hl2.sh":
       - arguments: "-steam -game ../fof"
         when:
-          - os: mac
+          - bit: 64
+            os: linux
             store: steam
-          - os: linux
+        workingDir: "<base>/sdk"
+    "<base>/sdk/hl2_win64.exe":
+      - arguments: "-steam -game ../fof"
+        when:
+          - bit: 64
+            os: windows
             store: steam
   steam:
     id: 265630

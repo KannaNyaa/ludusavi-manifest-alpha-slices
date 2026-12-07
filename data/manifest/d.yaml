@@ -31918,6 +31918,12 @@ Dirt Town:
     "<home>/Library/Application Support/Dirt Town/<storeUserId>/saves/*.save":
       when:
         - store: steam
+    "<home>/Library/Application Support/Dirt Town/<storeUserId>/sites/**/*.csv":
+      when:
+        - store: steam
+    "<home>/Library/Application Support/Dirt Town/<storeUserId>/sites/**/*.png":
+      when:
+        - store: steam
     "<home>/Library/Application Support/Dirt Town/<storeUserId>/sites/**/*.toml":
       when:
         - store: steam
@@ -31932,6 +31938,14 @@ Dirt Town:
       when:
         - os: windows
           store: steam
+    "<winAppData>/Dirt Town/<storeUserId>/sites/**/*.csv":
+      when:
+        - os: windows
+          store: steam
+    "<winAppData>/Dirt Town/<storeUserId>/sites/**/*.png":
+      when:
+        - os: windows
+          store: steam
     "<winAppData>/Dirt Town/<storeUserId>/sites/**/*.toml":
       when:
         - os: windows
@@ -31940,6 +31954,8 @@ Dirt Town:
       when:
         - os: windows
           store: steam
+  id:
+    lutris: dirt-town
   installDir:
     Dirt Town: {}
   launch:

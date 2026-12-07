@@ -69145,6 +69145,36 @@ Star Vikings Forever:
         - config
   steam:
     id: 488960
+Star Vortex:
+  cloud:
+    steam: true
+  files:
+    "<home>/AppData/LocalLow/Hunted Cow Studios Ltd/Star Vortex/Players":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<home>/AppData/LocalLow/Hunted Cow Studios Ltd/Star Vortex/RewiredSaveData*.json":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<home>/AppData/LocalLow/Hunted Cow Studios Ltd/Star Vortex/main.profile":
+      tags:
+        - config
+      when:
+        - os: windows
+  id:
+    steamExtra:
+      - 2675890
+  installDir:
+    Star Vortex: {}
+  launch:
+    "<base>/Star Vortex.exe":
+      - when:
+          - store: steam
+  steam:
+    id: 2098160
 Star Waker:
   installDir:
     Star Waker: {}
