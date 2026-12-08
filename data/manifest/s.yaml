@@ -22291,6 +22291,14 @@ Shadows of the Afterland:
           - store: steam
   steam:
     id: 2535440
+Shadows of the Dungeon:
+  cloud:
+    steam: true
+  id:
+    steamExtra:
+      - 5233210
+  steam:
+    id: 5213750
 Shadows of the Lost:
   steam:
     id: 3107020

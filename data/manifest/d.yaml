@@ -31495,17 +31495,7 @@ Dinolords:
   steam:
     id: 2587620
 Dinosaur:
-  files:
-    "<base>/GameData/SaveGame":
-      tags:
-        - save
-      when:
-        - os: windows
-    "<winDir>/UbiSoft/ubi.ini":
-      tags:
-        - config
-      when:
-        - os: windows
+  alias: "Disney's Dinosaur"
 Dinosaur Adventure 3-D:
   cloud:
     steam: true
@@ -33734,7 +33724,17 @@ Disney Villains Cursed Café:
   steam:
     id: 338300
 "Disney's Dinosaur":
-  alias: Dinosaur
+  files:
+    "<base>/GameData/SaveGame":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<winDir>/UbiSoft/ubi.ini":
+      tags:
+        - config
+      when:
+        - os: windows
 "Disney's Dinosaur Activity Center":
   files:
     "<base>/Saved":

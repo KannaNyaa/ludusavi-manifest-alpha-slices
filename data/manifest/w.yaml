@@ -13131,19 +13131,10 @@ Well Dweller:
     steam: true
   files:
     "<winLocalAppData>/WellDweller":
-      when:
-        - store: steam
-    "<winLocalAppData>/WellDweller/*.sav":
+      tags:
+        - save
       when:
         - os: windows
-          store: steam
-    "<xdgConfig>/WellDweller":
-      when:
-        - os: linux
-          store: steam
-    "<xdgConfig>/WellDweller/**/*.sav":
-      when:
-        - store: steam
   gog:
     id: 1571381382
   id:
@@ -17350,6 +17341,7 @@ Wigged Out:
 Wigmund. The Return of the Hidden Knights:
   cloud:
     gog: true
+    steam: true
   files:
     "<winLocalAppData>/RPG/Saved/Config/WindowsNoEditor":
       tags:

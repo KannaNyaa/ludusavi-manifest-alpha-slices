@@ -25059,6 +25059,7 @@ Rifter:
     id: 625740
 "Rig 'n' Roll":
   cloud:
+    gog: true
     steam: true
   files:
     "<winDocuments>/My Games/RigNRoll_Language Code":
@@ -25071,6 +25072,11 @@ Rifter:
         - config
       when:
         - os: windows
+  gog:
+    id: 1264447218
+  id:
+    steamExtra:
+      - 5568300
   installDir:
     Rig n Roll: {}
   launch:

@@ -14257,6 +14257,39 @@ Kritika Online:
             store: steam
   steam:
     id: 439350
+Kritsana:
+  cloud:
+    steam: true
+  files:
+    "<home>/Library/Application Support/Godot/app_userdata/Kritsana":
+      tags:
+        - config
+        - save
+      when:
+        - os: mac
+    "<winAppData>/Godot/app_userdata/Kritsana":
+      tags:
+        - config
+        - save
+      when:
+        - os: windows
+  id:
+    steamExtra:
+      - 5129570
+  installDir:
+    Kritsana: {}
+  launch:
+    "<base>/Kritsana.app/Contents/MacOS/Kritsana":
+      - when:
+          - os: mac
+            store: steam
+    "<base>/kritsana.exe":
+      - when:
+          - bit: 64
+            os: windows
+            store: steam
+  steam:
+    id: 5089240
 Krog Wars:
   id:
     steamExtra:

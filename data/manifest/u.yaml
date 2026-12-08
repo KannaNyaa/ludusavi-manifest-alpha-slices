@@ -6577,9 +6577,21 @@ Unhappy Ever After:
   steam:
     id: 552350
 Unharvest:
+  files:
+    "<home>/AppData/LocalLow/SkorpionDev/Unharvest/save.json":
+      when:
+        - os: windows
+          store: steam
   id:
     steamExtra:
       - 5165160
+  installDir:
+    Unharvest: {}
+  launch:
+    "<base>/Unharvest.exe":
+      - when:
+          - os: windows
+            store: steam
   steam:
     id: 5138990
 Unheard:

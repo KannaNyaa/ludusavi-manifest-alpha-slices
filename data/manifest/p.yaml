@@ -9783,6 +9783,18 @@ Pear Quest:
             store: steam
   steam:
     id: 1134630
+"Pearl Harbor: Defend the Fleet":
+  files:
+    "<base>/config.dat":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<base>/highscores.dat":
+      tags:
+        - save
+      when:
+        - os: windows
 "Pearl Harbor: Zero Hour":
   files:
     "<base>/Save":

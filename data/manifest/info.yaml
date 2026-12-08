@@ -1,7 +1,7 @@
 # Ludusavi manifest shard index - generated file, do not edit.
 # https://github.com/mtkennerly/ludusavi-manifest for the source data.
 formatVersion: 1
-generatedAt: "2026-12-07T13:38:26Z"
+generatedAt: "2026-12-08T04:26:10Z"
 generator: "ludusavi-manifest-shards"
 
 source:
@@ -9,28 +9,28 @@ source:
   ref: "master"
   file: "data/manifest.yaml"
   url: "https://raw.githubusercontent.com/mtkennerly/ludusavi-manifest/master/data/manifest.yaml"
-  etag: "\"1c4a567e5dc544ebf4fca9e1bba84a43c1e75e5673cc29d246cd1bbc112588ca\""
+  etag: "\"c1e1fa7680e73291afa43b62e416c7e94c210689c4eb45b29d819dd1a0d25f2b\""
   lastModified: ""
-  sha256: "6c6ba32f5ffb9955ec36287d62cd406d14230dd4df9d3d3882672b5c9e05e5cf"
-  sizeBytes: 17848574
-  lines: 888964
+  sha256: "b2d157247323cfb2cf3c047a468883d8b67948d8ac5f81ce45148276d729eb8c"
+  sizeBytes: 17850662
+  lines: 889067
 
 manifest:
-  games: 53629
+  games: 53633
   shards: 29
   files: 30
-  bytes: 17848686
-  withSaveTag: 13712
+  bytes: 17850774
+  withSaveTag: 13715
   sections:
     alias: 1136
-    cloud: 15819
-    files: 22694
-    gog: 5631
-    id: 10372
-    installDir: 44070
-    launch: 39802
+    cloud: 15821
+    files: 22698
+    gog: 5633
+    id: 10375
+    installDir: 44073
+    launch: 39805
     registry: 2870
-    steam: 49431
+    steam: 49434
 
 sharding:
   rule: "first-character"
@@ -66,8 +66,8 @@ shards:
     key: "D"
     group: "letter"
     games: 3457
-    bytes: 1171206
-    sha256: "986acc26c1ee7acaeb4b32a261d1b1a1ddd1c51eacc7c0b66f23a79c0288d0c1"
+    bytes: 1171217
+    sha256: "495167327ab6829b47c9145f29ad26634e6baece24990af2f37d16d34e955958"
     first: "D Series Off Road Racing Simulation"
     last: "Dōkyūsei: Bangin' Summer"
   - path: "digits.yaml"
@@ -129,9 +129,9 @@ shards:
   - path: "k.yaml"
     key: "K"
     group: "letter"
-    games: 930
-    bytes: 309753
-    sha256: "64212e83c646565cd78c62d037114920bb14c1c674cb94ff35f24f9fa759a203"
+    games: 931
+    bytes: 310391
+    sha256: "aa46efd9545c17ef7d1fcdcde6463683f039429a9d38a424352d68e4c413641b"
     first: "K Station"
     last: "Kōmori Fruit Rush"
   - path: "l.yaml"
@@ -145,9 +145,9 @@ shards:
   - path: "m.yaml"
     key: "M"
     group: "letter"
-    games: 3191
-    bytes: 1030397
-    sha256: "3824f34234202d337ba7df2a80533765ee73924ab123894c120689367c9cffc6"
+    games: 3192
+    bytes: 1031382
+    sha256: "de4790c1966a4fdadb17519f0adae1466922a6262a68a2b00518d71f29c065d0"
     first: "M Mania"
     last: "Möbius Front '83"
   - path: "n.yaml"
@@ -169,9 +169,9 @@ shards:
   - path: "p.yaml"
     key: "P"
     group: "letter"
-    games: 2687
-    bytes: 867713
-    sha256: "f4cd6ba62811cf6fe9705df9a2c48aea861b79e1b6650ab72974aa604677ad50"
+    games: 2688
+    bytes: 867934
+    sha256: "678bd24f3f2337581c5ac3d80775bdcd0fe3595cb08092ae4663d058e17c1e47"
     first: "P-3 Biotic"
     last: "Pył"
   - path: "q.yaml"
@@ -186,16 +186,16 @@ shards:
     key: "R"
     group: "letter"
     games: 2486
-    bytes: 819824
-    sha256: "207162879905b1511618ce2d900634be5cf7963fa382e9c256ecbdcb3a5c2dab"
+    bytes: 819902
+    sha256: "de93470f04801704450971fded1eb4bf46dd315514f5b9117006ddbbf054f191"
     first: "R Academy"
     last: "RŌA"
   - path: "s.yaml"
     key: "S"
     group: "letter"
-    games: 5950
-    bytes: 2064602
-    sha256: "74533717481284c34d27fcafe6ef614e6816f149006958242001e4abc0df92f6"
+    games: 5951
+    bytes: 2064714
+    sha256: "318cb1d62ec50dcc1b4dec96e6513160208ec6c75f9c319dff4362152f8abaeb"
     first: "S-COPTER: Trials of Quick Fingers and Logic"
     last: "Söldner: Secret Wars Remastered"
   - path: "symbols.yaml"
@@ -218,8 +218,8 @@ shards:
     key: "U"
     group: "letter"
     games: 634
-    bytes: 210808
-    sha256: "a21b52bda0aee8992b7458db4139bca8136a6ec0b16e6b017de6942d155aafcd"
+    bytes: 211070
+    sha256: "776dd1a7a7aa31ad6937783833994578de79ff8e1a5c76c5a54bb19406c27bb6"
     first: "U-BOOT 1945"
     last: "Uznali ? soglasnbI ?"
   - path: "unicode.yaml"
@@ -242,8 +242,8 @@ shards:
     key: "W"
     group: "letter"
     games: 1720
-    bytes: 594505
-    sha256: "8251474789d53c339c54796549ddd7504adb75cf50b8fc4612d185a3979260ce"
+    bytes: 594286
+    sha256: "dec6edd8394c9146c08eb18bbd0409bb2c0a53986bdd7e8c3f722086ea04efab"
     first: "W. T. B."
     last: "Włatcy móch: Wrzód na dópie"
   - path: "x.yaml"
