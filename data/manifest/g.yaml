@@ -30243,8 +30243,21 @@ Guns and Robots:
 Guns of Eschaton:
   cloud:
     steam: true
+  files:
+    "<winLocalAppData>/DG/Saved/SaveGames/*.sav":
+      when:
+        - store: steam
   id:
     lutris: guns-of-eschaton
+    steamExtra:
+      - 4876450
+  installDir:
+    GunsOfEschaton: {}
+  launch:
+    "<base>/GunsOfEschaton.exe":
+      - when:
+          - os: windows
+            store: steam
   steam:
     id: 3734220
 Guns of Icarus Alliance:

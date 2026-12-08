@@ -11278,7 +11278,7 @@ Empulse:
   installDir:
     EMPULSE: {}
   launch:
-    "<base>/launcher.exe":
+    "<base>/Orion/Binaries/Win64/Orion-Win64-Shipping.exe":
       - when:
           - store: steam
   steam:

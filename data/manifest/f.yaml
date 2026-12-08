@@ -14582,9 +14582,11 @@ Figment:
     gogExtra:
       - 1195169485
       - 1435812428
+    lutris: figment-2-creed-valley
     steamExtra:
       - 1308710
       - 1502260
+      - 2356900
   installDir:
     Figment 2: {}
   launch:

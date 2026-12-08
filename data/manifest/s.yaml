@@ -22294,6 +22294,27 @@ Shadows of the Afterland:
 Shadows of the Dungeon:
   cloud:
     steam: true
+  files:
+    "<base>/Config/user_settings.ini":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<base>/Saves":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<base>/override.cfg":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<base>/shortcuts.ini":
+      tags:
+        - config
+      when:
+        - os: windows
   id:
     steamExtra:
       - 5233210
@@ -42605,6 +42626,15 @@ Smashing Bottles:
             store: steam
   steam:
     id: 4637870
+Smashing Toys:
+  installDir:
+    SmashingToys: {}
+  launch:
+    "<base>/SmashingToys.exe":
+      - when:
+          - store: steam
+  steam:
+    id: 26710
 Smashing the Battle:
   installDir:
     SMASHING THE BATTLE: {}
@@ -76156,6 +76186,13 @@ Steel Fury Kharkov 1942:
             store: steam
   steam:
     id: 1351450
+Steel Giants:
+  files:
+    "<base>/Game/autoexec.cfg":
+      tags:
+        - config
+      when:
+        - os: windows
 Steel Hunters:
   installDir:
     Steel Hunters Public Test: {}
@@ -92444,6 +92481,9 @@ Super Monday Night Combat:
           - store: steam
   steam:
     id: 104700
+Super Money Ring:
+  steam:
+    id: 3899880
 Super Monkey:
   installDir:
     Super Monkey: {}

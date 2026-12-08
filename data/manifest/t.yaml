@@ -55219,7 +55219,7 @@ The Stanley Parable:
         - save
       when:
         - os: linux
-    "<xdgConfig>/unity3d/Crows Crows Crows/The Stanley Parable_ Ultra Deluxe/perfs":
+    "<xdgConfig>/unity3d/Crows Crows Crows/The Stanley Parable_ Ultra Deluxe/prefs":
       tags:
         - config
       when:
