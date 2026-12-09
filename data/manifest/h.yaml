@@ -24580,7 +24580,7 @@ Hogwarts Legacy:
         - config
       when:
         - os: windows
-    "<winLocalAppData>/Phoenix/Saved/SaveGames/<storeUserId>":
+    "<winLocalAppData>/Phoenix/Saved/SaveGames/<storeUserId>/*":
       tags:
         - save
       when:

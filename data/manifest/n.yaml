@@ -12710,6 +12710,9 @@ Nickelodeon All-Star Brawl 2:
           - store: steam
   steam:
     id: 2017080
+Nickelodeon Cozy Adventures:
+  steam:
+    id: 3960570
 Nickelodeon Extreme Tennis Next!:
   installDir:
     Project Mandarine: {}

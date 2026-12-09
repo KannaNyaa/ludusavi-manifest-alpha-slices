@@ -13703,12 +13703,7 @@ Phantom Fury:
     gog: true
     steam: true
   files:
-    "<winLocalAppData>/Phoenix/Saved/Config":
-      tags:
-        - config
-      when:
-        - os: windows
-    "<winLocalAppData>/Phoenix/Saved/SaveGames/<storeUserId>":
+    "<winLocalAppData>/Phoenix/Saved/SaveGames/*.sav":
       tags:
         - save
       when:

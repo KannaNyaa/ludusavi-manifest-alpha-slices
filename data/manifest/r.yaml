@@ -27205,6 +27205,8 @@ Risk II:
         - save
       when:
         - os: windows
+  id:
+    lutris: risk-ii
   installDir:
     Risk 2: {}
   launch:
