@@ -50565,6 +50565,28 @@ Drunken Fist:
             store: steam
   steam:
     id: 1059460
+Drunken Goddess Reflux:
+  cloud:
+    steam: true
+  files:
+    "<home>/AppData/LocalLow/AllianceArts/PUKEY_GODDESS_SHOT_TRICK":
+      tags:
+        - save
+      when:
+        - os: windows
+  id:
+    steamExtra:
+      - 5614660
+      - 5614680
+  installDir:
+    PUKEY_GODDESS_SHOT_TRICK: {}
+  launch:
+    "<base>/PUKEY_GODDESS_SHOT_TRICK.exe":
+      - when:
+          - os: windows
+            store: steam
+  steam:
+    id: 4150720
 Drunken Robot Pornography:
   files:
     "<base>/GameData":

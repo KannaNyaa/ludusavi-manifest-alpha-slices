@@ -1,7 +1,7 @@
 # Ludusavi manifest shard index - generated file, do not edit.
 # https://github.com/mtkennerly/ludusavi-manifest for the source data.
 formatVersion: 1
-generatedAt: "2026-12-09T16:53:19Z"
+generatedAt: "2026-12-10T09:44:23Z"
 generator: "ludusavi-manifest-shards"
 
 source:
@@ -9,28 +9,28 @@ source:
   ref: "master"
   file: "data/manifest.yaml"
   url: "https://raw.githubusercontent.com/mtkennerly/ludusavi-manifest/master/data/manifest.yaml"
-  etag: "\"b94af2ad1b687df1f7c79d822c33f68339bef39923037b85fc432485298b1cf5\""
+  etag: "\"829a02758827464e207f25c20ec02b550f67b4edf310e34d58c352d5a7cdece5\""
   lastModified: ""
-  sha256: "53f6013b008293b433df62ac049c1a35ea87e31855d92c113bff3c0bf38168c4"
-  sizeBytes: 17852123
-  lines: 889143
+  sha256: "7a96c370a5d9a63f217e91fb8b115ceee8843eedfb6e1f6865fa340223d7a6d6"
+  sizeBytes: 17853505
+  lines: 889209
 
 manifest:
-  games: 53638
+  games: 53640
   shards: 29
   files: 30
-  bytes: 17852235
-  withSaveTag: 13716
+  bytes: 17853617
+  withSaveTag: 13717
   sections:
     alias: 1136
-    cloud: 15821
-    files: 22701
+    cloud: 15823
+    files: 22704
     gog: 5633
-    id: 10376
-    installDir: 44076
-    launch: 39808
+    id: 10379
+    installDir: 44079
+    launch: 39811
     registry: 2870
-    steam: 49438
+    steam: 49440
 
 sharding:
   rule: "first-character"
@@ -65,9 +65,9 @@ shards:
   - path: "d.yaml"
     key: "D"
     group: "letter"
-    games: 3457
-    bytes: 1171217
-    sha256: "495167327ab6829b47c9145f29ad26634e6baece24990af2f37d16d34e955958"
+    games: 3458
+    bytes: 1171647
+    sha256: "1cea1c659c4a4f0c8545eb6a0d74d89c9516770bbed226557186a25e2e2b6ad6"
     first: "D Series Off Road Racing Simulation"
     last: "Dōkyūsei: Bangin' Summer"
   - path: "digits.yaml"
@@ -170,8 +170,8 @@ shards:
     key: "P"
     group: "letter"
     games: 2688
-    bytes: 867817
-    sha256: "9e05abe1aabda529cf96a3c6548e51659163fcf5485e08e3ff0af10b684af106"
+    bytes: 868191
+    sha256: "b6fd20183fe4fd74ef446147e30b6c1cb92ec50dfac654330e7df219832eae8c"
     first: "P-3 Biotic"
     last: "Pył"
   - path: "q.yaml"
@@ -185,17 +185,17 @@ shards:
   - path: "r.yaml"
     key: "R"
     group: "letter"
-    games: 2486
-    bytes: 819928
-    sha256: "984d1dda985164fb125cea7b0b4b9c60cf13830e0e4ae64ca597b82061c6bb30"
+    games: 2487
+    bytes: 820130
+    sha256: "f17d5b5fbbb5f315b89b296bc3827b798d9d3434e57078a6af5ac923a04919d1"
     first: "R Academy"
     last: "RŌA"
   - path: "s.yaml"
     key: "S"
     group: "letter"
     games: 5954
-    bytes: 2065640
-    sha256: "c12206b801f9db8a8b02b8c655484d70c856c5f23edf4ced41f9f7f1543641c8"
+    bytes: 2065767
+    sha256: "2731d3cbbca84867fb957b388675043676454c1ec39220b94596a8d5774ae933"
     first: "S-COPTER: Trials of Quick Fingers and Logic"
     last: "Söldner: Secret Wars Remastered"
   - path: "symbols.yaml"
@@ -210,8 +210,8 @@ shards:
     key: "T"
     group: "letter"
     games: 5555
-    bytes: 1953771
-    sha256: "1ae3adba853715b328c852dd520ae98d8aa6bc5f552abc787527803370bec119"
+    bytes: 1953985
+    sha256: "4e54d0bd30c815eaefadc49119f27b71901c2c24101e77f22048b50a2d4a2fe3"
     first: "T Simulator"
     last: "Tzompantli"
   - path: "u.yaml"
@@ -242,8 +242,8 @@ shards:
     key: "W"
     group: "letter"
     games: 1720
-    bytes: 594286
-    sha256: "dec6edd8394c9146c08eb18bbd0409bb2c0a53986bdd7e8c3f722086ea04efab"
+    bytes: 594321
+    sha256: "7b8dee54579497c551a4706f74c58103563305d184712a1e23d309dfbf9cf74a"
     first: "W. T. B."
     last: "Włatcy móch: Wrzód na dópie"
   - path: "x.yaml"

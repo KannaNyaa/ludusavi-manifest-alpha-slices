@@ -62578,6 +62578,17 @@ Theatre of War (2006):
 "Theatre of War: Rearmed":
   cloud:
     steam: true
+  files:
+    "<base>/Users/**/*.*":
+      when:
+        - store: steam
+  installDir:
+    Theatre of War Rearmed: {}
+  launch:
+    "<base>/Launch.exe":
+      - when:
+          - os: windows
+            store: steam
   steam:
     id: 2097940
 Theatre of the Absurd:

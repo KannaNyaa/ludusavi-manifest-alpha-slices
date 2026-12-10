@@ -69035,6 +69035,8 @@ Star Trek Timelines:
       - 4063520
       - 4861560
       - 4861570
+      - 4861580
+      - 4861590
       - 4873370
   installDir:
     Star Trek Voyager - Across the Unknown: {}
@@ -76188,7 +76190,12 @@ Steel Fury Kharkov 1942:
     id: 1351450
 Steel Giants:
   files:
-    "<base>/Game/autoexec.cfg":
+    "<base>/Game/ClientConfig.xml":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<base>/Game/keys.cfg":
       tags:
         - config
       when:

@@ -34914,8 +34914,21 @@ Professor Fizzwizzle and the Molten Mystery:
 Professor Layton and the New World of Steam:
   cloud:
     steam: true
+  files:
+    "<home>/AppData/LocalLow/LEVEL5 Inc_/Professor Layton and the New World of Steam/Remote/Users/<storeUserId>/*.sav":
+      when:
+        - os: windows
+          store: steam
   id:
     lutris: professor-layton-and-the-new-world-of-steam
+  installDir:
+    Professor Layton and the New World of Steam: {}
+  launch:
+    "<base>/LaytonGame.exe":
+      - when:
+          - bit: 64
+            os: windows
+            store: steam
   steam:
     id: 3384600
 Professor Lupo and His Horrible Pets:

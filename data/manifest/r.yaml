@@ -3285,6 +3285,15 @@ Rad:
             store: steam
   steam:
     id: 353580
+"RadCity: A Post-Apocalyptic Adventure":
+  cloud:
+    steam: true
+  id:
+    lutris: radcity-a-post-apocalyptic-adventure
+    steamExtra:
+      - 4291990
+  steam:
+    id: 4181440
 Radar Defense:
   cloud:
     steam: true
@@ -41091,6 +41100,8 @@ Ryujinx:
       when:
         - os: windows
 Ryzom:
+  id:
+    lutris: ryzom
   installDir:
     Ryzom: {}
   launch:
