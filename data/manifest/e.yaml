@@ -7933,6 +7933,40 @@ Elements:
     id: 2053196692
   steam:
     id: 1468110
+Elements Destiny:
+  cloud:
+    steam: true
+  files:
+    "<home>/AppData/LocalLow/ShrooMoon/Elements Destiny":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<home>/AppData/LocalLow/ShrooMoon/Elements Destiny/Savegames":
+      tags:
+        - save
+      when:
+        - os: windows
+  id:
+    lutris: elements-destiny
+    steamExtra:
+      - 5643530
+  installDir:
+    Elements Destiny: {}
+  launch:
+    "<base>/Elements Destiny.exe":
+      - arguments: "-steam"
+        when:
+          - bit: 64
+            os: windows
+            store: steam
+    "<base>/ElementsDestiny.x86_64":
+      - arguments: "-steam"
+        when:
+          - os: linux
+            store: steam
+  steam:
+    id: 1635500
 "Elements II: Hearts of Light":
   files:
     "<base>/E2.ini":

@@ -24002,6 +24002,12 @@ Lost Railway:
         - save
       when:
         - os: windows
+    "<winLocalAppData>/Packages/DONTNODEntertainment.ReunionUNI_1t8sv8k1cftdw/SystemAppData/wgs":
+      tags:
+        - save
+      when:
+        - os: windows
+          store: microsoft
   gog:
     id: 1450067114
   id:

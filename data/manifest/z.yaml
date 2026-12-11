@@ -2429,6 +2429,9 @@ Zero Gunner 2-:
             store: steam
   steam:
     id: 4123660
+Zero Hope:
+  steam:
+    id: 5309720
 Zero Hour:
   cloud:
     epic: true

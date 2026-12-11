@@ -66488,6 +66488,27 @@ Stage Presence:
   steam:
     id: 391640
 Stage Tour:
+  files:
+    "<home>/.config/unity3d/RedOctane Games/Stage Tour/release/save":
+      when:
+        - os: linux
+          store: steam
+    "<home>/AppData/LocalLow/RedOctane Games/Stage Tour/release/save":
+      when:
+        - store: steam
+  installDir:
+    STAGE TOUR: {}
+  launch:
+    "<base>/StageTour":
+      - when:
+          - bit: 64
+            os: linux
+            store: steam
+    "<base>/StageTour.exe":
+      - when:
+          - bit: 64
+            os: windows
+            store: steam
   steam:
     id: 4452700
 Stage of Light:

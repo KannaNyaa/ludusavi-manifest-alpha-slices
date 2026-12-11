@@ -30251,6 +30251,7 @@ Guns of Eschaton:
     lutris: guns-of-eschaton
     steamExtra:
       - 4876450
+      - 5130460
   installDir:
     GunsOfEschaton: {}
   launch:

@@ -15204,6 +15204,19 @@ Ninja Avenger Dragon Blade:
 "Ninja Baseball League-Man: Bases Loaded":
   cloud:
     steam: true
+  files:
+    "<home>/AppData/LocalLow/CityConnection/Ninja Baseball League-Man Bases Loaded/*.bin":
+      when:
+        - store: steam
+  id:
+    steamExtra:
+      - 5275310
+  installDir:
+    Ninja Baseball League-Man Bases Loaded: {}
+  launch:
+    "<base>/NinjaBaseball.exe":
+      - when:
+          - store: steam
   steam:
     id: 3418870
 Ninja Blade:

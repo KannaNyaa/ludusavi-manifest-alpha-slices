@@ -3219,6 +3219,10 @@ Bad Hotel:
   steam:
     id: 231720
 Bad Magpie:
+  id:
+    lutris: bad-magpie
+    steamExtra:
+      - 4813640
   steam:
     id: 4278970
 Bad Mojo Redux:
@@ -46438,7 +46442,8 @@ Bugsnax:
           - os: mac
             store: steam
     "<base>/Bugsnax.exe":
-      - when:
+      - arguments: novr
+        when:
           - os: windows
             store: steam
   steam:

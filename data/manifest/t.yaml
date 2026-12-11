@@ -59319,6 +59319,8 @@ The Walking Dead Onslaught:
         - os: windows
   gog:
     id: 1432208124
+  id:
+    lutris: the-walking-dead-season-two
   installDir:
     The Walking Dead Season Two: {}
   launch:
@@ -87711,6 +87713,12 @@ Trials of Mana:
       when:
         - os: windows
           store: steam
+    "<winLocalAppData>/Packages/39EA002F.TOMDF_n746a19ndrrjg/SystemAppData/wgs":
+      tags:
+        - save
+      when:
+        - os: windows
+          store: microsoft
     "<winLocalAppData>/Trials of Mana/Saved/Config/WindowsNoEditor":
       tags:
         - config
@@ -94105,6 +94113,9 @@ Twin Peaks VR:
     Twin Peaks VR: {}
   steam:
     id: 1081040
+"Twin Peaks: The Game":
+  steam:
+    id: 3886550
 Twin Roads:
   cloud:
     steam: true

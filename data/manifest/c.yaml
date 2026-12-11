@@ -3729,7 +3729,7 @@ Call of Juarez:
         - save
       when:
         - os: windows
-    "<winLocalAppData>/techland/cojgunslinger/out/Settings/Video.scr":
+    "<winLocalAppData>/techland/cojgunslinger/out/Settings":
       tags:
         - config
       when:
@@ -3738,6 +3738,8 @@ Call of Juarez:
     id: 2015389384
   id:
     lutris: call-of-juarez-gunslinger
+    steamExtra:
+      - 222400
   installDir:
     CoJ Gunslinger: {}
   launch:
