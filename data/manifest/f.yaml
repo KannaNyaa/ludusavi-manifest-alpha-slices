@@ -15792,6 +15792,7 @@ Final Fantasy VIII Remastered:
     id: 1026680
 Final Fantasy X/X-2 HD Remaster:
   cloud:
+    gog: true
     steam: true
   files:
     "<winDocuments>/SQUARE ENIX/FINAL FANTASY X&X-2 HD Remaster":
@@ -15812,6 +15813,8 @@ Final Fantasy X/X-2 HD Remaster:
       when:
         - os: windows
           store: microsoft
+  gog:
+    id: 1647578165
   installDir:
     FINAL FANTASY FFX&FFX-2 HD Remaster: {}
   launch:
@@ -15846,6 +15849,7 @@ Final Fantasy XI:
     id: 230330
 "Final Fantasy XII: The Zodiac Age":
   cloud:
+    gog: true
     steam: true
   files:
     "<winDocuments>/My Games/FINAL FANTASY XII THE ZODIAC AGE":
@@ -15861,6 +15865,8 @@ Final Fantasy XI:
       when:
         - os: windows
           store: microsoft
+  gog:
+    id: 1103209100
   installDir:
     FINAL FANTASY XII THE ZODIAC AGE: {}
   launch:

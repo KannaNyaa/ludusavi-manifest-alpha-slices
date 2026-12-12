@@ -1813,6 +1813,9 @@ Back 4 Blood:
     Back 4 Blood: {}
   steam:
     id: 924970
+Back 4 Blood 2:
+  steam:
+    id: 2411680
 "Back From The Other World, I Missed Love.":
   cloud:
     steam: true

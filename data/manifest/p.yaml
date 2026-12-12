@@ -5984,9 +5984,11 @@ Paranormal Teens:
   cloud:
     steam: true
   files:
-    "<winDocuments>/My Games/PARANORMASIGHT_2/Steam/<storeUserId>/*.bytes":
+    "<winDocuments>/My Games/PARANORMASIGHT_2/Steam/<storeUserId>/save.bytes":
+      tags:
+        - save
       when:
-        - store: steam
+        - os: windows
   id:
     lutris: paranormasight-the-mermaids-curse
   installDir:

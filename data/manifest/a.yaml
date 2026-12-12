@@ -42123,6 +42123,9 @@ Armored Brigade:
           - store: steam
   steam:
     id: 3633410
+"Armored Core: Prisoner's Vigil":
+  steam:
+    id: 4413800
 Armored Evolution:
   files:
     "<home>/AppData/LocalLow/Burst2Flame Entertainment/Armored Evolution/*.json":
@@ -51180,6 +51183,16 @@ Attack on Titan 3:
         - os: windows
   id:
     lutris: attack-on-titan-3
+    steamExtra:
+      - 4659050
+      - 4659060
+      - 4659070
+      - 4659080
+      - 4766830
+      - 4766840
+      - 4766850
+      - 4766860
+      - 4766870
   installDir:
     AOT3: {}
   launch:

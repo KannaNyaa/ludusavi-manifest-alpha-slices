@@ -42793,8 +42793,19 @@ Mourning Inc.:
   steam:
     id: 1398170
 Mourning Tide:
+  files:
+    "<home>/AppData/LocalLow/Liquid Squid/Mourning Tide":
+      when:
+        - store: steam
   id:
     lutris: mourning-tide
+  installDir:
+    Mourning Tide: {}
+  launch:
+    "<base>/Mourning Tide.exe":
+      - when:
+          - os: windows
+            store: steam
   steam:
     id: 2799050
 Mouse:

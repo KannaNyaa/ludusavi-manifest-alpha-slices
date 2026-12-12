@@ -590,6 +590,14 @@ EFootball:
       when:
         - os: windows
           store: steam
+  installDir:
+    eFootball: {}
+  launch:
+    "<base>/eFootball/Binaries/Win64/eFootball.exe":
+      - when:
+          - store: steam
+  steam:
+    id: 1665460
 EFootball 2022:
   alias: EFootball
 EFootball 2023:
@@ -24550,6 +24558,19 @@ Exodus (2018):
 Exodus (2026):
   alias: Exodus (2027)
 Exodus (2027):
+  cloud:
+    steam: true
+  files:
+    "<winLocalAppData>/Exodus (Demo)/Saved/Config/Windows":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<winLocalAppData>/Exodus (Demo)/Saved/SaveGames":
+      tags:
+        - save
+      when:
+        - os: windows
   id:
     lutris: exodus--5
     steamExtra:

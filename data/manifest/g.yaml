@@ -14748,6 +14748,15 @@ Glow Chess:
             store: steam
   steam:
     id: 908950
+Glow of Snowy Night:
+  installDir:
+    Glow of Snowy Night: {}
+  launch:
+    "<base>/Glow of Snowy Night.exe":
+      - when:
+          - store: steam
+  steam:
+    id: 3458320
 Glowfish:
   cloud:
     steam: true

@@ -26365,6 +26365,7 @@ World of Feudal:
     id: 857570
 World of Final Fantasy:
   cloud:
+    gog: true
     steam: true
   files:
     "<winDocuments>/My Games/WOFF/<storeUserId>":
@@ -26377,6 +26378,12 @@ World of Final Fantasy:
         - save
       when:
         - os: windows
+  gog:
+    id: 2021811156
+  id:
+    gogExtra:
+      - 1240636352
+      - 1462964436
   installDir:
     WOFF: {}
   launch:

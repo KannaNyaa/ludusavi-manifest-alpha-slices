@@ -2702,6 +2702,7 @@ Valor & Victory:
     id: 963870
 Valor Mortis:
   cloud:
+    gog: true
     steam: true
   files:
     "<winLocalAppData>/Packages/LyricalGamesLLC.ValorMortis_72fag5ekhk96y/SystemAppData/wgs":
@@ -2726,7 +2727,12 @@ Valor Mortis:
       when:
         - os: windows
           store: microsoft
+  gog:
+    id: 1331727871
   id:
+    gogExtra:
+      - 1119880651
+      - 1666938132
     lutris: valor-mortis
     steamExtra:
       - 4641840
