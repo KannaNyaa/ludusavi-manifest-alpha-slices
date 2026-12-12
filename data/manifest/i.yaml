@@ -11823,6 +11823,11 @@ Injustice 2:
             store: steam
   steam:
     id: 627270
+Injustice 3:
+  id:
+    lutris: injustice-3
+  steam:
+    id: 4266320
 "Injustice: Gods Among Us":
   cloud:
     steam: true
@@ -19328,6 +19333,9 @@ It Steals:
             store: steam
   steam:
     id: 1349060
+It Takes Another Two:
+  steam:
+    id: 4377440
 It Takes Two:
   cloud:
     origin: true

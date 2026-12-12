@@ -12078,6 +12078,9 @@ Dead Rising Deluxe Remaster:
           - store: steam
   steam:
     id: 2527390
+Dead Rising Wreckoning:
+  steam:
+    id: 4270810
 Dead Russia Co-op:
   installDir:
     DeadRussia: {}
@@ -50572,6 +50575,11 @@ Drunken Goddess Reflux:
     "<home>/AppData/LocalLow/AllianceArts/PUKEY_GODDESS_SHOT_TRICK":
       tags:
         - save
+      when:
+        - os: windows
+    "<winLocalAppData>/PUKEY_GODDESS_SHOT_TRICK/Saved/Config/Windows":
+      tags:
+        - config
       when:
         - os: windows
   id:

@@ -5502,6 +5502,9 @@ Tales of a Spymaster:
             store: steam
   steam:
     id: 530110
+Tales of the Abyss Reprise:
+  steam:
+    id: 2574710
 Tales of the Aswang VR:
   steam:
     id: 969180
@@ -6065,6 +6068,30 @@ Tamashika:
             store: steam
   steam:
     id: 2996080
+"Tamer: King of Dinosaurs":
+  files:
+    "<winLocalAppData>/Tamer/Saved/SaveGames/*.sav":
+      when:
+        - store: steam
+  id:
+    lutris: tamer-king-of-dinosaurs
+    steamExtra:
+      - 3048320
+      - 4585050
+      - 4712800
+      - 4761220
+      - 4909470
+      - 4909480
+      - 5212530
+      - 5498150
+  installDir:
+    Tamer King of Dinosaurs: {}
+  launch:
+    "<base>/Tamer.exe":
+      - when:
+          - store: steam
+  steam:
+    id: 3026730
 Tametsi:
   cloud:
     steam: true
@@ -33580,6 +33607,26 @@ The Hong Kong Massacre:
             store: steam
   steam:
     id: 957890
+The Horror Of Salazar House:
+  files:
+    "<home>/AppData/LocalLow/Maldo19/The Horror of Salazar House":
+      tags:
+        - save
+      when:
+        - os: windows
+  installDir:
+    The Horror Of Salazar House: {}
+  launch:
+    "<base>/The Horror of Salazar House.exe":
+      - when:
+          - os: windows
+            store: steam
+    "<base>/The Horror of Salazar House.x86_64":
+      - when:
+          - os: linux
+            store: steam
+  steam:
+    id: 1405440
 The Horror of Secret Experiments:
   steam:
     id: 2293380
@@ -53626,6 +53673,9 @@ The Simpsons Arcade Game:
         - os: windows
   id:
     lutris: the-simpsons-hit-run
+"The Simpsons: Hit & Run (2027)":
+  steam:
+    id: 4231510
 "The Simpsons: Virtual Springfield":
   files:
     "<base>/SAVE":
@@ -61204,6 +61254,13 @@ The Witcher:
             store: steam
   steam:
     id: 292030
+The Witcher 4:
+  gog:
+    id: 1587135163
+  id:
+    lutris: the-witcher-iv
+  steam:
+    id: 5660540
 The Witcher Adventure Game:
   cloud:
     steam: true
@@ -61232,8 +61289,7 @@ The Witcher Adventure Game:
   steam:
     id: 303800
 The Witcher IV:
-  id:
-    lutris: the-witcher-iv
+  alias: The Witcher 4
 "The Witches' Tea Party":
   installDir:
     "The Witches' Tea Party": {}
@@ -70282,6 +70338,13 @@ Tiny Fortress:
   id:
     steamExtra:
       - 4613880
+  installDir:
+    Tiny Fortress: {}
+  launch:
+    "<base>/Tiny Fortress.exe":
+      - when:
+          - os: windows
+            store: steam
   steam:
     id: 4352900
 Tiny Garden:
@@ -84403,6 +84466,18 @@ Traiteur:
             store: steam
   steam:
     id: 470170
+Traitors Gate:
+  files:
+    "<base>/TGStart.ini":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<base>/saved_games":
+      tags:
+        - save
+      when:
+        - os: windows
 "Traitors Gate 2: Cypher":
   files:
     "<base>/save":

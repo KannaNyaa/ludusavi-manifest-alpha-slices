@@ -371,6 +371,22 @@
   steam:
     id: 1015140
 10 Million Pixels:
+  files:
+    "<home>/AppData/LocalLow/BATTLE LAB/10 Million Pixels/save/**/*.dat":
+      when:
+        - store: steam
+    "<home>/AppData/LocalLow/BATTLE LAB/10 Million Pixels/save/**/*.json":
+      when:
+        - store: steam
+  id:
+    steamExtra:
+      - 5606030
+  installDir:
+    10 Million Pixels: {}
+  launch:
+    "<base>/10 Million Pixels.exe":
+      - when:
+          - store: steam
   steam:
     id: 4738100
 10 Minute Barbarian:
@@ -4777,9 +4793,20 @@
   steam:
     id: 648580
 "4:AM":
+  files:
+    "<winLocalAppData>/FourAM/Saved/SaveGames/*.sav":
+      when:
+        - store: steam
   id:
     steamExtra:
       - 4711490
+  installDir:
+    4AM: {}
+  launch:
+    "<base>/FourAM.exe":
+      - when:
+          - os: windows
+            store: steam
   steam:
     id: 2537270
 "4:LOOP":

@@ -205,6 +205,9 @@ C15:
             store: steam
   steam:
     id: 1111660
+C2135:
+  steam:
+    id: 3204570
 C2H6O:
   steam:
     id: 714350
@@ -40808,7 +40811,8 @@ Control Resonant:
   launch:
     "<base>/CONTROLResonant.exe":
       - when:
-          - store: steam
+          - os: windows
+            store: steam
   steam:
     id: 3669870
 Control Room Alpha:
@@ -51084,11 +51088,13 @@ Crosser:
     Crosser: {}
   steam:
     id: 1124510
-"Crossfire (That's No Moon)":
+Crossfire (2027):
   id:
     lutris: crossfire--8
   steam:
     id: 4687500
+"Crossfire (That's No Moon)":
+  alias: Crossfire (2027)
 "Crossfire: Dungeons":
   cloud:
     steam: true

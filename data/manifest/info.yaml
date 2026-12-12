@@ -1,7 +1,7 @@
 # Ludusavi manifest shard index - generated file, do not edit.
 # https://github.com/mtkennerly/ludusavi-manifest for the source data.
 formatVersion: 1
-generatedAt: "2026-12-11T07:39:03Z"
+generatedAt: "2026-12-12T02:32:24Z"
 generator: "ludusavi-manifest-shards"
 
 source:
@@ -9,28 +9,28 @@ source:
   ref: "master"
   file: "data/manifest.yaml"
   url: "https://raw.githubusercontent.com/mtkennerly/ludusavi-manifest/master/data/manifest.yaml"
-  etag: "\"3ba28fe3c7db45e4fd3265386b617282f45eba28b1a276712298d2b6ad63fd9d\""
+  etag: "\"cc5eec5a1aa3384b643bb69c1fb579aaacdfbef682cea1c9650755b3ba8a5e82\""
   lastModified: ""
-  sha256: "a473ced9f7ed0348151935a5fa0f26e28e8d57dc7b558ab1ce80ea4f9b6443fa"
-  sizeBytes: 17855701
-  lines: 889308
+  sha256: "538e9adbbe281ef953e42058346aa1a53d50d0b17089f92aae2bdd4cfba8125b"
+  sizeBytes: 17859653
+  lines: 889500
 
 manifest:
-  games: 53644
+  games: 53666
   shards: 29
   files: 30
-  bytes: 17855813
-  withSaveTag: 13718
+  bytes: 17859765
+  withSaveTag: 13720
   sections:
-    alias: 1136
-    cloud: 15824
-    files: 22707
-    gog: 5633
-    id: 10383
-    installDir: 44082
-    launch: 39814
+    alias: 1140
+    cloud: 15827
+    files: 22713
+    gog: 5634
+    id: 10388
+    installDir: 44088
+    launch: 39820
     registry: 2870
-    steam: 49444
+    steam: 49462
 
 sharding:
   rule: "first-character"
@@ -49,41 +49,41 @@ shards:
   - path: "b.yaml"
     key: "B"
     group: "letter"
-    games: 3017
-    bytes: 991591
-    sha256: "0c5f45bc303342835a0e60737e59ffc85c5d8e086faa0b9f92f40eb00dd8baf3"
+    games: 3018
+    bytes: 991549
+    sha256: "c1a8f8269a29c7cf7a56db0759aaeaa5b3c2c5b31a81885172a22801f8c3d444"
     first: "B"
     last: "B画少说"
   - path: "c.yaml"
     key: "C"
     group: "letter"
-    games: 3506
-    bytes: 1193776
-    sha256: "a7b175dec789f467f39386e11389aba7abb2ecc95ea0af1b2eb53b96632091d3"
+    games: 3508
+    bytes: 1193876
+    sha256: "f2187e8327592d7322bddd0a96ccd2881106f759872fd263c52a400628b6a57f"
     first: "C"
     last: "CyubeVR"
   - path: "d.yaml"
     key: "D"
     group: "letter"
-    games: 3458
-    bytes: 1171647
-    sha256: "1cea1c659c4a4f0c8545eb6a0d74d89c9516770bbed226557186a25e2e2b6ad6"
+    games: 3459
+    bytes: 1171830
+    sha256: "fa79be63b8eff0997812d8df64575abbfedd007c7e10622f83a2d521e2e4c19d"
     first: "D Series Off Road Racing Simulation"
     last: "Dōkyūsei: Bangin' Summer"
   - path: "digits.yaml"
     key: "0-9"
     group: "digits"
     games: 448
-    bytes: 151075
-    sha256: "7a1d561cbe0b3ff0bd12456e18fe3f99cc762887ebbbf891dd358c248e9073ba"
+    bytes: 151688
+    sha256: "d65a3cb9012de3fadb3d99baec1a26aa9344b22eaa0942c3d959dc0e8f529e47"
     first: "0 A.D."
     last: "9th Dawn III"
   - path: "e.yaml"
     key: "E"
     group: "letter"
     games: 1596
-    bytes: 520564
-    sha256: "20b2c08e8dc7db9192d5079fd6a76d4d5bc9ef406766d71ee2abdd7d3f6d61aa"
+    bytes: 520644
+    sha256: "377ffee087ef95f98b06a1af56569b6f98fb4d7c54c6e05f1341e50621893713"
     first: "E-Ball"
     last: "Ezy"
   - path: "f.yaml"
@@ -113,17 +113,17 @@ shards:
   - path: "i.yaml"
     key: "I"
     group: "letter"
-    games: 1215
-    bytes: 400652
-    sha256: "01d1f6b6292d28561931b4f0b3ef7f24f1459ec18439ea25a650317c2b3b49d5"
+    games: 1217
+    bytes: 400767
+    sha256: "9260af5bb1a29f9c51dcdb4ebaff3130a24daae15c4afdeaeeee7f62c3887368"
     first: "I (Don't) Hate Hentai Puzzles"
     last: "I・S・U"
   - path: "j.yaml"
     key: "J"
     group: "letter"
-    games: 563
-    bytes: 176526
-    sha256: "bed291fa6acbab3d590bb10c1d0136dbce9ecab5c1815cf1e06e7694a8df12f0"
+    games: 564
+    bytes: 176558
+    sha256: "540f05e7711864d36226e1163d998c1b6c0a417ad3453b37ca616070f68564dc"
     first: "J Connect"
     last: "Jydge"
   - path: "k.yaml"
@@ -137,9 +137,9 @@ shards:
   - path: "l.yaml"
     key: "L"
     group: "letter"
-    games: 1833
-    bytes: 608572
-    sha256: "cc6396bc6ecf1e73e16236cabcc59ab88c95ca0a9661e0d9eadb5ae377858fff"
+    games: 1835
+    bytes: 609232
+    sha256: "a688dd5f45f81ea2a1eeffeea617c6e3ccb57844b9b0e511d5b148735dca49d0"
     first: "L U N E"
     last: "Lá Camila: A VR Experience"
   - path: "m.yaml"
@@ -161,9 +161,9 @@ shards:
   - path: "o.yaml"
     key: "O"
     group: "letter"
-    games: 1081
-    bytes: 358906
-    sha256: "3dd55b18f59174773b9818d2139dde5010b3b89f93ba70f4b969c6e3c937ebcc"
+    games: 1083
+    bytes: 359217
+    sha256: "143945a4d5fe1c8cf7c6cd63d92c4ad0a4fdfb771b8a11b6de4c7c8da502b83c"
     first: "O Rei"
     last: "Ozymandias"
   - path: "p.yaml"
@@ -193,9 +193,9 @@ shards:
   - path: "s.yaml"
     key: "S"
     group: "letter"
-    games: 5954
-    bytes: 2066266
-    sha256: "4429650211d47f72bdb88631ad8a4ff81b9aee196809f3379322813c8661d0a8"
+    games: 5957
+    bytes: 2066608
+    sha256: "15dd40b64140e9ed4a98042d92f507cd79b4ffb4dbd0c108ef4faeb4c438b02c"
     first: "S-COPTER: Trials of Quick Fingers and Logic"
     last: "Söldner: Secret Wars Remastered"
   - path: "symbols.yaml"
@@ -209,9 +209,9 @@ shards:
   - path: "t.yaml"
     key: "T"
     group: "letter"
-    games: 5556
-    bytes: 1954249
-    sha256: "a60494bd7054f1e8942f0ae8a2bf98937b250098c4f850c0479ce2c4ec46aca5"
+    games: 5562
+    bytes: 1955716
+    sha256: "b5c15d6fdc72171cf990ad35240dd25161661ca572b06f9fc3aefe08e1a12fe1"
     first: "T Simulator"
     last: "Tzompantli"
   - path: "u.yaml"
@@ -233,17 +233,17 @@ shards:
   - path: "v.yaml"
     key: "V"
     group: "letter"
-    games: 939
-    bytes: 262656
-    sha256: "91c23dbba655d5a76b396fb95de9c1521e46b5706e043b38fcc8f80af1547208"
+    games: 940
+    bytes: 262688
+    sha256: "a771bfa6b816a56c60ed472984f775fd49918b81e9bdbf13773ab491992dc9af"
     first: "V"
     last: "Vzerthos: The Heir of Thunder"
   - path: "w.yaml"
     key: "W"
     group: "letter"
-    games: 1721
-    bytes: 594380
-    sha256: "239293979e77816afeac141f0be980dfda1d88ff938d7350b88e1289d7780d61"
+    games: 1722
+    bytes: 594439
+    sha256: "c62d2807579bcaa317f9cc6bb3fa618600fa4ad6ce9cf14da9aaa518562c3461"
     first: "W. T. B."
     last: "Włatcy móch: Wrzód na dópie"
   - path: "x.yaml"

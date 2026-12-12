@@ -24552,6 +24552,11 @@ Exodus (2026):
 Exodus (2027):
   id:
     lutris: exodus--5
+    steamExtra:
+      - 5028890
+      - 5028970
+      - 5028980
+      - 5028990
   steam:
     id: 3230960
 "Exodus Wars: Fractured Empire":

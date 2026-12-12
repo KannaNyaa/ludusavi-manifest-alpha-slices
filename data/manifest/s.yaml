@@ -5745,6 +5745,11 @@ Salt and Sacrifice:
             store: steam
   steam:
     id: 1437400
+Salt and Sacrilege:
+  cloud:
+    steam: true
+  steam:
+    id: 2784900
 Salt and Sanctuary:
   files:
     "<base>/config":
@@ -66488,6 +66493,8 @@ Stage Presence:
   steam:
     id: 391640
 Stage Tour:
+  cloud:
+    steam: true
   files:
     "<home>/.config/unity3d/RedOctane Games/Stage Tour/release/save":
       when:
@@ -70115,6 +70122,13 @@ Star Wars Outlaws:
             store: steam
   steam:
     id: 208580
+"Star Wars: Knights of the Old Republic Remake":
+  id:
+    lutris: star-wars-knights-of-the-old-republic-remake
+  steam:
+    id: 2715540
+"Star Wars: Knights of the Old Republic – Remake":
+  alias: "Star Wars: Knights of the Old Republic Remake"
 "Star Wars: Pit Droids":
   files:
     "<base>/Pit Droids Options.dat":

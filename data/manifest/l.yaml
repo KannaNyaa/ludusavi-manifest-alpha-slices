@@ -22765,6 +22765,32 @@ Lost Artifacts:
 Lost Base Escape:
   steam:
     id: 578180
+Lost Bitcoin:
+  files:
+    "<home>/AppData/LocalLow/DefaultCompany/Scrap Fortune/save.json*":
+      when:
+        - store: steam
+    "<home>/AppData/LocalLow/DefaultCompany/Scrap Fortune/save_2.json*":
+      when:
+        - store: steam
+    "<home>/AppData/LocalLow/DefaultCompany/Scrap Fortune/save_3.json*":
+      when:
+        - store: steam
+  id:
+    lutris: lost-bitcoin
+    steamExtra:
+      - 5520010
+      - 5533180
+  installDir:
+    Lost Bitcoin: {}
+  launch:
+    "<base>/Lost Bitcoin.exe":
+      - when:
+          - bit: 64
+            os: windows
+            store: steam
+  steam:
+    id: 5427110
 Lost Borderline:
   installDir:
     Lost Borderline: {}
@@ -27762,6 +27788,9 @@ Ludwig:
     steam: true
   steam:
     id: 4027620
+"Lufona: Lior's Nocturne":
+  steam:
+    id: 4924600
 Luftrausers:
   cloud:
     steam: true

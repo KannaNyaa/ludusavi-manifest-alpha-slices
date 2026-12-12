@@ -6910,6 +6910,11 @@ Onde:
             store: steam
   steam:
     id: 1676910
+Ondeh Ondeh Kaya’s Tasty Tale:
+  cloud:
+    steam: true
+  steam:
+    id: 4013150
 One Against the Galaxy:
   installDir:
     One Against The Galaxy: {}
@@ -16392,6 +16397,9 @@ Oval:
     Oval: {}
   steam:
     id: 849670
+Ovates of the Wheel:
+  steam:
+    id: 5027260
 Ovens of Hell:
   steam:
     id: 921550
@@ -16571,19 +16579,24 @@ Over the Hill:
       when:
         - os: windows
           store: steam
-    "<home>/My Games/over the hill/Settings":
-      tags:
-        - config
-      when:
-        - os: linux
     "<winDocuments>/My Games/over the hill/Settings":
       tags:
         - config
       when:
         - os: windows
-    "<xdgConfig>/unity3d/Funselektor/over the hill":
+    "<xdgConfig>/unity3d/Funselektor/over the hill/Steam/<storeUserId>/Saves":
       tags:
         - save
+      when:
+        - os: linux
+    "<xdgConfig>/unity3d/Funselektor/over the hill/Steam/<storeUserId>/Settings":
+      tags:
+        - config
+      when:
+        - os: linux
+    "<xdgConfig>/unity3d/Funselektor/over the hill/prefs":
+      tags:
+        - config
       when:
         - os: linux
   gog:

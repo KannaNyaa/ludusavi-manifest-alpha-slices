@@ -5865,10 +5865,12 @@ Judas:
   steam:
     id: 581820
 Judas (2023):
-  alias: Judas (upcoming)
-Judas (upcoming):
+  alias: Judas (2027)
+Judas (2027):
   steam:
     id: 388860
+Judas (upcoming):
+  alias: Judas (2027)
 Judero:
   cloud:
     steam: true

@@ -21466,6 +21466,9 @@ BioShock:
         workingDir: "<base>/Builds/Release"
   steam:
     id: 7670
+BioShock (2028):
+  steam:
+    id: 4029400
 BioShock 2:
   cloud:
     gog: true
@@ -21620,10 +21623,6 @@ BioShock Infinite:
     "<base>/BioShock3.app":
       - when:
           - os: mac
-            store: steam
-    "<base>/bioshock":
-      - when:
-          - os: linux
             store: steam
   steam:
     id: 8870
