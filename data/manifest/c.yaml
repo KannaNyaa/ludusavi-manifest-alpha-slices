@@ -24042,6 +24042,11 @@ Ciel Nosurge -Ushinawareta Hoshi e Sasagu Uta- DX:
     id: 1477480
 "Ciel Nosurge: Requiem for a Lost Star Deluxe":
   alias: "Ciel Nosurge: Requiem for a Lost Star DX"
+Cinder City:
+  id:
+    lutris: cinder-city
+  steam:
+    id: 4651830
 Cinderella Escape 2 Revenge:
   alias: Cinderella Escape!! Revenge
 Cinderella Escape!:

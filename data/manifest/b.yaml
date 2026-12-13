@@ -43000,6 +43000,8 @@ Bright Memory:
         - os: windows
   gog:
     id: 1394309375
+  id:
+    lutris: bright-memory
   installDir:
     BrightMemory_EP1: {}
   steam:
@@ -43036,6 +43038,7 @@ Bright Memory:
       - 1779097696
       - 1873841175
       - 2096998203
+    lutris: bright-memory-infinite
     steamExtra:
       - 1409670
       - 1554690

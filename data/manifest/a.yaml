@@ -9946,6 +9946,9 @@ Ace Attorney Investigations Collection:
         - config
   steam:
     id: 2401970
+"Ace Attorney: Next Chapter":
+  steam:
+    id: 5785190
 "Ace Combat 7: Skies Unknown":
   cloud:
     steam: true
@@ -40779,6 +40782,12 @@ Arima:
             store: steam
   steam:
     id: 866140
+"Arisen Force: Vonimir":
+  id:
+    steamExtra:
+      - 3293680
+  steam:
+    id: 2359660
 "Arisen: Chronicles of Var'Nagal":
   files:
     "<home>/.config/unity3d/Maratus/ARISEN/*.dat":

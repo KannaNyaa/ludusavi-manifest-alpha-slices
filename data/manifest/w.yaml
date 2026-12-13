@@ -618,6 +618,11 @@ WRC Generations:
         - save
       when:
         - store: steam
+    "<winDocuments>/My Games/WRCG/SAVEDATA":
+      tags:
+        - save
+      when:
+        - os: windows
     "<winDocuments>/My Games/WRCG/UserSettings.cfg":
       tags:
         - config

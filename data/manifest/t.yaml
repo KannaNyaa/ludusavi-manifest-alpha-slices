@@ -39810,6 +39810,16 @@ The Legend of Excalipurr:
     gog: true
     steam: true
   files:
+    "<home>/AppData/Roaming/FALCOM/ED6":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<home>/AppData/Roaming/FALCOM/ED6/config.ini":
+      tags:
+        - config
+      when:
+        - os: windows
     "<home>/Saved Games/FALCOM/ED6":
       tags:
         - save
@@ -70557,6 +70567,11 @@ Tiny Metal:
             store: steam
   steam:
     id: 1102100
+Tiny Misery:
+  id:
+    lutris: tiny-misery
+  steam:
+    id: 4344270
 Tiny Mortals VR:
   installDir:
     Tiny Mortals VR: {}

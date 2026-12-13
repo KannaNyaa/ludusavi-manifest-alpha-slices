@@ -4682,6 +4682,8 @@ Undefeated (2019):
 "Undefeated: Genesis":
   id:
     lutris: undefeated-genesis
+    steamExtra:
+      - 4833720
   steam:
     id: 2088020
 Undefined:

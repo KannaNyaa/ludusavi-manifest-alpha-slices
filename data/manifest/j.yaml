@@ -5867,6 +5867,8 @@ Judas:
 Judas (2023):
   alias: Judas (2027)
 Judas (2027):
+  id:
+    lutris: judas--1
   steam:
     id: 388860
 Judas (upcoming):

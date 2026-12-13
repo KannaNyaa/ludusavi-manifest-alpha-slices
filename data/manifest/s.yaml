@@ -29798,10 +29798,12 @@ Shutter:
   steam:
     id: 359560
 Shutter Story:
-  cloud:
-    steam: true
+  gog:
+    id: 1732375232
   id:
     lutris: shutter-story
+    steamExtra:
+      - 4107750
   steam:
     id: 3798860
 Shuttle Siege:

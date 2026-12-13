@@ -7754,6 +7754,11 @@ Path of Exile 2:
   installDir:
     Path of Exile 2: {}
   launch:
+    "<base>/PathOfExileClient.app":
+      - arguments: "--steam"
+        when:
+          - os: mac
+            store: steam
     "<base>/PathOfExileSteam.exe":
       - arguments: "--nopatch"
         when:
@@ -40320,6 +40325,9 @@ Puppet Story:
   steam:
     id: 631260
 Puppeteer:
+  id:
+    steamExtra:
+      - 4276860
   steam:
     id: 3537960
 PuppetsVR:
