@@ -26106,6 +26106,12 @@ City of God I - Prison Empire:
   steam:
     id: 466860
 City of Heroes:
+  files:
+    "<base>/settings":
+      tags:
+        - config
+      when:
+        - os: windows
   installDir:
     City of Heroes: {}
   launch:
@@ -48081,6 +48087,7 @@ Creatures:
   id:
     gogExtra:
       - 1207658813
+    lutris: creatures
   installDir:
     Creatures The Albian Years: {}
   launch:
@@ -48102,6 +48109,7 @@ Creatures 2:
   id:
     gogExtra:
       - 1207658813
+    lutris: creatures-2
   installDir:
     Creatures The Albian Years: {}
   launch:

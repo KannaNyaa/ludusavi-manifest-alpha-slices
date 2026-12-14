@@ -12310,10 +12310,14 @@ Volvox:
   steam:
     id: 392600
 "Volvy’s Adventure: Reslimed":
+  cloud:
+    steam: true
   files:
-    "<winLocalAppData>/Volvys_Adventure_6/default/*.onion":
+    "<winLocalAppData>/Volvys_Adventure_6/default":
+      tags:
+        - save
       when:
-        - store: steam
+        - os: windows
   installDir:
     Volvy’s Adventure: {}
   launch:

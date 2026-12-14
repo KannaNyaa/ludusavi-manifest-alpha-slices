@@ -13225,9 +13225,11 @@ Wells:
   cloud:
     steam: true
   files:
-    "<base>/package.nw/save/*.rmmzsave":
+    "<base>/package.nw/save":
+      tags:
+        - save
       when:
-        - store: steam
+        - os: windows
   installDir:
     Wendy Quest: {}
   launch:
@@ -29177,9 +29179,8 @@ Wuthering Waves:
   installDir:
     Wuthering Waves: {}
   launch:
-    "<base>/Wuthering Waves.exe":
-      - arguments: "-krqlv=hd"
-        when:
+    "<base>/launcher.exe":
+      - when:
           - bit: 64
             os: windows
             store: steam

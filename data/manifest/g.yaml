@@ -7276,6 +7276,12 @@ Gears of War 4:
         - save
       when:
         - os: windows
+    "<winLocalAppData>/Microsoft.Pender/WarGame/Config":
+      tags:
+        - config
+      when:
+        - os: windows
+          store: microsoft
     "<winLocalAppData>/Packages/Microsoft.Pender_8wekyb3d8bbwe/SystemAppData":
       tags:
         - config
@@ -7773,6 +7779,23 @@ GeminiArms:
             store: steam
   steam:
     id: 981450
+Geminism:
+  cloud:
+    steam: true
+  files:
+    "<home>/AppData/LocalLow/CRAFTWORK/Geminism/Utage/SaveGeminismForeign":
+      tags:
+        - save
+      when:
+        - os: windows
+  installDir:
+    Geminism: {}
+  launch:
+    "<base>/Geminism.exe":
+      - when:
+          - store: steam
+  steam:
+    id: 1467780
 Gems:
   installDir:
     Gems: {}

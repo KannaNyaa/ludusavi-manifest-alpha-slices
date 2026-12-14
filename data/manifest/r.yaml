@@ -37407,6 +37407,40 @@ Rugby 20:
         workingDir: "<base>/Exe"
   steam:
     id: 846730
+Rugby 22:
+  files:
+    "<base>/Data/Save":
+      when:
+        - store: steam
+  id:
+    lutris: rugby-22
+  installDir:
+    Rugby 22: {}
+  launch:
+    "<base>/Exe/Rugby.exe":
+      - when:
+          - bit: 64
+            os: windows
+            store: steam
+        workingDir: "<base>/Exe"
+  steam:
+    id: 1475850
+Rugby 25:
+  files:
+    "<home>/Saved Games/Rugby 25/**/*.sav":
+      when:
+        - os: windows
+          store: steam
+  installDir:
+    Rugby 25: {}
+  launch:
+    "<base>/rugby24.exe":
+      - when:
+          - bit: 64
+            os: windows
+            store: steam
+  steam:
+    id: 2340870
 Rugby Challenge:
   id:
     lutris: rugby-challenge

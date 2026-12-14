@@ -29806,6 +29806,9 @@ Shutter Story:
       - 4107750
   steam:
     id: 3798860
+"Shuttered: The Lost Tape":
+  steam:
+    id: 3617710
 Shuttle Siege:
   files:
     "<winLocalAppData>/ShuttleSiege":

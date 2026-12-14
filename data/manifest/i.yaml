@@ -970,7 +970,7 @@ I Misteri di Maggia:
   files:
     "<winDocuments>/Savegames/I Misteri di Maggia":
       tags:
-        - config
+        - save
       when:
         - os: windows
   installDir:
@@ -980,6 +980,10 @@ I Misteri di Maggia:
       - when:
           - os: windows
             store: steam
+  registry:
+    HKEY_CURRENT_USER/Software/VB and VBA Program Settings/Software/I Misteri di Maggia:
+      tags:
+        - config
   steam:
     id: 796400
 I Pay No Rent:
