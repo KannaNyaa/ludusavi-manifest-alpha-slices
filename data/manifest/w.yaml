@@ -28197,6 +28197,9 @@ Worms World Party Remastered:
         - config
   steam:
     id: 270910
+"Worms: Galactic Tactics":
+  steam:
+    id: 3278930
 Wormster Dash:
   installDir:
     Wormster Dash: {}

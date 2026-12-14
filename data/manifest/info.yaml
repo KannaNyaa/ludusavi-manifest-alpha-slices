@@ -1,7 +1,7 @@
 # Ludusavi manifest shard index - generated file, do not edit.
 # https://github.com/mtkennerly/ludusavi-manifest for the source data.
 formatVersion: 1
-generatedAt: "2026-12-13T09:08:03Z"
+generatedAt: "2026-12-14T01:01:48Z"
 generator: "ludusavi-manifest-shards"
 
 source:
@@ -9,28 +9,28 @@ source:
   ref: "master"
   file: "data/manifest.yaml"
   url: "https://raw.githubusercontent.com/mtkennerly/ludusavi-manifest/master/data/manifest.yaml"
-  etag: "\"633ae2e1c1e24a0d40d68151a45dcc5846d80dbc8c7459e17a1aa2806ac133f6\""
+  etag: "\"87912b7aef5aeb547635a068dc9f229465aaf730808454787096271229d7e7fb\""
   lastModified: ""
-  sha256: "e5169670416fdb35400d50c8b5fad185bfd6040324e2ed9875dbafa4828edb2e"
-  sizeBytes: 17862027
-  lines: 889631
+  sha256: "b5a31a27399261dfd3b0333f6e9cc3034a055cfd88736948d6a906c6e414e075"
+  sizeBytes: 17862650
+  lines: 889667
 
 manifest:
-  games: 53674
+  games: 53679
   shards: 29
   files: 30
-  bytes: 17862139
+  bytes: 17862762
   withSaveTag: 13722
   sections:
     alias: 1141
     cloud: 15827
     files: 22715
     gog: 5639
-    id: 10395
-    installDir: 44091
-    launch: 39823
+    id: 10398
+    installDir: 44092
+    launch: 39824
     registry: 2870
-    steam: 49470
+    steam: 49475
 
 sharding:
   rule: "first-character"
@@ -57,9 +57,9 @@ shards:
   - path: "c.yaml"
     key: "C"
     group: "letter"
-    games: 3509
-    bytes: 1193944
-    sha256: "b137a30270bce8441b262b993de6074c84a2e4e2f39214a9ce64f8120b5b9ec1"
+    games: 3510
+    bytes: 1194276
+    sha256: "6cc9c834649540fc97fd7d610d697ac705f866900e9834ec2b3afb1f3fa82924"
     first: "C"
     last: "CyubeVR"
   - path: "d.yaml"
@@ -129,9 +129,9 @@ shards:
   - path: "k.yaml"
     key: "K"
     group: "letter"
-    games: 931
-    bytes: 310391
-    sha256: "aa46efd9545c17ef7d1fcdcde6463683f039429a9d38a424352d68e4c413641b"
+    games: 932
+    bytes: 310470
+    sha256: "8d26e040eefff56db5386b1b810915b192c2e806d0ff10411d7adf148da22d40"
     first: "K Station"
     last: "Kōmori Fruit Rush"
   - path: "l.yaml"
@@ -185,17 +185,17 @@ shards:
   - path: "r.yaml"
     key: "R"
     group: "letter"
-    games: 2487
-    bytes: 820130
-    sha256: "f17d5b5fbbb5f315b89b296bc3827b798d9d3434e57078a6af5ac923a04919d1"
+    games: 2488
+    bytes: 820215
+    sha256: "16371e6a1d076df12c2f55ec35465173835de6c7bded517356e84f6efdde4b99"
     first: "R Academy"
     last: "RŌA"
   - path: "s.yaml"
     key: "S"
     group: "letter"
-    games: 5957
-    bytes: 2066641
-    sha256: "8450aafdb7e5c9937d2bc7dd40e0b5ee92661cbd2d2b20952483578e4fc5741a"
+    games: 5958
+    bytes: 2066716
+    sha256: "fa47460900c7c49d489882ec2827c1f4e4031fd569a467aab10f5f1a438eacbb"
     first: "S-COPTER: Trials of Quick Fingers and Logic"
     last: "Söldner: Secret Wars Remastered"
   - path: "symbols.yaml"
@@ -241,9 +241,9 @@ shards:
   - path: "w.yaml"
     key: "W"
     group: "letter"
-    games: 1722
-    bytes: 594643
-    sha256: "208161461127e3d6590ca04fadbcdce9444511e0af695685dda3fb620a859ce4"
+    games: 1723
+    bytes: 594695
+    sha256: "3772bf83062bcfaf98d4e3580136c836501609ff47f0dd80119d23748d5c7b63"
     first: "W. T. B."
     last: "Włatcy móch: Wrzód na dópie"
   - path: "x.yaml"

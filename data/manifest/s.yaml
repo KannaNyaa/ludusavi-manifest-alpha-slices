@@ -91182,6 +91182,12 @@ Super Hockey Ball:
     steam: true
   steam:
     id: 738950
+Super Hole:
+  id:
+    steamExtra:
+      - 4888610
+  steam:
+    id: 4868890
 "Super Hop 'N' Bop ULTRA":
   installDir:
     "Super Hop 'N' Bop ULTRA": {}

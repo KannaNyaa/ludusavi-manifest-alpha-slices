@@ -4441,6 +4441,12 @@ Keyboard Warrior:
             store: steam
   steam:
     id: 747120
+Keycap Keycap!:
+  id:
+    steamExtra:
+      - 5270560
+  steam:
+    id: 5082580
 Keyg:
   cloud:
     steam: true

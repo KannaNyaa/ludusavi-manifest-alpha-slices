@@ -26105,6 +26105,21 @@ City of God I - Prison Empire:
             store: steam
   steam:
     id: 466860
+City of Heroes:
+  installDir:
+    City of Heroes: {}
+  launch:
+    "<base>/City of Heroes.app":
+      - when:
+          - os: mac
+            store: steam
+    "<base>/Installer/NCWLauncherSetup.exe":
+      - arguments: /InstallOrRun=CityOfHeroes
+        when:
+          - os: windows
+            store: steam
+  steam:
+    id: 29500
 "City of Jade: Imperial Frontier":
   installDir:
     City Of Jade Imperial Frontier: {}

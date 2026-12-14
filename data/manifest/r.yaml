@@ -16797,6 +16797,12 @@ Remnants of Naezith:
             store: steam
   steam:
     id: 590590
+"Remnants of R'lyeh":
+  id:
+    steamExtra:
+      - 1794010
+  steam:
+    id: 1794000
 Remnants of The Arcane:
   installDir:
     Remnants of The Arcane: {}
