@@ -4778,6 +4778,34 @@ Eden*:
             store: steam
   steam:
     id: 315810
+"Edenfall: Legacy of the First Wardens":
+  cloud:
+    steam: true
+  files:
+    "<winLocalAppData>/Edenfall/Saved/Config/Windows":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<winLocalAppData>/Edenfall/Saved/SaveGames":
+      tags:
+        - save
+      when:
+        - os: windows
+  id:
+    lutris: edenfall-legacy-of-the-first-wardens
+  installDir:
+    Edenfall: {}
+  launch:
+    "<base>/Edenfall.exe":
+      - when:
+          - store: steam
+      - arguments: "-dx11"
+        when:
+          - os: linux
+            store: steam
+  steam:
+    id: 2249060
 "Edengate: The Edge of Life":
   cloud:
     steam: true

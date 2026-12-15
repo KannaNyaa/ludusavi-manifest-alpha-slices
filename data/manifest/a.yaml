@@ -37541,6 +37541,13 @@ Apple Picker:
   id:
     steamExtra:
       - 4715760
+  installDir:
+    Apple Picker: {}
+  launch:
+    "<base>/Apple Picker.exe":
+      - when:
+          - os: windows
+            store: steam
   steam:
     id: 4573410
 Apple Pop:

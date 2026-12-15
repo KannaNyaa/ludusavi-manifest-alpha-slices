@@ -21370,6 +21370,8 @@ Planet Explorers:
         - config
       when:
         - os: linux
+  id:
+    lutris: planet-explorers
   installDir:
     Planet Explorers: {}
   launch:

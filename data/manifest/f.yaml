@@ -29482,6 +29482,31 @@ Fossilized Wonders:
           - store: steam
   steam:
     id: 3671710
+Fostering Apocalypse:
+  cloud:
+    steam: true
+  files:
+    "<home>/AppData/LocalLow/Incisor Studios/Fostering Apocalypse/Saves/**/*.json":
+      when:
+        - os: windows
+          store: steam
+    "<home>/Library/Application Support/unity.IncisorStudios.FosteringApocalypse/*.json":
+      when:
+        - os: mac
+          store: steam
+  installDir:
+    Fostering Apocalypse: {}
+  launch:
+    "<base>/Fostering Apocalypse.app/Contents/MacOS/Fostering Apocalypse":
+      - when:
+          - os: mac
+            store: steam
+    "<base>/Fostering Apocalypse.exe":
+      - when:
+          - os: windows
+            store: steam
+  steam:
+    id: 1667490
 Foto Flash:
   files:
     "<winLocalAppData>/FotoFlash":

@@ -52568,6 +52568,23 @@ Crush Your Enemies:
         - save
       when:
         - os: windows
+  installDir:
+    Crush Zone Demolition Derby: {}
+  launch:
+    "<base>/CZDD.app/Contents/MacOS/Crush Zone Demolition Derby":
+      - when:
+          - os: mac
+            store: steam
+    "<base>/Crush Zone Demolition Derby.exe":
+      - when:
+          - bit: 64
+            os: windows
+            store: steam
+    "<base>/Crush Zone Demolition Derby.x86_64":
+      - when:
+          - bit: 64
+            os: linux
+            store: steam
   registry:
     "HKEY_CURRENT_USER/Software/Desert Beagle/Crush Zone: Demolition Derby":
       tags:
