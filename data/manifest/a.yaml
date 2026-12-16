@@ -41239,6 +41239,22 @@ Arktrum:
             store: steam
   steam:
     id: 1180960
+"Arktwend: The Forgotten Realm":
+  files:
+    "<base>/Morrowind.ini":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<base>/Saves":
+      tags:
+        - save
+      when:
+        - os: windows
+  registry:
+    HKEY_LOCAL_MACHINE/SOFTWARE/WOW6432Node/Bethesda Softworks/Morrowind:
+      tags:
+        - config
 Arlo The Rabbit:
   id:
     lutris: arlo-the-rabbit

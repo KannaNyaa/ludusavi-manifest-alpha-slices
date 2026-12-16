@@ -3626,6 +3626,9 @@ Tainted Fate:
     id: 858250
 Tainted Grail:
   alias: "Tainted Grail: Conquest"
+"Tainted Grail: A King Foretold":
+  steam:
+    id: 5636180
 "Tainted Grail: Conquest":
   cloud:
     gog: true
@@ -63889,9 +63892,12 @@ Thief Simulator:
   gog:
     id: 2020235723
   id:
+    lutris: thief-simulator
     steamExtra:
       - 1840650
       - 2518240
+      - 4835600
+      - 4874500
   installDir:
     Thief Simulator: {}
   launch:
@@ -63933,6 +63939,10 @@ Thief Simulator 2:
 Thief Simulator 3:
   cloud:
     steam: true
+  id:
+    lutris: thief-simulator-3
+    steamExtra:
+      - 5100440
   steam:
     id: 3223070
 Thief Simulator VR:

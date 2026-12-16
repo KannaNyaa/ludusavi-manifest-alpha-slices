@@ -7862,8 +7862,19 @@ Sanitarium:
   steam:
     id: 284050
 Sanitarium Enhanced:
+  files:
+    "<home>/AppData/LocalLow/Ziggurat Interactive/Sanitarium/Steam/<storeUserId>":
+      when:
+        - store: steam
   gog:
     id: 1517593592
+  installDir:
+    Sanitarium Enhanced: {}
+  launch:
+    "<base>/Sanitarium.exe":
+      - when:
+          - bit: 64
+            store: steam
   steam:
     id: 4980620
 Sanitarium Rush:

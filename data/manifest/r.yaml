@@ -11016,6 +11016,7 @@ Reanimal:
       - 1265251347
       - 1432983998
       - 1740138148
+      - 2102105696
       - 2106070936
     lutris: reanimal
     steamExtra:
@@ -11025,6 +11026,7 @@ Reanimal:
       - 4351720
       - 4430060
       - 4733900
+      - 4733910
   installDir:
     REANIMAL: {}
   launch:
