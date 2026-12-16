@@ -7862,12 +7862,16 @@ Sanitarium:
   steam:
     id: 284050
 Sanitarium Enhanced:
+  cloud:
+    gog: true
+    steam: true
   files:
     "<home>/AppData/LocalLow/Ziggurat Interactive/Sanitarium/Steam/<storeUserId>":
       when:
         - store: steam
-  gog:
-    id: 1517593592
+  id:
+    gogExtra:
+      - 1904413710
   installDir:
     Sanitarium Enhanced: {}
   launch:
@@ -65459,6 +65463,10 @@ Squad Z:
   steam:
     id: 784030
 Squadron 42:
+  cloud:
+    steam: true
+  id:
+    lutris: squadron-42
   steam:
     id: 4045720
 Squadron 51:
@@ -81440,6 +81448,13 @@ Stratoscape:
             store: steam
   steam:
     id: 355490
+"Strawberry Shortcake: The Sweet Dreams Game":
+  files:
+    "<base>/general.cfg":
+      tags:
+        - config
+      when:
+        - os: windows
 Strawberry Vinegar:
   files:
     "<base>/game/saves":

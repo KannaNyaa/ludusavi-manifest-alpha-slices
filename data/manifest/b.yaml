@@ -4958,13 +4958,16 @@ Ballionaire:
   cloud:
     steam: true
   files:
-    "<home>/.local/share/godot/app_userdata/Ballionaire/*.cloud.sav":
+    "<winAppData>/Godot/app_userdata/ballionaire/*settings*.sav":
+      tags:
+        - config
       when:
-        - os: linux
-          store: steam
-    "<winAppData>/Godot/app_userdata/ballionaire/*.cloud.sav":
+        - os: windows
+    "<winAppData>/Godot/app_userdata/ballionaire/profile*.sav":
+      tags:
+        - save
       when:
-        - store: steam
+        - os: windows
   id:
     lutris: ballionaire
   installDir:
@@ -21630,6 +21633,8 @@ BioShock Infinite:
   steam:
     id: 8870
 BioShock Remastered:
+  alias: "BioShock: Legacy Edition"
+"BioShock: Legacy Edition":
   cloud:
     gog: true
     steam: true
@@ -23907,6 +23912,7 @@ Black Forest:
 "Black Geyser: Couriers of Darkness":
   cloud:
     gog: true
+    steam: true
   files:
     "<home>/.config/unity3d/GrapeOcean/BlackGeyser/data":
       tags:

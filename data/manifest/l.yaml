@@ -22801,6 +22801,11 @@ Lost Borderline:
             store: steam
   steam:
     id: 837280
+Lost Boys of Mottistone:
+  cloud:
+    steam: true
+  steam:
+    id: 4265090
 Lost Bros:
   installDir:
     Lost Bros: {}

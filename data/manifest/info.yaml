@@ -1,7 +1,7 @@
 # Ludusavi manifest shard index - generated file, do not edit.
 # https://github.com/mtkennerly/ludusavi-manifest for the source data.
 formatVersion: 1
-generatedAt: "2026-12-16T09:30:44Z"
+generatedAt: "2026-12-16T22:39:02Z"
 generator: "ludusavi-manifest-shards"
 
 source:
@@ -9,28 +9,28 @@ source:
   ref: "master"
   file: "data/manifest.yaml"
   url: "https://raw.githubusercontent.com/mtkennerly/ludusavi-manifest/master/data/manifest.yaml"
-  etag: "\"eb0b8aecac7e145d43007036c91f72f9bfd30282c4ead6b292e85f82e8855acb\""
+  etag: "\"d7ea3db53c0ffa1490d9dca0beacccd179f6f11699b7e7882f2a0a34b4c81243\""
   lastModified: ""
-  sha256: "fc101886a34fff8c69af516e4a391ef1561546670b88f544eb4499fb557265a0"
-  sizeBytes: 17866760
-  lines: 889863
+  sha256: "700cba743d3e0493192f77a38c141efc42bf58b2ec3bc01f9a3a189a0d5f129e"
+  sizeBytes: 17869046
+  lines: 889965
 
 manifest:
-  games: 53687
+  games: 53691
   shards: 29
   files: 30
-  bytes: 17866872
-  withSaveTag: 13728
+  bytes: 17869158
+  withSaveTag: 13731
   sections:
-    alias: 1141
-    cloud: 15831
-    files: 22723
+    alias: 1142
+    cloud: 15835
+    files: 22726
     gog: 5639
-    id: 10402
+    id: 10408
     installDir: 44100
     launch: 39832
     registry: 2872
-    steam: 49482
+    steam: 49484
 
 sharding:
   rule: "first-character"
@@ -49,17 +49,17 @@ shards:
   - path: "b.yaml"
     key: "B"
     group: "letter"
-    games: 3019
-    bytes: 991657
-    sha256: "d78bf2a8b7accb7e173ad50f9109c80a9e51aa5818ecba3fbd74927cab62cd67"
+    games: 3020
+    bytes: 991768
+    sha256: "844cbcb5563046f5ec173cca1a1c89809cd1640a9739f232112481f8b7153d02"
     first: "B"
     last: "B画少说"
   - path: "c.yaml"
     key: "C"
     group: "letter"
     games: 3510
-    bytes: 1194861
-    sha256: "a0c95d928fab37a0d4d8a0cd4df8d8c56e84eaf0ce85c77f0c0af446aa183d00"
+    bytes: 1194874
+    sha256: "f54651671c7c45b8138af6dd9960a3d0eceaa2fdcf67359a0f9d52ab7ed2e349"
     first: "C"
     last: "CyubeVR"
   - path: "d.yaml"
@@ -90,8 +90,8 @@ shards:
     key: "F"
     group: "letter"
     games: 2261
-    bytes: 765280
-    sha256: "97f02117b55b218ea04af62f366ce19c954f8135ffc2f1076cbf61319b462aa6"
+    bytes: 765305
+    sha256: "326f84bdf67354e7049f3c229e50a637b0bda5d4944ca38efc5650ebb8034d1d"
     first: "F-1 Drive"
     last: "Fürst Marigor und die Tobis"
   - path: "g.yaml"
@@ -137,17 +137,17 @@ shards:
   - path: "l.yaml"
     key: "L"
     group: "letter"
-    games: 1835
-    bytes: 609232
-    sha256: "a688dd5f45f81ea2a1eeffeea617c6e3ccb57844b9b0e511d5b148735dca49d0"
+    games: 1836
+    bytes: 609307
+    sha256: "ab6b98be87f941a0aa0ce4e7a254183c816fa1612f33a6aeaccef2ae2ad9b47d"
     first: "L U N E"
     last: "Lá Camila: A VR Experience"
   - path: "m.yaml"
     key: "M"
     group: "letter"
     games: 3193
-    bytes: 1031807
-    sha256: "a6c2021ea2c07f4115167cccba404d17ce6d8c06f898d789c8612f4cc053289b"
+    bytes: 1032151
+    sha256: "a97043269cf9dee398b0ccf0bb220f11f4ecf433da70f63dabd714bdd11130d1"
     first: "M Mania"
     last: "Möbius Front '83"
   - path: "n.yaml"
@@ -193,9 +193,9 @@ shards:
   - path: "s.yaml"
     key: "S"
     group: "letter"
-    games: 5959
-    bytes: 2067036
-    sha256: "51a08cf981a85bb51cffedd9b6121e4c609db714266cdd19033a3d5ade9ddcc6"
+    games: 5960
+    bytes: 2067288
+    sha256: "9a499ec1659e21780fe1e6b3e8e79d06d6d9bff0636685a2da0c4ac47fd1ae2b"
     first: "S-COPTER: Trials of Quick Fingers and Logic"
     last: "Söldner: Secret Wars Remastered"
   - path: "symbols.yaml"
@@ -209,9 +209,9 @@ shards:
   - path: "t.yaml"
     key: "T"
     group: "letter"
-    games: 5564
-    bytes: 1956188
-    sha256: "975dba3183f273e71fe3bd4fda337a99d31466c2b5398d743fbbc482449bf4d9"
+    games: 5565
+    bytes: 1957638
+    sha256: "5687efde95d67813e4d677fa4713598d28ce90f6150fb4382bc9c284b79efdbd"
     first: "T Simulator"
     last: "Tzompantli"
   - path: "u.yaml"
@@ -234,8 +234,8 @@ shards:
     key: "V"
     group: "letter"
     games: 940
-    bytes: 262823
-    sha256: "2c1349d807b8bbeb519b7d24911d34edbe8ecf176780d6f51af30324dcb1389c"
+    bytes: 262839
+    sha256: "bded135023c71ad012e57d53d137b59665d638e26e5d453c30d4c5d627c9e8c4"
     first: "V"
     last: "Vzerthos: The Heir of Thunder"
   - path: "w.yaml"

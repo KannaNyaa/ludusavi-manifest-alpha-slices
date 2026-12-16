@@ -12254,12 +12254,17 @@ Marvel Rivals:
         - config
       when:
         - os: windows
-    "<winLocalAppData>/Marvel/Saved/Saved/Config/MarvelUserSetting.ini":
+    "<winLocalAppData>/Marvel/Saved/Saved/Config/MarvelUserSetting.json":
       tags:
         - config
       when:
         - os: windows
-    "<winLocalAppData>/Marvel/Saved/Saved/Config/{id}/MarvelUserSetting.ini":
+    "<winLocalAppData>/Marvel/Saved/Saved/Config/{id}/MarvelUserSetting.json":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<winLocalAppData>/Marvel/Saved/user_configs/{id}/navigation_red_dot":
       tags:
         - config
       when:
@@ -12286,7 +12291,7 @@ Marvel Rivals:
     id: 2767030
 Marvel Snap:
   files:
-    "<home>/AppData/LocalLow/Second Dinner/SNAP":
+    "<home>/AppData/LocalLow/Second Dinner/SNAP/Standalone":
       tags:
         - save
       when:
@@ -17668,6 +17673,12 @@ Medieval Dynasty:
         - save
       when:
         - os: windows
+    "<winLocalAppData>/packages/ToplitzProductionsGmbH.MedievalDynasty_xk3erba5yp89y/SystemAppData/wgs":
+      tags:
+        - save
+      when:
+        - os: windows
+          store: microsoft
   gog:
     id: 1224667888
   id:

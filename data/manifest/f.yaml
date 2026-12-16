@@ -15513,6 +15513,8 @@ Final Fantasy VII:
       tags:
         - config
 Final Fantasy VII (2012):
+  cloud:
+    steam: true
   files:
     "<winDocuments>/Square Enix/FINAL FANTASY VII Steam/ff7*.cfg":
       tags:

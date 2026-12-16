@@ -3627,6 +3627,8 @@ Tainted Fate:
 Tainted Grail:
   alias: "Tainted Grail: Conquest"
 "Tainted Grail: A King Foretold":
+  gog:
+    id: 1998038420
   steam:
     id: 5636180
 "Tainted Grail: Conquest":
@@ -9849,6 +9851,8 @@ Tekken 7:
         - save
       when:
         - os: windows
+  id:
+    lutris: tekken-7
   installDir:
     TEKKEN 7: {}
   launch:
@@ -24188,6 +24192,26 @@ The Dark Heart of Uukrul:
 The Dark Inside Me:
   cloud:
     steam: true
+  files:
+    "<base>/config.ini":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<winLocalAppData>/Blue Arc Studios/The Dark Inside Me - Chapter 1/Savegames":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<winLocalAppData>/Blue Arc Studios/The Dark Inside Me - Chapter 1/config.ini":
+      tags:
+        - config
+      when:
+        - os: windows
+  id:
+    lutris: the-dark-inside-me
+    steamExtra:
+      - 858230
   installDir:
     The Dark Inside Me: {}
   launch:
@@ -24197,6 +24221,27 @@ The Dark Inside Me:
             store: steam
   steam:
     id: 345230
+"The Dark Inside Me: Chapter II":
+  files:
+    "<base>/config.ini":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<winLocalAppData>/Blue Arc Studios/The Dark Inside Me - Chapter 2/Savegames":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<winLocalAppData>/Blue Arc Studios/The Dark Inside Me - Chapter 2/config.ini":
+      tags:
+        - config
+      when:
+        - os: windows
+  id:
+    lutris: the-dark-inside-me-chapter-ii
+  steam:
+    id: 1263750
 The Dark Legions:
   installDir:
     The Dark Legions: {}
@@ -29389,12 +29434,22 @@ The Final Take:
     id: 400510
 The Finals:
   files:
-    "<winLocalAppData>/Discovery/Saved":
+    "<winLocalAppData>/Discovery/Saved/Config/WindowsClient":
       tags:
         - config
       when:
         - os: windows
-    "<winLocalAppData>/Discovery_Entrophy/Saved":
+    "<winLocalAppData>/Discovery/Saved/SaveGames":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<winLocalAppData>/Discovery_Entrophy/Saved/Config/WindowsClient":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<winLocalAppData>/Discovery_Entrophy/Saved/SaveGames":
       tags:
         - config
       when:
@@ -63926,7 +63981,9 @@ Thief Simulator 2:
       when:
         - os: windows
   id:
+    lutris: thief-simulator-2
     steamExtra:
+      - 2272420
       - 3027860
   installDir:
     Thief Simulator 2: {}
@@ -73584,6 +73641,7 @@ Toltec and the mysteries of the Secret Island:
       when:
         - os: windows
   id:
+    lutris: ghost-recon-breakpoint
     steamExtra:
       - 2231410
   installDir:
@@ -73613,6 +73671,7 @@ Toltec and the mysteries of the Secret Island:
       when:
         - os: windows
   id:
+    lutris: tom-clancys-ghost-recon-phantoms-eu
     steamExtra:
       - 272350
   steam:
@@ -81171,6 +81230,9 @@ Toxic Bunny HD:
   steam:
     id: 305010
 Toxic Crusaders:
+  id:
+    steamExtra:
+      - 4117350
   steam:
     id: 2303850
 Toxic Plumbing:

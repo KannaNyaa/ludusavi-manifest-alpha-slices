@@ -13981,12 +13981,12 @@ Caves of Qud:
       when:
         - os: windows
           store: steam
-    "<home>/Library/Application Support/com.FreeholdGames.CavesOfQud/PlayerOptions.json":
+    "<home>/Library/Application Support/com.FreeholdGames.CavesOfQud/Local/PlayerOptions.json":
       tags:
         - config
       when:
         - os: mac
-    "<home>/Library/Application Support/com.FreeholdGames.CavesOfQud/Saves":
+    "<home>/Library/Application Support/com.FreeholdGames.CavesOfQud/Synced/Saves":
       tags:
         - save
       when:
