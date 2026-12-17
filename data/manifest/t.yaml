@@ -92329,6 +92329,24 @@ Tug:
             store: steam
   steam:
     id: 277930
+"Tugboat's Boneventure":
+  cloud:
+    steam: true
+  files:
+    "<root>/userdata/<storeUserId>/1959420/remote/options.txt":
+      tags:
+        - config
+      when:
+        - os: windows
+          store: steam
+    "<root>/userdata/<storeUserId>/1959420/remote/save.txt":
+      tags:
+        - save
+      when:
+        - os: windows
+          store: steam
+  steam:
+    id: 1959420
 Tuition:
   installDir:
     Tuition: {}

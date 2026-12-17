@@ -12254,17 +12254,12 @@ Marvel Rivals:
         - config
       when:
         - os: windows
-    "<winLocalAppData>/Marvel/Saved/Saved/Config/MarvelUserSetting.json":
+    "<winLocalAppData>/Marvel/Saved/Saved/Config":
       tags:
         - config
       when:
         - os: windows
-    "<winLocalAppData>/Marvel/Saved/Saved/Config/{id}/MarvelUserSetting.json":
-      tags:
-        - config
-      when:
-        - os: windows
-    "<winLocalAppData>/Marvel/Saved/user_configs/{id}/navigation_red_dot":
+    "<winLocalAppData>/Marvel/Saved/user_configs/<storeUserId>/navigation_red_dot":
       tags:
         - config
       when:
@@ -43276,6 +43271,15 @@ Moysenland:
   steam:
     id: 1148110
 "Mozart: The Conspirators of Prague":
+  files:
+    "<base>/EXTDataSave":
+      tags:
+        - config
+        - save
+      when:
+        - os: windows
+  id:
+    lutris: mozart-the-conspirators-of-prague
   installDir:
     Mozart Requiem: {}
   launch:

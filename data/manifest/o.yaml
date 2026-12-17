@@ -11050,7 +11050,12 @@ Opus Mortem:
   cloud:
     steam: true
   files:
-    "<home>/AppData/LocalLow/SIGONO/OPUS_ Rocket of Whispers/FogOfWarSaves/FogOfWar_*.sav":
+    "<home>/AppData/LocalLow/SIGONO/OPUS_Rocket of Whispers/FogOfWarSaves/FogOfWar_*.sav":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<home>/AppData/LocalLow/SIGONO_GOG/OPUS_Rocket of Whispers/FogOfWarSaves/FogOfWar_*.sav":
       tags:
         - save
       when:
@@ -11078,7 +11083,10 @@ Opus Mortem:
           - os: windows
             store: steam
   registry:
-    HKEY_CURRENT_USER/Software/SIGONO/OPUS_ Rocket of Whispers:
+    "HKEY_CURRENT_USER/Software/SIGONO/OPUS: Rocket of Whispers":
+      tags:
+        - config
+    "HKEY_CURRENT_USER/Software/SIGONO_GOG/OPUS: Rocket of Whispers":
       tags:
         - config
   steam:

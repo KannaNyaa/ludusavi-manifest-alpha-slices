@@ -1,7 +1,7 @@
 # Ludusavi manifest shard index - generated file, do not edit.
 # https://github.com/mtkennerly/ludusavi-manifest for the source data.
 formatVersion: 1
-generatedAt: "2026-12-16T22:39:02Z"
+generatedAt: "2026-12-17T19:46:17Z"
 generator: "ludusavi-manifest-shards"
 
 source:
@@ -9,28 +9,28 @@ source:
   ref: "master"
   file: "data/manifest.yaml"
   url: "https://raw.githubusercontent.com/mtkennerly/ludusavi-manifest/master/data/manifest.yaml"
-  etag: "\"d7ea3db53c0ffa1490d9dca0beacccd179f6f11699b7e7882f2a0a34b4c81243\""
+  etag: "\"55a0ab75c8f3266cf3d1b86c9ed463524409531848bdf4e50f339d60f9cb4b8e\""
   lastModified: ""
-  sha256: "700cba743d3e0493192f77a38c141efc42bf58b2ec3bc01f9a3a189a0d5f129e"
-  sizeBytes: 17869046
-  lines: 889965
+  sha256: "497567e43e294b9577ad025a32645c469d8c39c17a00d7ff0f4329d93e141a32"
+  sizeBytes: 17869756
+  lines: 889998
 
 manifest:
-  games: 53691
+  games: 53693
   shards: 29
   files: 30
-  bytes: 17869158
-  withSaveTag: 13731
+  bytes: 17869868
+  withSaveTag: 13733
   sections:
     alias: 1142
-    cloud: 15835
-    files: 22726
+    cloud: 15836
+    files: 22728
     gog: 5639
-    id: 10408
+    id: 10409
     installDir: 44100
     launch: 39832
     registry: 2872
-    steam: 49484
+    steam: 49486
 
 sharding:
   rule: "first-character"
@@ -41,9 +41,9 @@ shards:
   - path: "a.yaml"
     key: "A"
     group: "letter"
-    games: 3330
-    bytes: 1120878
-    sha256: "89edb33f3246b75289bc737b6f60d14f1d1e8a2c7edc1360bf1a62317e3ea683"
+    games: 3331
+    bytes: 1120944
+    sha256: "90168200b56a35c1c7ad8e492c9a4025ce4d95ab88aca921d54a4e3f067cafed"
     first: "A Bastard's Tale"
     last: "Azusa RP Online"
   - path: "b.yaml"
@@ -146,8 +146,8 @@ shards:
     key: "M"
     group: "letter"
     games: 3193
-    bytes: 1032151
-    sha256: "a97043269cf9dee398b0ccf0bb220f11f4ecf433da70f63dabd714bdd11130d1"
+    bytes: 1032160
+    sha256: "62dd44be9b1a003da563c648a0a2f8e7b7058f10916fcbf6897c9bae5d7aed13"
     first: "M Mania"
     last: "Möbius Front '83"
   - path: "n.yaml"
@@ -162,8 +162,8 @@ shards:
     key: "O"
     group: "letter"
     games: 1083
-    bytes: 359217
-    sha256: "143945a4d5fe1c8cf7c6cd63d92c4ad0a4fdfb771b8a11b6de4c7c8da502b83c"
+    bytes: 359473
+    sha256: "5c8d39e0ec3bc034051c1e40562ee3319fdedc9261ca785556e8d8bca8194e7b"
     first: "O Rei"
     last: "Ozymandias"
   - path: "p.yaml"
@@ -209,9 +209,9 @@ shards:
   - path: "t.yaml"
     key: "T"
     group: "letter"
-    games: 5565
-    bytes: 1957638
-    sha256: "5687efde95d67813e4d677fa4713598d28ce90f6150fb4382bc9c284b79efdbd"
+    games: 5566
+    bytes: 1958017
+    sha256: "bc22f9b091aedd4dfa2b6dc524e2df45f93c0f5decafe933819a353136a66d3e"
     first: "T Simulator"
     last: "Tzompantli"
   - path: "u.yaml"
