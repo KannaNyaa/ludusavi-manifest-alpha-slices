@@ -58702,6 +58702,11 @@ Cyberpunk 2077:
     gog: true
     steam: true
   files:
+    "<base>/r6/config":
+      tags:
+        - config
+      when:
+        - os: windows
     "<home>/Library/Application Support/CD Projekt Red/Cyberpunk 2077":
       tags:
         - config

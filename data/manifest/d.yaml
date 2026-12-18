@@ -43170,6 +43170,24 @@ Drag Star!:
             store: steam
   steam:
     id: 1016630
+Draggable:
+  files:
+    "<home>/AppData/LocalLow/nomorevalid_cherrybyte/DRAGGABLE/Draggable":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<home>/AppData/LocalLow/nomorevalid_cherrybyte/DRAGGABLE/Draggable/progress.json":
+      tags:
+        - config
+      when:
+        - os: windows
+  registry:
+    HKEY_CURRENT_USER/Software/nomorevalid_cherrybyte/DRAGGABLE:
+      tags:
+        - config
+  steam:
+    id: 5786220
 Draggo:
   files:
     "<base>/Game.ini":

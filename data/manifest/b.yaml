@@ -23936,6 +23936,8 @@ Black Forest:
         - os: windows
   gog:
     id: 1342464301
+  id:
+    lutris: black-geyser-couriers-of-darkness
   installDir:
     Black Geyser Couriers of Darkness: {}
   launch:

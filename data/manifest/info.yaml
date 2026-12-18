@@ -1,7 +1,7 @@
 # Ludusavi manifest shard index - generated file, do not edit.
 # https://github.com/mtkennerly/ludusavi-manifest for the source data.
 formatVersion: 1
-generatedAt: "2026-12-18T09:43:44Z"
+generatedAt: "2026-12-18T19:48:14Z"
 generator: "ludusavi-manifest-shards"
 
 source:
@@ -9,28 +9,28 @@ source:
   ref: "master"
   file: "data/manifest.yaml"
   url: "https://raw.githubusercontent.com/mtkennerly/ludusavi-manifest/master/data/manifest.yaml"
-  etag: "\"d99cf5d319da46ec12d827cca0cf0dd4b60832df066a931fa1ebd9b74b9ec1f1\""
+  etag: "\"67867f83b4c77620282126f57483706ca36ac7d90bff10c1e26909158b365711\""
   lastModified: ""
-  sha256: "4412451bfbdff314a6c2ff42c510ff39bb6e74c304697b994e7219c936b92ebe"
-  sizeBytes: 17870662
-  lines: 890051
+  sha256: "91767f68953a76f9dee53055e687c2f494617fb1ca37ca79e930ccb7870cea8f"
+  sizeBytes: 17872228
+  lines: 890126
 
 manifest:
-  games: 53695
+  games: 53699
   shards: 29
   files: 30
-  bytes: 17870774
-  withSaveTag: 13736
+  bytes: 17872340
+  withSaveTag: 13740
   sections:
     alias: 1142
-    cloud: 15841
-    files: 22731
+    cloud: 15842
+    files: 22735
     gog: 5639
-    id: 10411
+    id: 10413
     installDir: 44100
     launch: 39832
-    registry: 2872
-    steam: 49487
+    registry: 2874
+    steam: 49490
 
 sharding:
   rule: "first-character"
@@ -50,24 +50,24 @@ shards:
     key: "B"
     group: "letter"
     games: 3020
-    bytes: 991768
-    sha256: "844cbcb5563046f5ec173cca1a1c89809cd1640a9739f232112481f8b7153d02"
+    bytes: 991820
+    sha256: "3ec2e0effbd892b756f5190fbe710ffa00163e776d774833099344fb4dcf946f"
     first: "B"
     last: "B画少说"
   - path: "c.yaml"
     key: "C"
     group: "letter"
     games: 3510
-    bytes: 1194897
-    sha256: "cc1e5d64f04a412e7ffc739c40a181d7fd3084ef9578bb0629dc1e45e506c777"
+    bytes: 1194984
+    sha256: "ab9a55f3b1b7e59bdfb70edfc3f213f901781d71834d255c8b7bfcc176feffd0"
     first: "C"
     last: "CyubeVR"
   - path: "d.yaml"
     key: "D"
     group: "letter"
-    games: 3461
-    bytes: 1172094
-    sha256: "418e98192a6b2c8b63f8f5aa4b5e21ce7b1db9dd45c64a9f6ec6a349f3a841b7"
+    games: 3462
+    bytes: 1172531
+    sha256: "485901e11d92806d6d44fb200ea3898cead7e3f899925be30b80f3e0112ce2f9"
     first: "D Series Off Road Racing Simulation"
     last: "Dōkyūsei: Bangin' Summer"
   - path: "digits.yaml"
@@ -153,17 +153,17 @@ shards:
   - path: "n.yaml"
     key: "N"
     group: "letter"
-    games: 1351
-    bytes: 444855
-    sha256: "247b0dacaf0358a7faba76b4f2bcfb7d6e3584fabecd3a0e53c45a0a1480d661"
+    games: 1353
+    bytes: 445618
+    sha256: "6ecfdf78019f92084da1d8e5d35e7c3cc70505ef09397253f47da179e1303c1b"
     first: "N"
     last: "NyxQuest: Kindred Spirits"
   - path: "o.yaml"
     key: "O"
     group: "letter"
-    games: 1083
-    bytes: 359473
-    sha256: "5c8d39e0ec3bc034051c1e40562ee3319fdedc9261ca785556e8d8bca8194e7b"
+    games: 1084
+    bytes: 359700
+    sha256: "364ae2c37adc5f6969cb88f46b63859344a055d721d0c539771766bc613d7797"
     first: "O Rei"
     last: "Ozymandias"
   - path: "p.yaml"
