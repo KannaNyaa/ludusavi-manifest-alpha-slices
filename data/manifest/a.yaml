@@ -37541,6 +37541,15 @@ Apple Jack 1&2:
 Apple Knight:
   alias: Apple Slash
 Apple Picker:
+  cloud:
+    steam: true
+  files:
+    "<root>/userdata/<storeUserId>/4573410/remote/ApplePicker_SaveData.json":
+      tags:
+        - save
+      when:
+        - os: windows
+          store: steam
   id:
     steamExtra:
       - 4715760

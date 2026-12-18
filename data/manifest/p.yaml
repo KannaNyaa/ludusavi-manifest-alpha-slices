@@ -30653,6 +30653,8 @@ Prehistoric Tales:
   steam:
     id: 466780
 Prehistorik:
+  cloud:
+    gog: true
   files:
     "<base>/GRAWAGA.CFG":
       tags:
@@ -30699,6 +30701,8 @@ Prehistorik (2014):
   steam:
     id: 331660
 Prehistorik 2:
+  cloud:
+    gog: true
   gog:
     id: 1430913246
   id:

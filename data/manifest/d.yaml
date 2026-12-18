@@ -50698,6 +50698,8 @@ Drusilla Dreams:
         - save
       when:
         - os: windows
+  id:
+    lutris: druuna-morbus-gravis
 Dry Drowning:
   cloud:
     steam: true

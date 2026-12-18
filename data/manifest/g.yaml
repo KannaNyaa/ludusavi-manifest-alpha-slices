@@ -11362,6 +11362,28 @@ Ghosts and Dragons:
     Ghosts and Dragons: {}
   steam:
     id: 460730
+"Ghosts of Bookland: A Book Adventure":
+  files:
+    "<base>/Profiles":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<base>/Save":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<base>/autoexec.cfg":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<base>/display.cfg":
+      tags:
+        - config
+      when:
+        - os: windows
 Ghosts of Miami:
   cloud:
     steam: true

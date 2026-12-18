@@ -23374,6 +23374,8 @@ Chronology:
   steam:
     id: 269330
 Chronomaster:
+  cloud:
+    gog: true
   files:
     "<base>/GAME.OPT":
       tags:
