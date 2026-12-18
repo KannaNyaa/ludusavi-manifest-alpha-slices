@@ -1,7 +1,7 @@
 # Ludusavi manifest shard index - generated file, do not edit.
 # https://github.com/mtkennerly/ludusavi-manifest for the source data.
 formatVersion: 1
-generatedAt: "2026-12-18T00:40:44Z"
+generatedAt: "2026-12-18T09:43:44Z"
 generator: "ludusavi-manifest-shards"
 
 source:
@@ -9,28 +9,28 @@ source:
   ref: "master"
   file: "data/manifest.yaml"
   url: "https://raw.githubusercontent.com/mtkennerly/ludusavi-manifest/master/data/manifest.yaml"
-  etag: "\"1264587e4ea38b41b1e4caa97fc51668ae001c21d97b8d9b7a5337c9b251fde8\""
+  etag: "\"d99cf5d319da46ec12d827cca0cf0dd4b60832df066a931fa1ebd9b74b9ec1f1\""
   lastModified: ""
-  sha256: "4003bc8fae3df5e536c7632f890f0f52bc8a6912ce98f61596e5556354848fe7"
-  sizeBytes: 17870454
-  lines: 890037
+  sha256: "4412451bfbdff314a6c2ff42c510ff39bb6e74c304697b994e7219c936b92ebe"
+  sizeBytes: 17870662
+  lines: 890051
 
 manifest:
-  games: 53694
+  games: 53695
   shards: 29
   files: 30
-  bytes: 17870566
-  withSaveTag: 13735
+  bytes: 17870774
+  withSaveTag: 13736
   sections:
     alias: 1142
-    cloud: 15840
-    files: 22730
+    cloud: 15841
+    files: 22731
     gog: 5639
-    id: 10410
+    id: 10411
     installDir: 44100
     launch: 39832
     registry: 2872
-    steam: 49486
+    steam: 49487
 
 sharding:
   rule: "first-character"
@@ -65,9 +65,9 @@ shards:
   - path: "d.yaml"
     key: "D"
     group: "letter"
-    games: 3460
-    bytes: 1171911
-    sha256: "394844a8012a6beac56fe4afe0a11420b744a135be57f15d92a549b5db1fa4e3"
+    games: 3461
+    bytes: 1172094
+    sha256: "418e98192a6b2c8b63f8f5aa4b5e21ce7b1db9dd45c64a9f6ec6a349f3a841b7"
     first: "D Series Off Road Racing Simulation"
     last: "Dōkyūsei: Bangin' Summer"
   - path: "digits.yaml"
@@ -242,8 +242,8 @@ shards:
     key: "W"
     group: "letter"
     games: 1723
-    bytes: 594672
-    sha256: "538371813f8f204337d8654f5e2c2c47b19bd1f305a525476adb5d60618e0f8c"
+    bytes: 594697
+    sha256: "97d94c5024b57b46b82621c1b033190e304b83a9e4ca906cc6136fd18ce97929"
     first: "W. T. B."
     last: "Włatcy móch: Wrzód na dópie"
   - path: "x.yaml"

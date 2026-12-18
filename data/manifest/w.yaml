@@ -96,6 +96,8 @@ WALL-E:
         - save
       when:
         - os: windows
+  id:
+    lutris: wall-e
   installDir:
     WALL E: {}
   launch:
