@@ -44541,7 +44541,7 @@ Country Girl Keiko:
         - os: windows
     "<base>/System/Redneck.ini":
       tags:
-        - save
+        - config
       when:
         - os: windows
 Country Park:

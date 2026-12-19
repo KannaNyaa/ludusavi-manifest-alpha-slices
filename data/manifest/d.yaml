@@ -538,6 +538,7 @@ DC Universe Online:
     HKEY_CURRENT_USER/Software/PHL Collective/DCJLCC:
       tags:
         - config
+        - save
   steam:
     id: 1944850
 DCL - The Game:
@@ -13363,7 +13364,7 @@ Deadhunt:
   files:
     "<base>/GtEngine.ini":
       tags:
-        - save
+        - config
       when:
         - os: windows
     "<base>/Profiles":
@@ -14414,7 +14415,7 @@ Deadweight:
   files:
     "<winLocalAppData>/Oak/Saved/Config/Windows":
       tags:
-        - save
+        - config
       when:
         - os: windows
           store: steam

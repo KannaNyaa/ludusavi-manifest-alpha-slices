@@ -12667,7 +12667,7 @@ Level Devil:
   files:
     "<xdgData>/leveldevil":
       tags:
-        - config
+        - save
       when:
         - os: linux
   installDir:
@@ -14652,6 +14652,7 @@ Light Apprentice:
   registry:
     HKEY_CURRENT_USER/Software/Amazu Media/Light Apprentice:
       tags:
+        - config
         - save
   steam:
     id: 569570
@@ -24023,6 +24024,12 @@ Lost Railway:
     gog: true
     steam: true
   files:
+    "<winLocalAppData>/Bloom&Rage/Saved/Config/WinGDK":
+      tags:
+        - config
+      when:
+        - os: windows
+          store: microsoft
     "<winLocalAppData>/Bloom&Rage/Saved/Config/Windows":
       tags:
         - config
@@ -24611,7 +24618,7 @@ Lost in Random:
         - store: steam
     "<root>/userdata/<storeUserId>/2564520/remote/settingsSave":
       tags:
-        - save
+        - config
       when:
         - store: steam
   gog:

@@ -2723,7 +2723,7 @@ Valor Mortis:
         - os: windows
     "<winLocalAppData>/ValorMortisMSG/Saved/Config/Windows":
       tags:
-        - save
+        - config
       when:
         - os: windows
           store: microsoft
@@ -5824,7 +5824,7 @@ Venture Seas:
         - os: windows
     "<winDocuments>/KoeiTecmo/Venus Vacation PRISM - DEAD OR ALIVE Xtreme -/Savedata/<storeUserId>":
       tags:
-        - config
+        - save
       when:
         - os: windows
   installDir:

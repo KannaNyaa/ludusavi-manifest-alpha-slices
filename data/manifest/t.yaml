@@ -48723,6 +48723,7 @@ The Powder Toy:
     "<base>/userdata":
       tags:
         - config
+        - save
       when:
         - os: windows
         - os: linux

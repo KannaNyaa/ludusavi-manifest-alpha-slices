@@ -27099,7 +27099,7 @@ Migrate:
         - os: windows
     "<root>/userdata/<storeUserId>/1819460/ac/WinAppDataLocalLow/Chibig/Mika":
       tags:
-        - config
+        - save
       when:
         - store: steam
   id:
@@ -50151,7 +50151,7 @@ Mysterium:
   registry:
     HKEY_CURRENT_USER/Software/Big Fish Games/Games/Mystery Case Files - Ravenhearst:
       tags:
-        - config
+        - save
   steam:
     id: 50990
 "Mystery Case Files: Ravenhearst Unlocked":

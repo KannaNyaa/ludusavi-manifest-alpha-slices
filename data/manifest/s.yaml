@@ -30064,7 +30064,7 @@ SiN Reloaded:
   files:
     "<home>/Saved Games/Nightdive Studios/SiN Reloaded":
       tags:
-        - save
+        - config
       when:
         - os: windows
     "<home>/Saved Games/Nightdive Studios/SiN Reloaded/base/save/*.pak.zst":
@@ -38699,7 +38699,7 @@ Slackers Carts of Glory:
   files:
     "<winLocalAppData>/CartOfGlory/Saved/Config/WindowsNoEditor/GameUserSettings.ini":
       tags:
-        - save
+        - config
       when:
         - os: windows
     "<winLocalAppData>/CartOfGlory/Saved/SaveGames/MySlot.sav":
@@ -88271,6 +88271,7 @@ Sunfluffs:
     "<winAppData>/Sunfluffs":
       tags:
         - config
+        - save
       when:
         - os: windows
   id:

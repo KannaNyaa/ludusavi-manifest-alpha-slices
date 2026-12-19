@@ -20117,12 +20117,12 @@ Big Helmet Heroes:
   files:
     "<root>/userdata/<storeUserId>/2397250/ac/WinAppDataLocal/BigHelmetHeroes":
       tags:
-        - config
+        - save
       when:
         - store: steam
     "<winLocalAppData>/BigHelmetHeroes/Saved/Config":
       tags:
-        - save
+        - config
       when:
         - os: windows
     "<winLocalAppData>/BigHelmetHeroes/Saved/SaveGames":

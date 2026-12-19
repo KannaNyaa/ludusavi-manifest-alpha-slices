@@ -7229,7 +7229,7 @@ Gears of War 4:
   files:
     "<winLocalAppData>/Microsoft/Gears of War E-Day/Saves":
       tags:
-        - config
+        - save
       when:
         - os: windows
           store: steam
@@ -7247,7 +7247,7 @@ Gears of War 4:
           store: microsoft
     "<winLocalAppData>/Packages/Microsoft.Fairlightbasegame_8wekyb3d8bbwe/SystemAppData/wgs":
       tags:
-        - config
+        - save
       when:
         - os: windows
           store: microsoft
@@ -7284,7 +7284,7 @@ Gears of War 4:
           store: microsoft
     "<winLocalAppData>/Packages/Microsoft.Pender_8wekyb3d8bbwe/SystemAppData":
       tags:
-        - config
+        - save
       when:
         - os: windows
           store: microsoft
@@ -7835,7 +7835,7 @@ Gems Kingdom:
         - os: windows
     "<home>/AppData/LocalLow/Graphium_Studio/Gems_Of_Destiny/SaveData/Settings.dat":
       tags:
-        - save
+        - config
       when:
         - os: windows
   installDir:

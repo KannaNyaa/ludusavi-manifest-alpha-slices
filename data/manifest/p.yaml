@@ -25003,7 +25003,7 @@ Pokris:
         - os: windows
     "<base>/R8AE01/nand/title/00010000/52384145/data/GD0":
       tags:
-        - save
+        - config
       when:
         - os: windows
     "<base>/settings.ini":

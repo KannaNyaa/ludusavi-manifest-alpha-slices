@@ -2636,7 +2636,7 @@ Zero Wing:
           store: steam
     "<home>/Saved Games/Zero Wing/<storeUserId>/settings.cfg":
       tags:
-        - save
+        - config
       when:
         - os: windows
           store: steam

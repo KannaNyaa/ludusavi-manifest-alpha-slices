@@ -5240,7 +5240,7 @@ Warhalla:
         - os: windows
     "<winDocuments>/Black Lab Games/Warhammer 40,000 Battlesector/Saves":
       tags:
-        - config
+        - save
       when:
         - os: windows
   gog:

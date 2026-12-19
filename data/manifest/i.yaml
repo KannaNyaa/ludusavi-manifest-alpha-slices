@@ -1948,7 +1948,7 @@ I-Fluid:
         - os: windows
     "<base>/Res/driverEvas.dlu":
       tags:
-        - config
+        - save
       when:
         - os: windows
   installDir:

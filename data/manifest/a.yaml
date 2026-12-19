@@ -12296,7 +12296,7 @@ Adastra:
         - os: mac
     "<home>/Library/RenPy/Adastra-1513063297/persistent":
       tags:
-        - save
+        - config
       when:
         - os: mac
     "<winAppData>/RenPy/Adastra-1513063297":
@@ -52968,6 +52968,11 @@ Avalon Legends Solitaire 3:
           - store: steam
   steam:
     id: 1224690
+"Avaria: Iron Rule":
+  gog:
+    id: 1599488943
+  steam:
+    id: 4525800
 "Avaris 2: The Return of the Empress":
   installDir:
     Avaris 2: {}

@@ -15483,7 +15483,7 @@ Ninja Gaiden Σ2:
           store: gog
     "<home>/AppData/LocalLow/The Game Kitchen/NINJA GAIDEN Ragebound/GOGUser_<storeUserId>/systems.bin":
       tags:
-        - save
+        - config
       when:
         - os: windows
           store: gog
@@ -15500,7 +15500,7 @@ Ninja Gaiden Σ2:
           store: steam
     "<home>/AppData/LocalLow/The Game Kitchen/NINJA GAIDEN Ragebound/SteamUser_<storeUserId>/systems.bin":
       tags:
-        - save
+        - config
       when:
         - os: windows
           store: steam
