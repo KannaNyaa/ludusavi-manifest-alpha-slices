@@ -27096,6 +27096,9 @@ Alum:
             store: steam
   steam:
     id: 338420
+Alundra:
+  steam:
+    id: 5678890
 Alvarok:
   installDir:
     Alvarok: {}

@@ -1,7 +1,7 @@
 # Ludusavi manifest shard index - generated file, do not edit.
 # https://github.com/mtkennerly/ludusavi-manifest for the source data.
 formatVersion: 1
-generatedAt: "2026-12-19T00:35:15Z"
+generatedAt: "2026-12-19T09:19:28Z"
 generator: "ludusavi-manifest-shards"
 
 source:
@@ -9,28 +9,28 @@ source:
   ref: "master"
   file: "data/manifest.yaml"
   url: "https://raw.githubusercontent.com/mtkennerly/ludusavi-manifest/master/data/manifest.yaml"
-  etag: "\"baaeff6f6f42929b3b34e6f13fec19b118530eed7bd1453349e1233e25d23b47\""
+  etag: "\"12062f1fa55636b86bc18a4e5541401719678cdd84e4942112cddcea7caff31e\""
   lastModified: ""
-  sha256: "eb02c051c4b794f7f511a8d9eadc3d05302700a3dc890bcd5130c6c62372bf72"
-  sizeBytes: 17872773
-  lines: 890155
+  sha256: "d1bf91f55da1f1bfaedc9f35ed1c99e806bb7d4d066eba08bc94760b1e2d8a6f"
+  sizeBytes: 17873167
+  lines: 890177
 
 manifest:
-  games: 53700
+  games: 53702
   shards: 29
   files: 30
-  bytes: 17872885
-  withSaveTag: 13741
+  bytes: 17873279
+  withSaveTag: 13742
   sections:
     alias: 1142
-    cloud: 15843
-    files: 22736
+    cloud: 15844
+    files: 22737
     gog: 5639
-    id: 10415
+    id: 10416
     installDir: 44100
     launch: 39832
     registry: 2875
-    steam: 49491
+    steam: 49493
 
 sharding:
   rule: "first-character"
@@ -41,9 +41,9 @@ shards:
   - path: "a.yaml"
     key: "A"
     group: "letter"
-    games: 3331
-    bytes: 1121318
-    sha256: "abc9b83915d969a519ec39ad21c96c33e54a26fb562b000e4d5518353c39fd64"
+    games: 3332
+    bytes: 1121352
+    sha256: "20544567a0a4011b47db0be30114dc1af072f9a43a8a71a65a0f143030848d86"
     first: "A Bastard's Tale"
     last: "Azusa RP Online"
   - path: "b.yaml"
@@ -185,9 +185,9 @@ shards:
   - path: "r.yaml"
     key: "R"
     group: "letter"
-    games: 2490
-    bytes: 820860
-    sha256: "ad4f0fac39cc0f509cc11f6aac8ab3fd56dab20e0a22b8f3f56cae64e9ca057b"
+    games: 2491
+    bytes: 821220
+    sha256: "8f1bba92e1e9ba87580ae6a2820a89448726ed7bf0d8a139fdc8b8878b88b3ea"
     first: "R Academy"
     last: "RŌA"
   - path: "s.yaml"
