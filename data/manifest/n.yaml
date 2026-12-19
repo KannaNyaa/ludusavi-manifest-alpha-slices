@@ -572,6 +572,23 @@ NASCAR Racers:
 NASCAR Racing:
   id:
     lutris: nascar-racing
+NASCAR Racing 2002 Season:
+  files:
+    "<base>/core.ini":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<base>/players/<storeUserId>":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<base>/players/<storeUserId>/player.ini":
+      tags:
+        - config
+      when:
+        - os: windows
 NASCAR Racing 2003 Season:
   files:
     "<base>/core.ini":

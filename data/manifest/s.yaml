@@ -58921,6 +58921,8 @@ Sparkour:
   steam:
     id: 2449800
 "Sparky Rush: Purrils in Pawsville!":
+  cloud:
+    steam: true
   installDir:
     Sparky Rush Purrils in Pawsville!: {}
   launch:

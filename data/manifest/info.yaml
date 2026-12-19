@@ -1,7 +1,7 @@
 # Ludusavi manifest shard index - generated file, do not edit.
 # https://github.com/mtkennerly/ludusavi-manifest for the source data.
 formatVersion: 1
-generatedAt: "2026-12-19T19:08:23Z"
+generatedAt: "2026-12-19T23:54:14Z"
 generator: "ludusavi-manifest-shards"
 
 source:
@@ -9,28 +9,28 @@ source:
   ref: "master"
   file: "data/manifest.yaml"
   url: "https://raw.githubusercontent.com/mtkennerly/ludusavi-manifest/master/data/manifest.yaml"
-  etag: "\"3a2b1384e422a454643852b1add3cea5308101e228b2985e354229453070d669\""
+  etag: "\"929c80c10834fd52554d16daf33df954272d74ebf67149834c9eace147518407\""
   lastModified: ""
-  sha256: "8bdcf645ca0baafe041154911c01170240762c3b6f523fe92f7f1862cacc09b1"
-  sizeBytes: 17873656
-  lines: 890205
+  sha256: "7077f168e7c81726e4b30a29caf46c08a45f5693bcfb28bee2c90ab997219610"
+  sizeBytes: 17874074
+  lines: 890229
 
 manifest:
-  games: 53704
+  games: 53706
   shards: 29
   files: 30
-  bytes: 17873768
-  withSaveTag: 13752
+  bytes: 17874186
+  withSaveTag: 13753
   sections:
     alias: 1142
-    cloud: 15845
-    files: 22738
+    cloud: 15847
+    files: 22739
     gog: 5641
     id: 10416
     installDir: 44100
     launch: 39832
     registry: 2875
-    steam: 49495
+    steam: 49496
 
 sharding:
   rule: "first-character"
@@ -153,9 +153,9 @@ shards:
   - path: "n.yaml"
     key: "N"
     group: "letter"
-    games: 1353
-    bytes: 445622
-    sha256: "dc40d8e61a91c7e301c95fbe4ae7ee7996b145e890a6b699a5b57e0792d48a2b"
+    games: 1354
+    bytes: 445951
+    sha256: "366d1a4be2894888e63f2229e47bf579304b579a1400edad002b29e149ca3cdd"
     first: "N"
     last: "NyxQuest: Kindred Spirits"
   - path: "o.yaml"
@@ -194,8 +194,8 @@ shards:
     key: "S"
     group: "letter"
     games: 5960
-    bytes: 2067307
-    sha256: "12e8c1a13dd9d8cb252a8617924ce756469f94453ea4900f375305d06a436e44"
+    bytes: 2067332
+    sha256: "f02ca1ee6b7c9c2f9c7e8df4bd20ab32513105122cacaad87424cee937a9ac83"
     first: "S-COPTER: Trials of Quick Fingers and Logic"
     last: "Söldner: Secret Wars Remastered"
   - path: "symbols.yaml"
@@ -209,9 +209,9 @@ shards:
   - path: "t.yaml"
     key: "T"
     group: "letter"
-    games: 5566
-    bytes: 1958032
-    sha256: "d67cd17a4c603380b97f6edd2da3c7a137919809a1893926864b9ce6928fe503"
+    games: 5567
+    bytes: 1958096
+    sha256: "067203c4b0d7432e08bf5271ca57ef4eed1ff3e96ab87a815b657a09d42babbb"
     first: "T Simulator"
     last: "Tzompantli"
   - path: "u.yaml"

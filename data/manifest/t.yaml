@@ -8742,6 +8742,11 @@ Team A.R.G. Anthology:
             store: steam
   steam:
     id: 893490
+Team Buddies:
+  cloud:
+    steam: true
+  steam:
+    id: 3521810
 Team Fortress:
   id:
     lutris: team-fortress
