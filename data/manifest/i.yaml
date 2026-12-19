@@ -8856,6 +8856,18 @@ Incremental Epic Hero 2:
             store: steam
   steam:
     id: 1690710
+Incremental Factory:
+  cloud:
+    steam: true
+  files:
+    "<winAppData>/incremental-factory":
+      tags:
+        - config
+        - save
+      when:
+        - os: windows
+  steam:
+    id: 2449430
 "Incubation: Time Is Running Out":
   files:
     "<base>/DATA":

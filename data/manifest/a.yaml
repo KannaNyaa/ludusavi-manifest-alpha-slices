@@ -24521,7 +24521,12 @@ Aliens versus Predator:
     id: 3730
 Aliens versus Predator 2:
   files:
-    "<base>/Save/Player_0":
+    "<base>/Profiles/*.txt":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<base>/Save":
       tags:
         - save
       when:
@@ -41186,6 +41191,10 @@ Arkheron:
           - bit: 64
             os: windows
             store: steam
+  registry:
+    HKEY_CURRENT_USER/Software/Bonfire Studios/Torch:
+      tags:
+        - config
   steam:
     id: 3333850
 "Arknights: Endfield":
