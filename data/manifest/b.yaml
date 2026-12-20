@@ -14600,6 +14600,20 @@ BeatShips:
           - store: steam
   steam:
     id: 1019400
+Beatblock:
+  cloud:
+    steam: true
+  files:
+    "<winAppData>/beatblock":
+      tags:
+        - config
+        - save
+      when:
+        - os: windows
+  id:
+    lutris: beatblock
+  steam:
+    id: 3045200
 "Beatbuddy: On Tour":
   files:
     "<home>/AppData/LocalLow/Threaks/Beatbuddy Music Mix/PlayerPrefs.txt":
