@@ -42904,6 +42904,11 @@ Smogpunk 湮霾之地:
 Smoke Town:
   steam:
     id: 4624100
+Smoke a Billion Cigarettes:
+  cloud:
+    steam: true
+  steam:
+    id: 5839530
 Smoke and Sacrifice:
   cloud:
     steam: true

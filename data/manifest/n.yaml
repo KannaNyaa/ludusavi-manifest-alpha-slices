@@ -13102,6 +13102,15 @@ Night & Day:
             store: steam
   steam:
     id: 1097340
+Night At the Gates of Hell:
+  files:
+    "<home>/AppData/LocalLow/Black Eyed Priest Games/Night at the Gates of Hell/*.sav":
+      tags:
+        - save
+      when:
+        - os: windows
+  steam:
+    id: 2026870
 Night Blights:
   installDir:
     Night Blights: {}

@@ -12601,6 +12601,19 @@ Femida:
             store: steam
   steam:
     id: 1167640
+Femidko Puzzle:
+  files:
+    "<xdgConfig>/unity3d/Femidko's Studio/Femidko Puzzle":
+      tags:
+        - config
+        - save
+      when:
+        - os: linux
+  registry:
+    "HKEY_CURRENT_USER/Software/Femidko's Studio/Femidko Puzzle":
+      tags:
+        - config
+        - save
 "Feminazi: 3000":
   installDir:
     FEMINAZI 3000: {}

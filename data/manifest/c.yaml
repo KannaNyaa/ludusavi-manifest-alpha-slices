@@ -23910,6 +23910,11 @@ Chuzzle:
             store: steam
   steam:
     id: 3310
+Chuzzle 2:
+  cloud:
+    steam: true
+  steam:
+    id: 4157840
 Cibele:
   id:
     steamExtra:

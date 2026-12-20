@@ -31756,6 +31756,15 @@ Bloodville:
             store: steam
   steam:
     id: 3802770
+Bloodwash:
+  files:
+    "<home>/AppData/LocalLow/Black Eyed Priest Games and Henry Hoare/Bloodwash":
+      tags:
+        - save
+      when:
+        - os: windows
+  steam:
+    id: 1598160
 "Bloodwings: Pumpkinhead's Revenge":
   files:
     "<base>/*.PHS":

@@ -423,6 +423,11 @@ KO Mech:
         - config
   steam:
     id: 2349140
+KOTAMON:
+  cloud:
+    steam: true
+  steam:
+    id: 4294490
 KRUM - Edge of Darkness:
   installDir:
     KRUM - Edge Of Darkness: {}

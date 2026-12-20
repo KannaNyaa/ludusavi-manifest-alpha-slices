@@ -22807,6 +22807,15 @@ Rewind:
             store: steam
   steam:
     id: 438260
+Rewind Or Die:
+  files:
+    HKEY_CURRENT_USER/SOFTWARE/Comp-3 Interactive/Rewind or Die:
+      tags:
+        - save
+      when:
+        - os: windows
+  steam:
+    id: 2329130
 Rewrite:
   alias: Rewrite+
 Rewrite+:

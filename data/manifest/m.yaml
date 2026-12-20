@@ -16504,6 +16504,8 @@ Meccha Chameleon:
         - config
       when:
         - os: windows
+  id:
+    lutris: meccha-chameleon--1
   installDir:
     MECCHA CHAMELEON: {}
   launch:

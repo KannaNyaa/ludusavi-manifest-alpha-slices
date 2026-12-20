@@ -2834,11 +2834,13 @@ A Normal Lost Phone:
         - config
   steam:
     id: 523210
-A Normal Quiz Game where you try to solve questions but the questions have tricks and gimmicks and if you get them wrong you have to beat a wacky punishment but they are kinda fun so you lowkey wanna do them even if it means getting the question wrong.:
+A Normal Quiz Game:
   cloud:
     steam: true
   steam:
     id: 5109940
+A Normal Quiz Game where you try to solve questions but the questions have tricks and gimmicks and if you get them wrong you have to beat a wacky punishment but they are kinda fun so you lowkey wanna do them even if it means getting the question wrong.:
+  alias: A Normal Quiz Game
 A Nova Califórnia:
   installDir:
     The New California: {}
@@ -55296,14 +55298,23 @@ Aztez:
   steam:
     id: 244750
 Aztlan Uncovered:
+  alias: "Aztlan Uncovered: Prologue"
+"Aztlan Uncovered: Prologue":
   cloud:
     steam: true
   files:
-    "<winLocalAppData>/AztlanUncovered/Saved/SaveGames":
+    "<winLocalAppData>/AztlanUncovered/Saved/SaveGames/saveGame.sav":
       tags:
         - save
       when:
         - os: windows
+    "<winLocalAppData>/AztlanUncovered/Saved/SaveGames/settings.sav":
+      tags:
+        - config
+      when:
+        - os: windows
+  id:
+    lutris: aztlan-uncovered
   installDir:
     Aztlan Uncovered: {}
   launch:

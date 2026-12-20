@@ -4065,6 +4065,7 @@ Echoes of Mystralia:
     id: 2776940
 Echoes of the End:
   cloud:
+    gog: true
     steam: true
   files:
     "<base>/TheDarken/Saved/SaveGames/*.sav":

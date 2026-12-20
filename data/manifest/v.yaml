@@ -3011,6 +3011,11 @@ Vampire Hunters:
     Vampire_Martina-Bloody_Day_228: {}
   steam:
     id: 1060360
+Vampire Party:
+  cloud:
+    steam: true
+  steam:
+    id: 5711280
 "Vampire Slave 1: A Yaoi Visual Novel":
   installDir:
     Vampire Slave 1: {}
