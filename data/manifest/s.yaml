@@ -33065,6 +33065,13 @@ Silver Knight:
             store: steam
   steam:
     id: 432170
+Silver Palace:
+  files:
+    "<winLocalAppData>/SilverPalace/Saved/Config/Windows/Engine.ini":
+      tags:
+        - config
+      when:
+        - os: windows
 Silver Pines:
   cloud:
     steam: true

@@ -20027,6 +20027,9 @@ Deficis:
             store: steam
   steam:
     id: 377220
+Defilade:
+  steam:
+    id: 5246700
 Definitely Sneaky but Not Sneaky:
   files:
     "<base>/levels_editor_local.txt":
@@ -48323,14 +48326,12 @@ Dressmaker:
   cloud:
     steam: true
   files:
-    "<home>/AppData/LocalLow/Cozy Lives/Dressmaker":
+    /AppData/LocalLow/Cozy Lives/Dressmaker:
+      tags:
+        - config
+        - save
       when:
         - os: windows
-          store: steam
-    "<home>/Documents/Cozy Lives/Dressmaker":
-      when:
-        - os: mac
-          store: steam
   id:
     lutris: dressmaker--1
   installDir:

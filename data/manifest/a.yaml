@@ -8069,6 +8069,11 @@ AaaaaAAaaaAAAaaAAAAaAAAAA!!! - A Reckless Disregard for Gravity:
   steam:
     id: 15520
 AaaaaAAaaaAAAaaAAAAaAAAAA!!! Remastered:
+  registry:
+    HKEY_CURRENT_USER/Software/Dejobaan Games/Aaaaa!:
+      tags:
+        - config
+        - save
   steam:
     id: 1372460
 AaaaaAAaaaAAAaaAAAAaAAAAA!!! for the Awesome:
@@ -13102,7 +13107,15 @@ Adventure Slime:
   steam:
     id: 1146500
 "Adventure Time: Explore the Dungeon Because I Don't Know!":
+  cloud:
+    steam: true
   files:
+    "<root>/userdata/<storeUserId>/243560/remote":
+      tags:
+        - save
+      when:
+        - os: windows
+          store: steam
     "<winAppData>/Wayforward Technologies/AdventureTime":
       tags:
         - config
