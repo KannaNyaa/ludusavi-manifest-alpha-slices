@@ -1,7 +1,7 @@
 # Ludusavi manifest shard index - generated file, do not edit.
 # https://github.com/mtkennerly/ludusavi-manifest for the source data.
 formatVersion: 1
-generatedAt: "2026-12-20T19:22:06Z"
+generatedAt: "2026-12-21T00:27:14Z"
 generator: "ludusavi-manifest-shards"
 
 source:
@@ -9,24 +9,24 @@ source:
   ref: "master"
   file: "data/manifest.yaml"
   url: "https://raw.githubusercontent.com/mtkennerly/ludusavi-manifest/master/data/manifest.yaml"
-  etag: "\"4fe2df6f9a3327cf3fcd26fdd0fc4984759194030a908001d846e96f804e4b03\""
+  etag: "\"b64f454ead64f155c71b68edb06e315353e8b36538aadc4ab90f9461c8b9a5b5\""
   lastModified: ""
-  sha256: "74728c99989faaa71e1e242618ae5925f58b2d1f7f8c9126b0407ddebd3b12c2"
-  sizeBytes: 17875877
-  lines: 890325
+  sha256: "43c7eb0800ea139a1a355d83e39d76e3f0072bcc8958d91310d66e2e612d1f89"
+  sizeBytes: 17875911
+  lines: 890327
 
 manifest:
   games: 53717
   shards: 29
   files: 30
-  bytes: 17875989
+  bytes: 17876023
   withSaveTag: 13758
   sections:
     alias: 1144
     cloud: 15852
     files: 22744
     gog: 5642
-    id: 10419
+    id: 10420
     installDir: 44100
     launch: 39832
     registry: 2876
@@ -170,8 +170,8 @@ shards:
     key: "P"
     group: "letter"
     games: 2688
-    bytes: 868465
-    sha256: "f245280348ba68556d5124650859e556a9452aa0f5cb1451f4406e656e7e09b5"
+    bytes: 868499
+    sha256: "bcd2603e689ad48453f40b186fa30d19d532c4f7591e53243a38c9d466acb985"
     first: "P-3 Biotic"
     last: "Pył"
   - path: "q.yaml"
