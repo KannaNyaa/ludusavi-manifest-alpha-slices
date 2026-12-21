@@ -10185,6 +10185,12 @@ Visions of Mana:
         - save
       when:
         - os: windows
+    "<winLocalAppData>/Packages/39EA002F.VSIONSofMANA_n746a19ndrrjg/SystemAppData/wgs":
+      tags:
+        - save
+      when:
+        - os: windows
+          store: microsoft
     "<winLocalAppData>/VisionsofMana/Saved/Config/WindowsNoEditor":
       tags:
         - config

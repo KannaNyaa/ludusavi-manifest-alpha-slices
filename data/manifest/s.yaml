@@ -13770,6 +13770,15 @@ Seals of the Bygone:
         - os: windows
   id:
     lutris: search-and-rescue-vietnam-med-evac
+Search Party:
+  files:
+    "<home>/AppData/LocalLow/games by lum/SEARCH PARTY DIRECTORS CUT/saveData":
+      tags:
+        - save
+      when:
+        - os: windows
+  steam:
+    id: 1418540
 Search and Rescue 2:
   files:
     "<base>/dat":
@@ -44369,6 +44378,17 @@ Sniper Hunter Adventure 3D:
             store: steam
   steam:
     id: 723190
+Sniper Killer:
+  files:
+    "<home>/AppData/LocalLow/Black Eyed Priest Games/Sniper Killer":
+      tags:
+        - save
+      when:
+        - os: windows
+  id:
+    lutris: sniper-killer
+  steam:
+    id: 2389570
 Sniper Rust VR:
   installDir:
     Sniper Rust VR: {}

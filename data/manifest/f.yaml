@@ -30315,8 +30315,14 @@ Foxus:
 Foxy Dumplings:
   cloud:
     steam: true
+  gog:
+    id: 1832049867
   id:
+    gogExtra:
+      - 2095469364
+    lutris: foxy-dumplings
     steamExtra:
+      - 4454370
       - 4731190
   steam:
     id: 4184130

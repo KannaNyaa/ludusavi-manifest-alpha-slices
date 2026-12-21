@@ -18592,6 +18592,8 @@ Chessmaster Challenge:
         - save
       when:
         - os: windows
+  id:
+    lutris: chessmaster-grandmaster-edition
   installDir:
     Chessmaster Grandmaster Edition: {}
   launch:

@@ -1,7 +1,7 @@
 # Ludusavi manifest shard index - generated file, do not edit.
 # https://github.com/mtkennerly/ludusavi-manifest for the source data.
 formatVersion: 1
-generatedAt: "2026-12-21T10:43:41Z"
+generatedAt: "2026-12-21T22:39:15Z"
 generator: "ludusavi-manifest-shards"
 
 source:
@@ -9,28 +9,28 @@ source:
   ref: "master"
   file: "data/manifest.yaml"
   url: "https://raw.githubusercontent.com/mtkennerly/ludusavi-manifest/master/data/manifest.yaml"
-  etag: "\"88097959f32938a9592dc0b246bcff62a2e0222107a8c900fd42803d564d0352\""
+  etag: "\"ca55038f61a56f5ddbf661ea9c77ad0237cbe752a3f2fae57715ae04144d6953\""
   lastModified: ""
-  sha256: "35df9eaf282235833bbfe3ac0a834dfbbce2e2ba1a1fa27b91e03a1571dfa1d9"
-  sizeBytes: 17876439
-  lines: 890356
+  sha256: "c37d1e616c97ffd08ba276f24a6e329bcdf4f8b4797ac2ba2faf415629679c71"
+  sizeBytes: 17877282
+  lines: 890394
 
 manifest:
-  games: 53719
+  games: 53721
   shards: 29
   files: 30
-  bytes: 17876551
-  withSaveTag: 13760
+  bytes: 17877394
+  withSaveTag: 13762
   sections:
     alias: 1144
     cloud: 15853
-    files: 22745
-    gog: 5642
-    id: 10420
+    files: 22747
+    gog: 5643
+    id: 10423
     installDir: 44100
     launch: 39832
     registry: 2877
-    steam: 49505
+    steam: 49507
 
 sharding:
   rule: "first-character"
@@ -58,16 +58,16 @@ shards:
     key: "C"
     group: "letter"
     games: 3511
-    bytes: 1195199
-    sha256: "e9d1feae9e860b0b48100e7b8e80d50f7f197f28e8204b3401b0bf1f0a94419e"
+    bytes: 1195249
+    sha256: "fc684f3839fbf307e22d0fe4ebcd1a27c2f1bfe3b23999ff10effc29af2699f7"
     first: "C"
     last: "CyubeVR"
   - path: "d.yaml"
     key: "D"
     group: "letter"
     games: 3463
-    bytes: 1172499
-    sha256: "5929cdb12b4e894c820b05634de0a01debe05d575b493116d937712f8bb13dbf"
+    bytes: 1172581
+    sha256: "7b11b09255e8f6a4d1a5fa5e23dadbf9599c33a9830f43f493cf40835fa8da8d"
     first: "D Series Off Road Racing Simulation"
     last: "Dōkyūsei: Bangin' Summer"
   - path: "digits.yaml"
@@ -90,8 +90,8 @@ shards:
     key: "F"
     group: "letter"
     games: 2262
-    bytes: 765587
-    sha256: "cf8339ced5e82b569c90a0767edc3055597706627163ef9992119a516ff3360b"
+    bytes: 765689
+    sha256: "029147c3b263ee7fe9df6b45a5177fc9a29d2323fe12310b3e1341f8cd4551e0"
     first: "F-1 Drive"
     last: "Fürst Marigor und die Tobis"
   - path: "g.yaml"
@@ -170,8 +170,8 @@ shards:
     key: "P"
     group: "letter"
     games: 2688
-    bytes: 868499
-    sha256: "bcd2603e689ad48453f40b186fa30d19d532c4f7591e53243a38c9d466acb985"
+    bytes: 868532
+    sha256: "339c6863401f5a3415eedead646b539f5d28d191e6028f94ab0f33b4f53827fc"
     first: "P-3 Biotic"
     last: "Pył"
   - path: "q.yaml"
@@ -193,9 +193,9 @@ shards:
   - path: "s.yaml"
     key: "S"
     group: "letter"
-    games: 5962
-    bytes: 2067567
-    sha256: "473bafc444fb616ef647a9e27784330ef41164279767bf062de14ae9449d0e12"
+    games: 5964
+    bytes: 2067967
+    sha256: "5045a6196196bc7c9c5c8495bad40ff0193825f1f048acb9affb75615a66deb3"
     first: "S-COPTER: Trials of Quick Fingers and Logic"
     last: "Söldner: Secret Wars Remastered"
   - path: "symbols.yaml"
@@ -234,8 +234,8 @@ shards:
     key: "V"
     group: "letter"
     games: 941
-    bytes: 262904
-    sha256: "3943cc6267f390caba47cbc5e8955006a4e8435ddb3e203a10e90a0d281f82a3"
+    bytes: 263080
+    sha256: "8a0a525f84727827a29b353f18bc15a4a388c3b7b197ba8af19a61a7f2d04696"
     first: "V"
     last: "Vzerthos: The Heir of Thunder"
   - path: "w.yaml"

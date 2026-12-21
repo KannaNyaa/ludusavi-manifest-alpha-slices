@@ -42331,6 +42331,8 @@ Puzzle Pelago - A Drag & Drop Economy:
   steam:
     id: 1064540
 Puzzle Pirates:
+  id:
+    lutris: puzzle-pirates
   installDir:
     Puzzle Pirates: {}
   launch:

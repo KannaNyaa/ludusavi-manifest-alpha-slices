@@ -42774,6 +42774,7 @@ Draconic Route:
   id:
     gogExtra:
       - 1207659250
+    lutris: dracula-4-shadow-of-the-dragon
   installDir:
     Dracula 5 The Blood Legacy: {}
   launch:
@@ -42804,6 +42805,7 @@ Draconic Route:
   id:
     gogExtra:
       - 1207659250
+    lutris: dracula-5-the-blood-legacy
   installDir:
     Dracula 5 The Blood Legacy: {}
   launch:
