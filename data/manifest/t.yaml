@@ -70426,7 +70426,23 @@ Tiny Force Deluxe:
   steam:
     id: 688620
 Tiny Fortress:
+  cloud:
+    steam: true
+  files:
+    "<root>/userdata/<storeUserId>/4352900/remote/tiny_fortress_v1_0_save.dat":
+      tags:
+        - config
+        - save
+      when:
+        - store: steam
+    "<winAppData>/Godot/app_userdata/Tiny Fortress/Tiny Fortress v1.0.save":
+      tags:
+        - config
+        - save
+      when:
+        - os: windows
   id:
+    lutris: tiny-fortress
     steamExtra:
       - 4613880
   installDir:

@@ -27124,6 +27124,18 @@ Hoops VR:
     Hoops VR: {}
   steam:
     id: 487770
+"Hooters: Road Trip":
+  files:
+    "<base>/SAVE/<storeUserId>/<storeUserId>.PLR":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<base>/VIDEO.CFG":
+      tags:
+        - config
+      when:
+        - os: windows
 Hop Step Sing! Astral Piece:
   installDir:
     Hop Step Sing! Astral Piece: {}
@@ -30414,6 +30426,10 @@ House of Velez Part 1:
         - save
       when:
         - os: windows
+  id:
+    lutris: house-of-velez-part-1
+    steamExtra:
+      - 1061740
   installDir:
     House of Velez part 1: {}
   launch:

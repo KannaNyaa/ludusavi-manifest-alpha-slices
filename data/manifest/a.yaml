@@ -30808,6 +30808,12 @@ Ancient Abyss:
   steam:
     id: 973450
 "Ancient Aliens: The Game":
+  files:
+    "C:/Users/<storeUserId>/AppData/Roaming/com.c5games.AncientAliens/Local Store/userData.txt":
+      tags:
+        - save
+      when:
+        - os: windows
   installDir:
     Ancient Aliens: {}
   launch:
