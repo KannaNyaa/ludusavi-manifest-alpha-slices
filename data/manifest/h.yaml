@@ -16862,6 +16862,9 @@ Hero of the Kingdom IV:
 "Hero of the Kingdom: Echoes":
   cloud:
     steam: true
+  id:
+    steamExtra:
+      - 5131830
   steam:
     id: 5131800
 "Hero of the Kingdom: The Lost Tales 1":

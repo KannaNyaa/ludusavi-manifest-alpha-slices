@@ -3014,6 +3014,8 @@ Vampire Hunters:
 Vampire Party:
   cloud:
     steam: true
+  id:
+    lutris: vampire-party
   steam:
     id: 5711280
 "Vampire Slave 1: A Yaoi Visual Novel":

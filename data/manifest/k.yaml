@@ -7781,6 +7781,8 @@ King under the Mountain:
         - os: windows
   id:
     lutris: kings-bounty-armored-princess
+    steamExtra:
+      - 5573520
   installDir:
     Kings Bounty Armored Princess: {}
   launch:

@@ -6834,6 +6834,8 @@ Car Mechanic Simulator 2021:
       - 3335470
       - 3660210
       - 4185010
+      - 4651970
+      - 5100840
   installDir:
     Car Mechanic Simulator 2021: {}
   launch:
@@ -8108,6 +8110,10 @@ Caribbean Legend:
       - 3549900
       - 3549910
       - 4454410
+      - 4558220
+      - 4565110
+      - 4565120
+      - 5648290
   installDir:
     Caribbean Legend: {}
   launch:
@@ -8131,6 +8137,7 @@ Caribbean Legend:
       - 4238730
       - 4631460
       - 4969720
+      - 5777740
   installDir:
     Caribbean Legend Age of Pirates: {}
   launch:

@@ -20335,6 +20335,8 @@ Wings of Prey:
   steam:
     id: 45300
 Wings of Vi:
+  cloud:
+    gog: true
   files:
     "<base>/Data/Globals.ini":
       tags:
@@ -20356,6 +20358,8 @@ Wings of Vi:
         - save
       when:
         - os: windows
+  gog:
+    id: 1289750810
   installDir:
     Wings Of Vi: {}
   launch:

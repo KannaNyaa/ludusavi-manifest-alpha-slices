@@ -29337,6 +29337,12 @@ Roah:
       when:
         - os: windows
           store: steam
+  gog:
+    id: 1824699570
+  id:
+    gogExtra:
+      - 1172681591
+      - 1364980745
   installDir:
     Roah: {}
   launch:

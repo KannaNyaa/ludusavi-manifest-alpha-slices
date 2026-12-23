@@ -43272,16 +43272,9 @@ Moysenland:
             store: steam
   steam:
     id: 1148110
-"Mozart: The Conspirators of Prague":
-  files:
-    "<base>/EXTDataSave":
-      tags:
-        - config
-        - save
-      when:
-        - os: windows
+Mozart Requiem:
   id:
-    lutris: mozart-the-conspirators-of-prague
+    lutris: mozart-requiem
   installDir:
     Mozart Requiem: {}
   launch:
@@ -43290,6 +43283,14 @@ Moysenland:
           - store: steam
   steam:
     id: 2116930
+"Mozart: The Conspirators of Prague":
+  files:
+    "<base>/EXTDataSave":
+      tags:
+        - config
+        - save
+      when:
+        - os: windows
 "Moékuri: Adorable + Tactical SRPG":
   installDir:
     Moekuri: {}

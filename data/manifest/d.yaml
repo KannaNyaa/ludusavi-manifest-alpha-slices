@@ -24513,6 +24513,8 @@ Desert Bus VR:
         - save
       when:
         - os: windows
+  id:
+    lutris: desert-bus-vr
   installDir:
     DBProject: {}
   launch:

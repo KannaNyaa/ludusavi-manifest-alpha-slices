@@ -22161,6 +22161,8 @@ Bionicle Heroes:
         - save
       when:
         - os: windows
+  id:
+    lutris: bionicle-heroes
 "Bionicle: The Game":
   files:
     "<winDocuments>/LEGO Interactive/Bionicle/Configuration":
@@ -22173,6 +22175,8 @@ Bionicle Heroes:
         - save
       when:
         - os: windows
+  id:
+    lutris: bionicle
 "Bionite: Origins":
   installDir:
     Bionite_Origins: {}
@@ -23951,7 +23955,11 @@ Black Forest:
   gog:
     id: 1342464301
   id:
+    gogExtra:
+      - 1564726977
     lutris: black-geyser-couriers-of-darkness
+    steamExtra:
+      - 3909990
   installDir:
     Black Geyser Couriers of Darkness: {}
   launch:
