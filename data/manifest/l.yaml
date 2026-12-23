@@ -9342,6 +9342,7 @@ Lego Bricktales:
   id:
     gogExtra:
       - 1737572561
+    lutris: lego-bricktales
     steamExtra:
       - 1970100
   installDir:
@@ -9374,6 +9375,8 @@ Lego Bricktales:
       when:
         - os: windows
           store: epic
+  id:
+    lutris: lego-builders-journey
   installDir:
     "LEGO Builder's Journey": {}
   launch:
@@ -9959,6 +9962,8 @@ Lego Party:
       when:
         - os: windows
           store: steam
+  id:
+    lutris: lego-party
   installDir:
     Lego Party: {}
   launch:

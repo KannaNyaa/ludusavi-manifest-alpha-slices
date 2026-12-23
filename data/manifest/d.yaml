@@ -3000,6 +3000,8 @@ Dandy Dungeon - Legend of Brave Yamada -:
         - save
       when:
         - os: linux
+  id:
+    lutris: danganronpa-2-goodbye-despair
   installDir:
     Danganronpa 2 Goodbye Despair: {}
   launch:
@@ -3026,6 +3028,8 @@ Danganronpa 2x2:
         - config
       when:
         - os: windows
+  id:
+    lutris: danganronpa-another-episode-ultra-despair-girls
   installDir:
     Danganronpa Another Episode Ultra Despair Girls: {}
   launch:
@@ -3045,6 +3049,8 @@ Danganronpa 2x2:
         - save
       when:
         - os: windows
+  id:
+    lutris: danganronpa-s-ultimate-summer-camp
   installDir:
     Danganronpa S Ultimate Summer Camp: {}
   launch:

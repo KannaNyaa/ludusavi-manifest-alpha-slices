@@ -19180,6 +19180,8 @@ Resident Evil Requiem:
       - 3990800
       - 3990820
       - 4460240
+      - 5857750
+      - 5857780
   installDir:
     RESIDENT EVIL requiem BIOHAZARD requiem: {}
   launch:
@@ -19342,6 +19344,7 @@ Resident Evil Zero HD Remaster:
       when:
         - os: windows
   id:
+    lutris: resident-eviltm-operation-raccoon-city
     steamExtra:
       - 210010
       - 210011

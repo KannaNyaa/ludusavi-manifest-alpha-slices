@@ -7471,8 +7471,8 @@ Nekojishi:
   steam:
     id: 570840
 "Nekome: Nazi Hunter":
-  cloud:
-    steam: true
+  id:
+    lutris: nekome-nazi-hunter
   steam:
     id: 4200110
 "Nekomew's Potty Trouble":

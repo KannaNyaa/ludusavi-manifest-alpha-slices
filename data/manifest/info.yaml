@@ -1,7 +1,7 @@
 # Ludusavi manifest shard index - generated file, do not edit.
 # https://github.com/mtkennerly/ludusavi-manifest for the source data.
 formatVersion: 1
-generatedAt: "2026-12-23T01:27:04Z"
+generatedAt: "2026-12-23T10:14:25Z"
 generator: "ludusavi-manifest-shards"
 
 source:
@@ -9,24 +9,24 @@ source:
   ref: "master"
   file: "data/manifest.yaml"
   url: "https://raw.githubusercontent.com/mtkennerly/ludusavi-manifest/master/data/manifest.yaml"
-  etag: "\"ae4a56260c23d34a94b622d67378d67dea980398364c380787ba7cda57959931\""
+  etag: "\"b2fae3734300ca6121e8905113c788023c0e7a96f7f548439515a86d781104af\""
   lastModified: ""
-  sha256: "0f5df2f1c86aab5b39b1a6da54825e8d9f86a2d90d55d29c664088b2e49d42a7"
-  sizeBytes: 17878627
-  lines: 890467
+  sha256: "b23d55f9d2ae6b0a9498d5ca9408886984839f4a69a07b946e4de44f1dac474f"
+  sizeBytes: 17878986
+  lines: 890481
 
 manifest:
   games: 53723
   shards: 29
   files: 30
-  bytes: 17878739
+  bytes: 17879098
   withSaveTag: 13765
   sections:
     alias: 1144
-    cloud: 15855
+    cloud: 15854
     files: 22750
     gog: 5645
-    id: 10430
+    id: 10436
     installDir: 44100
     launch: 39832
     registry: 2877
@@ -66,8 +66,8 @@ shards:
     key: "D"
     group: "letter"
     games: 3463
-    bytes: 1172613
-    sha256: "b140dc539ef6906ce53aea236e03d8c9a4913ed7cb1221116af3ee6ee9fc127b"
+    bytes: 1172780
+    sha256: "c204bc77b0fbc163a0b6137898243148562682e22e7dba1fdbbc79a10c8a651f"
     first: "D Series Off Road Racing Simulation"
     last: "Dōkyūsei: Bangin' Summer"
   - path: "digits.yaml"
@@ -138,8 +138,8 @@ shards:
     key: "L"
     group: "letter"
     games: 1836
-    bytes: 609470
-    sha256: "cc9dc9792cdc99d01065d0ea6b2ba043cb19aeabfc4f94c7debaf1aa5f76cfb8"
+    bytes: 609567
+    sha256: "1b5312cc3d14e3ea51990c24cd16e8e95aef8e9c1981ae20f01d3cdb3f96f2c4"
     first: "L U N E"
     last: "Lá Camila: A VR Experience"
   - path: "m.yaml"
@@ -154,8 +154,8 @@ shards:
     key: "N"
     group: "letter"
     games: 1355
-    bytes: 446162
-    sha256: "8d2cc783396327c6be151e4fb7fab6af9b32a008ab50d7fc868200685fbf42d8"
+    bytes: 446174
+    sha256: "5a2084ecc2b583f9791f7f0899c0a981eec0f56cc7a22927bfd0dbee8762d04a"
     first: "N"
     last: "NyxQuest: Kindred Spirits"
   - path: "o.yaml"
@@ -186,8 +186,8 @@ shards:
     key: "R"
     group: "letter"
     games: 2492
-    bytes: 821479
-    sha256: "0d076644f453c2bc4dc05d91ac03636e4a2ea88d2f5f3925dc19b9edb0d31770"
+    bytes: 821562
+    sha256: "9e021a37b898934ad07abbe2820906cc6e2d5e7a841cbf106c113f46c5a7ad1f"
     first: "R Academy"
     last: "RŌA"
   - path: "s.yaml"
