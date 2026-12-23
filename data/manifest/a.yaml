@@ -7562,6 +7562,8 @@ ASPIS:
           store: steam
   id:
     lutris: aspis
+    steamExtra:
+      - 5585320
   installDir:
     ASPIS: {}
   launch:

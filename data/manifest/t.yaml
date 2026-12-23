@@ -81505,9 +81505,29 @@ Toy Story:
         - os: windows
 "Toy Story 2: Buzz Lightyear to the Rescue":
   files:
-    "<base>/ToyXXX.sav":
+    "<base>/Toy200.sav":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<base>/Toy20[1-8].sav":
       tags:
         - save
+      when:
+        - os: windows
+    "<base>/Toy299.sav":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<base>/scripts/ToyStory2Fix.ini":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<base>/toy2.cfg":
+      tags:
+        - config
       when:
         - os: windows
 "Toy Story 3: Complete Edition":

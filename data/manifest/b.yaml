@@ -10728,6 +10728,12 @@ Battle of Kings VR:
     Battle of Kings VR: {}
   steam:
     id: 778250
+Battle of Rebels:
+  id:
+    steamExtra:
+      - 1339140
+  steam:
+    id: 2593810
 Battle of Red Cliffs VR:
   cloud:
     steam: true

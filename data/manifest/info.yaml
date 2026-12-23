@@ -1,7 +1,7 @@
 # Ludusavi manifest shard index - generated file, do not edit.
 # https://github.com/mtkennerly/ludusavi-manifest for the source data.
 formatVersion: 1
-generatedAt: "2026-12-23T10:14:25Z"
+generatedAt: "2026-12-23T20:44:46Z"
 generator: "ludusavi-manifest-shards"
 
 source:
@@ -9,28 +9,28 @@ source:
   ref: "master"
   file: "data/manifest.yaml"
   url: "https://raw.githubusercontent.com/mtkennerly/ludusavi-manifest/master/data/manifest.yaml"
-  etag: "\"b2fae3734300ca6121e8905113c788023c0e7a96f7f548439515a86d781104af\""
+  etag: "\"af4f0a943ffa8078c0a4f3342a4cfb13d3df28fac1ce12076633ff2673d5b777\""
   lastModified: ""
-  sha256: "b23d55f9d2ae6b0a9498d5ca9408886984839f4a69a07b946e4de44f1dac474f"
-  sizeBytes: 17878986
-  lines: 890481
+  sha256: "3c9b82665d790387654a062ff80cb20087b9bafcc24dc7554f894bccade35e99"
+  sizeBytes: 17879553
+  lines: 890515
 
 manifest:
-  games: 53723
+  games: 53725
   shards: 29
   files: 30
-  bytes: 17879098
+  bytes: 17879665
   withSaveTag: 13765
   sections:
     alias: 1144
-    cloud: 15854
+    cloud: 15855
     files: 22750
     gog: 5645
-    id: 10436
+    id: 10437
     installDir: 44100
     launch: 39832
     registry: 2877
-    steam: 49507
+    steam: 49509
 
 sharding:
   rule: "first-character"
@@ -42,16 +42,16 @@ shards:
     key: "A"
     group: "letter"
     games: 3335
-    bytes: 1122160
-    sha256: "d0db46ce6ca932e1fa92544f272955408bc24ad4d41fbd3ca9d60debd238e511"
+    bytes: 1122192
+    sha256: "92521a0ae3735ce05d1a83aee9a93d9e1e85253c45e03ef881fb18238cde6ee2"
     first: "A Bastard's Tale"
     last: "Azusa RP Online"
   - path: "b.yaml"
     key: "B"
     group: "letter"
-    games: 3022
-    bytes: 992339
-    sha256: "2e6c3bdc9bd39b3bf680bbceb6e8f9f73912ce3a4da7a859a4c1ea41876dd6b1"
+    games: 3023
+    bytes: 992420
+    sha256: "8a8bda3ddf31983276856df175db89b6176adc806e558bbbd627ec3fcf8f5d1d"
     first: "B"
     last: "B画少说"
   - path: "c.yaml"
@@ -74,8 +74,8 @@ shards:
     key: "0-9"
     group: "digits"
     games: 448
-    bytes: 151688
-    sha256: "d65a3cb9012de3fadb3d99baec1a26aa9344b22eaa0942c3d959dc0e8f529e47"
+    bytes: 151705
+    sha256: "b3f5b08c271d321999012fccbc3433aa873097c66d8c7ec542aed357a01c7763"
     first: "0 A.D."
     last: "9th Dawn III"
   - path: "e.yaml"
@@ -89,9 +89,9 @@ shards:
   - path: "f.yaml"
     key: "F"
     group: "letter"
-    games: 2262
-    bytes: 765689
-    sha256: "029147c3b263ee7fe9df6b45a5177fc9a29d2323fe12310b3e1341f8cd4551e0"
+    games: 2263
+    bytes: 765758
+    sha256: "1cbf3158339b5f75eeee2be60c05a34944d50cc83bdc7448f303b42bf75cdd97"
     first: "F-1 Drive"
     last: "Fürst Marigor und die Tobis"
   - path: "g.yaml"
@@ -210,8 +210,8 @@ shards:
     key: "T"
     group: "letter"
     games: 5567
-    bytes: 1958600
-    sha256: "596a0668ec8d3674ff530b02966f010eb6eada2af283301c62c02c046cd02217"
+    bytes: 1958968
+    sha256: "12de1b15e30f2fd9380de80452888f40e10b603492e9df6c272ab2fbadb6d1cb"
     first: "T Simulator"
     last: "Tzompantli"
   - path: "u.yaml"

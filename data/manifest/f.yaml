@@ -10615,6 +10615,11 @@ Fate/EXTELLA:
             store: steam
   steam:
     id: 511680
+Fate/Extra Record:
+  cloud:
+    steam: true
+  steam:
+    id: 2155070
 Fate/Hollow Ataraxia Remastered:
   cloud:
     steam: true
