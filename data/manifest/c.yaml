@@ -9168,6 +9168,8 @@ Cars 2:
         - save
       when:
         - os: windows
+  id:
+    lutris: cars-2
   installDir:
     Cars 2: {}
   launch:
@@ -58460,6 +58462,9 @@ CyberRunner:
     CyberRunner: {}
   steam:
     id: 1117000
+"CyberSprawl: Survivors":
+  steam:
+    id: 5197750
 CyberTaxi:
   id:
     lutris: cybertaxi

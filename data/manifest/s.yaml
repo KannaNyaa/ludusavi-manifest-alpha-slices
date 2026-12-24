@@ -97072,6 +97072,13 @@ Survival:
 Survival Ball:
   cloud:
     steam: true
+  files:
+    "<home>/AppData/LocalLow/Rockbyte/Survival Ball":
+      tags:
+        - config
+        - save
+      when:
+        - os: windows
   installDir:
     SurvivalBall: {}
   launch:

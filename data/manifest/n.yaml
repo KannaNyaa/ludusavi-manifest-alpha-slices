@@ -12809,9 +12809,16 @@ Nickelodeon Splat Pack:
     id: 3509130
 Nicktoons & The Dice of Destiny:
   files:
-    "<winLocalAppData>/Dice/Saved/SaveGames/**/*.sav":
+    "<winLocalAppData>/Dice/Saved/Config/Windows/GameUserSettings.ini":
+      tags:
+        - config
       when:
-        - store: steam
+        - os: windows
+    "<winLocalAppData>/Dice/Saved/SaveGames/*.sav":
+      tags:
+        - save
+      when:
+        - os: windows
   installDir:
     Nicktoons and The Dice of Destiny: {}
   launch:

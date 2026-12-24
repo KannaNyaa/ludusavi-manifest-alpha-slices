@@ -3986,8 +3986,6 @@ Ragdoll Runners:
   steam:
     id: 404820
 Rage:
-  cloud:
-    steam: true
   files:
     "<base>/SAVES/base":
       tags:

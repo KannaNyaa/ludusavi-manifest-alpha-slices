@@ -81577,6 +81577,8 @@ Toy Story Mania!:
         - save
       when:
         - os: windows
+  id:
+    lutris: toy-story-mania
   installDir:
     Toy Story Mania: {}
   launch:

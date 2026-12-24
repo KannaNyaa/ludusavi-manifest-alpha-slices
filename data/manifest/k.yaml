@@ -528,6 +528,11 @@ Kaboom Monsters:
             store: steam
   steam:
     id: 461490
+Kaboomania:
+  cloud:
+    steam: true
+  steam:
+    id: 4355080
 Kabounce:
   cloud:
     steam: true

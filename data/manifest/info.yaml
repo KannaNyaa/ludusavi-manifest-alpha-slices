@@ -1,7 +1,7 @@
 # Ludusavi manifest shard index - generated file, do not edit.
 # https://github.com/mtkennerly/ludusavi-manifest for the source data.
 formatVersion: 1
-generatedAt: "2026-12-24T01:30:21Z"
+generatedAt: "2026-12-24T10:31:35Z"
 generator: "ludusavi-manifest-shards"
 
 source:
@@ -9,28 +9,28 @@ source:
   ref: "master"
   file: "data/manifest.yaml"
   url: "https://raw.githubusercontent.com/mtkennerly/ludusavi-manifest/master/data/manifest.yaml"
-  etag: "\"307c93b557221d5d57149ee21d22f437dae75b2f44b4a80319ec0ccfcb585ae6\""
+  etag: "\"a867927ef2090baba140812ab4f50d29bacb8ff7817bf656d0b67bc9011bfbb4\""
   lastModified: ""
-  sha256: "550b4c380650cf6d7a9febc58dcda69a5eb8c8908bf0b330cc2d9e21bce41064"
-  sizeBytes: 17881113
-  lines: 890577
+  sha256: "db7ba7446d480c249c81d5e08cfb6fad8a38e55a2c7ceb59002fafd2feffe0c8"
+  sizeBytes: 17881668
+  lines: 890605
 
 manifest:
-  games: 53725
+  games: 53727
   shards: 29
   files: 30
-  bytes: 17881225
-  withSaveTag: 13767
+  bytes: 17881780
+  withSaveTag: 13769
   sections:
     alias: 1144
     cloud: 15855
-    files: 22751
+    files: 22752
     gog: 5645
-    id: 10437
+    id: 10439
     installDir: 44100
     launch: 39832
-    registry: 2880
-    steam: 49509
+    registry: 2881
+    steam: 49511
 
 sharding:
   rule: "first-character"
@@ -50,16 +50,16 @@ shards:
     key: "B"
     group: "letter"
     games: 3023
-    bytes: 992432
-    sha256: "f0f3305ec489e74264ef0d0e5189358b625abef715c8e9a435b9861edfee4ee6"
+    bytes: 992541
+    sha256: "7349fbd8b1cc15bc01d95cc32678d2aedcda8255851b3b7d6571eea9cfb83a5c"
     first: "B"
     last: "B画少说"
   - path: "c.yaml"
     key: "C"
     group: "letter"
-    games: 3511
-    bytes: 1195361
-    sha256: "930a67e3abdfd2d31aa7dde20b403160bb9ad07bd6fde275f8828c50a57e7f56"
+    games: 3512
+    bytes: 1195437
+    sha256: "6479e2be9296ddfb2be251b125e6f6f77af395660de8997465ad408b3c16bbce"
     first: "C"
     last: "CyubeVR"
   - path: "d.yaml"
@@ -129,9 +129,9 @@ shards:
   - path: "k.yaml"
     key: "K"
     group: "letter"
-    games: 933
-    bytes: 310561
-    sha256: "d648ecd4a7a1097d0ca9fbf8afd82118460a5678c3b747aed2f2e52b63a34952"
+    games: 934
+    bytes: 310623
+    sha256: "223468abb5e1b183b5bb3a7bf144655c6b77e11c1ac5c018ceef4bad3ac843d4"
     first: "K Station"
     last: "Kōmori Fruit Rush"
   - path: "l.yaml"
@@ -154,8 +154,8 @@ shards:
     key: "N"
     group: "letter"
     games: 1355
-    bytes: 446174
-    sha256: "5a2084ecc2b583f9791f7f0899c0a981eec0f56cc7a22927bfd0dbee8762d04a"
+    bytes: 446332
+    sha256: "dc59d677bd18464f1d932a9117fe67f9f5b186a7528ae6971b6afcca3a6338c0"
     first: "N"
     last: "NyxQuest: Kindred Spirits"
   - path: "o.yaml"
@@ -186,16 +186,16 @@ shards:
     key: "R"
     group: "letter"
     games: 2492
-    bytes: 821562
-    sha256: "9e021a37b898934ad07abbe2820906cc6e2d5e7a841cbf106c113f46c5a7ad1f"
+    bytes: 821537
+    sha256: "ef4e2e33521230db906ca901a4e53fc5a1d801a24aaa6351ac6e59ef464fa458"
     first: "R Academy"
     last: "RŌA"
   - path: "s.yaml"
     key: "S"
     group: "letter"
     games: 5964
-    bytes: 2068244
-    sha256: "280d3e524a8018d945611e2889c61bc90719aed067fa278ee0dfde9369b5f06d"
+    bytes: 2068385
+    sha256: "53e92dd86a0a8863ba9e9f0ccb5739272f19e5059df21bc73ab553eef51cd89d"
     first: "S-COPTER: Trials of Quick Fingers and Logic"
     last: "Söldner: Secret Wars Remastered"
   - path: "symbols.yaml"
@@ -210,8 +210,8 @@ shards:
     key: "T"
     group: "letter"
     games: 5567
-    bytes: 1958968
-    sha256: "12de1b15e30f2fd9380de80452888f40e10b603492e9df6c272ab2fbadb6d1cb"
+    bytes: 1959002
+    sha256: "298e59071687794d520fce56641d01681fd9e55034002227146f1cf9241c74a7"
     first: "T Simulator"
     last: "Tzompantli"
   - path: "u.yaml"

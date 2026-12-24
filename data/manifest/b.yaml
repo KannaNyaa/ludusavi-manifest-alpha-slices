@@ -36504,6 +36504,10 @@ Boomeroad:
     "<base>/BOOMEROAD.exe":
       - when:
           - store: steam
+  registry:
+    HKEY_CURRENT_USER/Software/Bandai Namco Studios Inc_/BOOMEROAD:
+      tags:
+        - config
   steam:
     id: 2512820
 Boon Boon:
