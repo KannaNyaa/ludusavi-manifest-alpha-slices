@@ -1,7 +1,7 @@
 # Ludusavi manifest shard index - generated file, do not edit.
 # https://github.com/mtkennerly/ludusavi-manifest for the source data.
 formatVersion: 1
-generatedAt: "2026-12-24T10:31:35Z"
+generatedAt: "2026-12-24T20:41:21Z"
 generator: "ludusavi-manifest-shards"
 
 source:
@@ -9,28 +9,28 @@ source:
   ref: "master"
   file: "data/manifest.yaml"
   url: "https://raw.githubusercontent.com/mtkennerly/ludusavi-manifest/master/data/manifest.yaml"
-  etag: "\"a867927ef2090baba140812ab4f50d29bacb8ff7817bf656d0b67bc9011bfbb4\""
+  etag: "\"c078ff663e0ec998ae3a2832858642e2f3333f4dbb98a51bc5b8796abb1f9635\""
   lastModified: ""
-  sha256: "db7ba7446d480c249c81d5e08cfb6fad8a38e55a2c7ceb59002fafd2feffe0c8"
-  sizeBytes: 17881668
-  lines: 890605
+  sha256: "105e1305a2df2d1536d84ad7016d64187941c2f293de6aa2b3974988d519fced"
+  sizeBytes: 17882225
+  lines: 890629
 
 manifest:
-  games: 53727
+  games: 53728
   shards: 29
   files: 30
-  bytes: 17881780
-  withSaveTag: 13769
+  bytes: 17882337
+  withSaveTag: 13770
   sections:
     alias: 1144
-    cloud: 15855
-    files: 22752
+    cloud: 15856
+    files: 22753
     gog: 5645
-    id: 10439
+    id: 10440
     installDir: 44100
     launch: 39832
     registry: 2881
-    steam: 49511
+    steam: 49512
 
 sharding:
   rule: "first-character"
@@ -50,8 +50,8 @@ shards:
     key: "B"
     group: "letter"
     games: 3023
-    bytes: 992541
-    sha256: "7349fbd8b1cc15bc01d95cc32678d2aedcda8255851b3b7d6571eea9cfb83a5c"
+    bytes: 992595
+    sha256: "97f5bd6e62461e5321a0e7730c54b06be643a7cc1c4345ac44a9c4106e681ccc"
     first: "B"
     last: "B画少说"
   - path: "c.yaml"
@@ -66,8 +66,8 @@ shards:
     key: "D"
     group: "letter"
     games: 3463
-    bytes: 1172892
-    sha256: "3c6f4185ffa916ad49064040a0842b5faa58b3da1f971b8cd28e870e84947536"
+    bytes: 1173091
+    sha256: "d299b0145e207b62927c9e0361bf667231934cf58d2ae115da83e26c7264962c"
     first: "D Series Off Road Racing Simulation"
     last: "Dōkyūsei: Bangin' Summer"
   - path: "digits.yaml"
@@ -105,9 +105,9 @@ shards:
   - path: "h.yaml"
     key: "H"
     group: "letter"
-    games: 2189
-    bytes: 719025
-    sha256: "ace107a85034fb97d47919b8eda9f5845f6e0d6d54be636a1cc1603c6e078219"
+    games: 2190
+    bytes: 719329
+    sha256: "4abc7bd3495d774d4ff660317aba806b746446859e0ce42c47c1e57d8431398f"
     first: "H Chan: Girl"
     last: "Höllenjob"
   - path: "i.yaml"

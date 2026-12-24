@@ -31664,6 +31664,8 @@ Bloodsports.TV:
   steam:
     id: 692850
 "Bloodstained: The Scarlet Engagement":
+  id:
+    lutris: bloodstained-the-scarlet-engagement
   steam:
     id: 1883810
 "Bloodstone: An Epic Dwarven Tale":

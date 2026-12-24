@@ -7281,6 +7281,22 @@ Hat Trick Header:
     Hat Trick Header: {}
   steam:
     id: 487730
+"Hatarake!: Working Hard! Even though I getting isekai'd!":
+  cloud:
+    steam: true
+  files:
+    "<base>/www/save":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<base>/www/save/config.rgpsave":
+      tags:
+        - config
+      when:
+        - os: windows
+  steam:
+    id: 4484350
 Hatch:
   installDir:
     HATCH: {}
