@@ -8723,6 +8723,10 @@ Genital Jousting:
       - when:
           - os: windows
             store: steam
+  registry:
+    HKEY_CURRENT_USER/Software/Free Lives/Genital Jousting:
+      tags:
+        - config
   steam:
     id: 469820
 Genius Calculator:

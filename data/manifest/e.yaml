@@ -17338,6 +17338,16 @@ Escape Simulator:
         - save
       when:
         - os: windows
+    "<home>/AppData/LocalLow/Pine Studio/Escape Simulator/EscapeSimulatorSettings-*.bin":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<home>/AppData/LocalLow/Pine Studio/Escape Simulator/LevelSaves":
+      tags:
+        - save
+      when:
+        - os: windows
   id:
     steamExtra:
       - 1538700

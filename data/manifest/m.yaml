@@ -16215,6 +16215,11 @@ McPixel 3:
         - save
       when:
         - os: windows
+    "<winDocuments>/McPixel3/backup.json":
+      tags:
+        - config
+      when:
+        - os: windows
     "<winDocuments>/McPixel3/progress.json":
       tags:
         - config
@@ -30623,6 +30628,11 @@ Minion Masters:
   cloud:
     steam: true
   files:
+    "<root>/userdata/<storeUserId>/489520/remote/deckSavings":
+      tags:
+        - save
+      when:
+        - store: steam
     "<root>/userdata/<storeUserId>/489520/remote/profile_v1":
       tags:
         - save

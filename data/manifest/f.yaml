@@ -9513,6 +9513,10 @@ Fart Simulator 2018:
           - bit: 64
             os: linux
             store: steam
+  registry:
+    HKEY_CURRENT_USER/Software/SacriFACEStudio/Fart Simulator 2018:
+      tags:
+        - config
   steam:
     id: 719080
 Farthest Frontier:

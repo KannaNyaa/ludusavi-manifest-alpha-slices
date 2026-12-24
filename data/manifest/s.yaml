@@ -19789,6 +19789,17 @@ Sex with Hitler 2:
   steam:
     id: 2194810
 Sex with Stalin:
+  files:
+    "<winLocalAppData>/SexWithStalin/Saved/Config/WindowsNoEditor/GameUserSettings.ini":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<winLocalAppData>/SexWithStalin/Saved/SaveGames":
+      tags:
+        - save
+      when:
+        - os: windows
   installDir:
     Sex with Stalin: {}
   launch:

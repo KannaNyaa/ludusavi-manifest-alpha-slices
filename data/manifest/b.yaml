@@ -40715,7 +40715,7 @@ Brawlhalla:
         - save
       when:
         - os: windows
-    "<winAppData>/BrawlhallaAir":
+    "<winAppData>/BrawlhallaAir/Local Store":
       tags:
         - save
       when:

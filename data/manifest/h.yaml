@@ -12876,6 +12876,12 @@ Helldivers 2:
       when:
         - os: windows
           store: steam
+    "<root>/userdata/<storeUserId>/553850/remote/testament_new.sav":
+      tags:
+        - save
+      when:
+        - os: windows
+          store: steam
     "<winAppData>/Arrowhead/Helldivers2/saves":
       tags:
         - save
@@ -25400,7 +25406,9 @@ Hololive Treasure Mountain:
   cloud:
     steam: true
   files:
-    "<base>/SavesDir/.sav":
+    "<root>/userdata/<storeUserId>/2972990/remote":
+      tags:
+        - save
       when:
         - store: steam
   installDir:
@@ -25414,6 +25422,10 @@ Hololive Treasure Mountain:
       - when:
           - os: windows
             store: steam
+  registry:
+    HKEY_CURRENT_USER/Software/BeXide Inc./TreasureMountain:
+      tags:
+        - config
   steam:
     id: 2972990
 Holomento:
@@ -32749,6 +32761,11 @@ HunieCam Studio:
     id: 426000
 HuniePop:
   files:
+    "<base>/huniepop_uncensored_patch.game":
+      tags:
+        - config
+      when:
+        - os: windows
     "<home>/.config/unity3d/HuniePot/HuniePop/*.game":
       tags:
         - save

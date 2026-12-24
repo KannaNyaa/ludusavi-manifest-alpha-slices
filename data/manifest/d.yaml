@@ -41186,6 +41186,11 @@ Dota 2:
         - config
       when:
         - store: steam
+    "<root>/userdata/<storeUserId>/570/remote":
+      tags:
+        - config
+      when:
+        - store: steam
   id:
     steamExtra:
       - 652720
