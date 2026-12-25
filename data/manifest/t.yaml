@@ -30213,6 +30213,11 @@ The Forest Quartet:
         - save
   steam:
     id: 1620720
+The Forest Watches:
+  id:
+    lutris: the-forest-watches
+  steam:
+    id: 4180230
 The Forest of Doom:
   cloud:
     steam: true
@@ -41555,12 +41560,7 @@ The Lion King:
       tags:
         - config
 "The Lion King II: Simba's Pride - Active Play":
-  files:
-    "<base>/HiScores.sav":
-      tags:
-        - save
-      when:
-        - os: windows
+  alias: "Disney's Active Play: The Lion King II - Simba's Pride"
 "The Lion King II: Simba's Pride GameBreak!":
   files:
     "<base>/HiScores.sav":

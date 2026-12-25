@@ -33685,6 +33685,13 @@ Disney Villains Cursed Café:
             store: steam
   steam:
     id: 2439220
+"Disney's Active Play: The Lion King II - Simba's Pride":
+  files:
+    "<base>/HiScores.sav":
+      tags:
+        - save
+      when:
+        - os: windows
 "Disney's Aladdin":
   files:
     "<base>/SOUND.CFG":

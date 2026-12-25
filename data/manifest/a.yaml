@@ -55137,6 +55137,11 @@ Azai - TD:
       - 3769110
   steam:
     id: 2994220
+"Azaran: The Demon Bottle":
+  id:
+    lutris: azaran-the-demon-bottle--1
+  steam:
+    id: 3895180
 "Azkend 2: The World Beneath":
   cloud:
     steam: true

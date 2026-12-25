@@ -1,7 +1,7 @@
 # Ludusavi manifest shard index - generated file, do not edit.
 # https://github.com/mtkennerly/ludusavi-manifest for the source data.
 formatVersion: 1
-generatedAt: "2026-12-24T20:41:21Z"
+generatedAt: "2026-12-25T01:23:48Z"
 generator: "ludusavi-manifest-shards"
 
 source:
@@ -9,28 +9,28 @@ source:
   ref: "master"
   file: "data/manifest.yaml"
   url: "https://raw.githubusercontent.com/mtkennerly/ludusavi-manifest/master/data/manifest.yaml"
-  etag: "\"c078ff663e0ec998ae3a2832858642e2f3333f4dbb98a51bc5b8796abb1f9635\""
+  etag: "\"11b41af9f36f0a00d0cc31c713767c7a0d6715109cf0ada1d3b647994ddb1f86\""
   lastModified: ""
-  sha256: "105e1305a2df2d1536d84ad7016d64187941c2f293de6aa2b3974988d519fced"
-  sizeBytes: 17882225
-  lines: 890629
+  sha256: "603603857e6b4c8ed13b1fc99c6337ac6f4730c788c659671ec3a7fb973e2d16"
+  sizeBytes: 17882529
+  lines: 890641
 
 manifest:
-  games: 53728
+  games: 53731
   shards: 29
   files: 30
-  bytes: 17882337
+  bytes: 17882641
   withSaveTag: 13770
   sections:
-    alias: 1144
+    alias: 1145
     cloud: 15856
     files: 22753
     gog: 5645
-    id: 10440
+    id: 10442
     installDir: 44100
     launch: 39832
     registry: 2881
-    steam: 49512
+    steam: 49514
 
 sharding:
   rule: "first-character"
@@ -41,9 +41,9 @@ shards:
   - path: "a.yaml"
     key: "A"
     group: "letter"
-    games: 3335
-    bytes: 1122211
-    sha256: "77e3857d7e306c0c8fec13f8475d9b5d64510e53cbf3b2f6322d9adfab359eb4"
+    games: 3336
+    bytes: 1122309
+    sha256: "45efb6e02f7fdb6275fd6afbe61cc0688b7b14477f34e3075b6292399b3b75c8"
     first: "A Bastard's Tale"
     last: "Azusa RP Online"
   - path: "b.yaml"
@@ -65,9 +65,9 @@ shards:
   - path: "d.yaml"
     key: "D"
     group: "letter"
-    games: 3463
-    bytes: 1173091
-    sha256: "d299b0145e207b62927c9e0361bf667231934cf58d2ae115da83e26c7264962c"
+    games: 3464
+    bytes: 1173246
+    sha256: "22e91ca488b06997d8d8c1872099c22fa8ab37f79897dbdc5c277f0e1802ad8e"
     first: "D Series Off Road Racing Simulation"
     last: "Dōkyūsei: Bangin' Summer"
   - path: "digits.yaml"
@@ -209,9 +209,9 @@ shards:
   - path: "t.yaml"
     key: "T"
     group: "letter"
-    games: 5567
-    bytes: 1959002
-    sha256: "298e59071687794d520fce56641d01681fd9e55034002227146f1cf9241c74a7"
+    games: 5568
+    bytes: 1959053
+    sha256: "854c46edd978447d6d020ad2b37ddb326a7a6b1a93d11a9bcbdfe643403cbe8b"
     first: "T Simulator"
     last: "Tzompantli"
   - path: "u.yaml"
