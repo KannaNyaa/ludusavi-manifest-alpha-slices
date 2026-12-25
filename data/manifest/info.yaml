@@ -1,7 +1,7 @@
 # Ludusavi manifest shard index - generated file, do not edit.
 # https://github.com/mtkennerly/ludusavi-manifest for the source data.
 formatVersion: 1
-generatedAt: "2026-12-25T01:23:48Z"
+generatedAt: "2026-12-25T20:35:48Z"
 generator: "ludusavi-manifest-shards"
 
 source:
@@ -9,24 +9,24 @@ source:
   ref: "master"
   file: "data/manifest.yaml"
   url: "https://raw.githubusercontent.com/mtkennerly/ludusavi-manifest/master/data/manifest.yaml"
-  etag: "\"11b41af9f36f0a00d0cc31c713767c7a0d6715109cf0ada1d3b647994ddb1f86\""
+  etag: "\"6b793dee8bf4315adc5e3a8984bc1ee9577d20cae62cb04dd0e9d1b181ca0615\""
   lastModified: ""
-  sha256: "603603857e6b4c8ed13b1fc99c6337ac6f4730c788c659671ec3a7fb973e2d16"
-  sizeBytes: 17882529
-  lines: 890641
+  sha256: "e87e565b12c82e6c4ae5ca90c74601cc432f7601587077970a2a4b5e9789316b"
+  sizeBytes: 17882727
+  lines: 890652
 
 manifest:
-  games: 53731
+  games: 53732
   shards: 29
   files: 30
-  bytes: 17882641
+  bytes: 17882839
   withSaveTag: 13770
   sections:
-    alias: 1145
+    alias: 1146
     cloud: 15856
     files: 22753
     gog: 5645
-    id: 10442
+    id: 10443
     installDir: 44100
     launch: 39832
     registry: 2881
@@ -41,17 +41,17 @@ shards:
   - path: "a.yaml"
     key: "A"
     group: "letter"
-    games: 3336
-    bytes: 1122309
-    sha256: "45efb6e02f7fdb6275fd6afbe61cc0688b7b14477f34e3075b6292399b3b75c8"
+    games: 3337
+    bytes: 1122365
+    sha256: "486e8270e34fbfe9ca65fce2baf72d3f27581bb03706c3d3a03add382b52ba53"
     first: "A Bastard's Tale"
     last: "Azusa RP Online"
   - path: "b.yaml"
     key: "B"
     group: "letter"
     games: 3023
-    bytes: 992595
-    sha256: "97f5bd6e62461e5321a0e7730c54b06be643a7cc1c4345ac44a9c4106e681ccc"
+    bytes: 992665
+    sha256: "0fa0f58be3bc22a3f7f3d18d7d5c61cb40c0603fa1290aeefc260124bbc19f8e"
     first: "B"
     last: "B画少说"
   - path: "c.yaml"
@@ -74,8 +74,8 @@ shards:
     key: "0-9"
     group: "digits"
     games: 448
-    bytes: 151705
-    sha256: "b3f5b08c271d321999012fccbc3433aa873097c66d8c7ec542aed357a01c7763"
+    bytes: 151753
+    sha256: "1269d15a6eee57a759263eec9a4a98623e5c6bc0d0e19e892ae69be194a31e1f"
     first: "0 A.D."
     last: "9th Dawn III"
   - path: "e.yaml"
@@ -114,8 +114,8 @@ shards:
     key: "I"
     group: "letter"
     games: 1218
-    bytes: 401091
-    sha256: "e4412ed5517823a73b892eaf457e6aa1aceabf82e23a76265cead4562d3eb9ee"
+    bytes: 401115
+    sha256: "dda7fde786efc211a62bda890642a439bd5799824ca6a3a5b0e07d2017cea559"
     first: "I (Don't) Hate Hentai Puzzles"
     last: "I・S・U"
   - path: "j.yaml"

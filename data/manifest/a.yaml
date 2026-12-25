@@ -5214,8 +5214,7 @@ A.I.M. Racing:
   steam:
     id: 46200
 "A.I.M.3: War Protocol":
-  steam:
-    id: 1171340
+  alias: "A.I.M.: War Protocol"
 "A.I.M.: Artificial Intelligence Machine":
   files:
     "<base>/SAVES":
@@ -5232,6 +5231,9 @@ A.I.M. Racing:
     id: 1771535160
 "A.I.M.: Artificial Intelligence Machines":
   alias: "A.I.M.: Artificial Intelligence Machine"
+"A.I.M.: War Protocol":
+  steam:
+    id: 1171340
 A.L.A.N.:
   cloud:
     steam: true

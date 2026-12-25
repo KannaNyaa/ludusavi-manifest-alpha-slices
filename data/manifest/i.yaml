@@ -15547,6 +15547,7 @@ Intrusion 2:
       when:
         - store: steam
   id:
+    lutris: intrusion-2
     steamExtra:
       - 217470
   installDir:

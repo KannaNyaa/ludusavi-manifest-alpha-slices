@@ -43823,6 +43823,11 @@ Broken Arrow:
         - os: windows
   gog:
     id: 1963042399
+  id:
+    steamExtra:
+      - 4151720
+      - 4232510
+      - 5511350
   installDir:
     broken_arrow: {}
   steam:
