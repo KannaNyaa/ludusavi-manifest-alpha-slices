@@ -1,7 +1,7 @@
 # Ludusavi manifest shard index - generated file, do not edit.
 # https://github.com/mtkennerly/ludusavi-manifest for the source data.
 formatVersion: 1
-generatedAt: "2026-12-26T01:14:56Z"
+generatedAt: "2026-12-26T10:09:45Z"
 generator: "ludusavi-manifest-shards"
 
 source:
@@ -9,28 +9,28 @@ source:
   ref: "master"
   file: "data/manifest.yaml"
   url: "https://raw.githubusercontent.com/mtkennerly/ludusavi-manifest/master/data/manifest.yaml"
-  etag: "\"f57f8c92e841486e71f3a2fa145b8b87dd1fa0c2ab60eeddf7130dbec69cb0b0\""
+  etag: "\"fa89c03d4db8d02c91a7b6f3ef504c078ee826adc6109f4a271b422008b147ab\""
   lastModified: ""
-  sha256: "9c10dce1e35fdb3f54cf30c95c63a2d7d1b52491246b1dfe43e75b52bfea0920"
-  sizeBytes: 17882014
-  lines: 890655
+  sha256: "149d432f6445bd65044437d1a185a2fa5440573605d7db4d8041034060e9258f"
+  sizeBytes: 17883216
+  lines: 890713
 
 manifest:
-  games: 53735
+  games: 53736
   shards: 29
   files: 30
-  bytes: 17882126
-  withSaveTag: 13774
+  bytes: 17883328
+  withSaveTag: 13775
   sections:
     alias: 1146
-    cloud: 15858
-    files: 22754
+    cloud: 15860
+    files: 22755
     gog: 5647
-    id: 10444
+    id: 10445
     installDir: 44100
     launch: 39832
     registry: 2881
-    steam: 49517
+    steam: 49518
 
 sharding:
   rule: "first-character"
@@ -50,8 +50,8 @@ shards:
     key: "B"
     group: "letter"
     games: 3023
-    bytes: 992665
-    sha256: "0fa0f58be3bc22a3f7f3d18d7d5c61cb40c0603fa1290aeefc260124bbc19f8e"
+    bytes: 992696
+    sha256: "31508bf58011094204456f755b3e0153fd823f697a22f9b648ff5b8b5a3b37c9"
     first: "B"
     last: "B画少说"
   - path: "c.yaml"
@@ -145,9 +145,9 @@ shards:
   - path: "m.yaml"
     key: "M"
     group: "letter"
-    games: 3194
-    bytes: 1032422
-    sha256: "9d1dc7c285c137ec30161d70975655d763615c4946146cae6b94318f4739af75"
+    games: 3195
+    bytes: 1033568
+    sha256: "b1c781ecd63611cee8aafb11a73218d2a23912a2b29470186f843d444808bcb2"
     first: "M Mania"
     last: "Möbius Front '83"
   - path: "n.yaml"
@@ -186,8 +186,8 @@ shards:
     key: "R"
     group: "letter"
     games: 2492
-    bytes: 821537
-    sha256: "ef4e2e33521230db906ca901a4e53fc5a1d801a24aaa6351ac6e59ef464fa458"
+    bytes: 821562
+    sha256: "9e021a37b898934ad07abbe2820906cc6e2d5e7a841cbf106c113f46c5a7ad1f"
     first: "R Academy"
     last: "RŌA"
   - path: "s.yaml"

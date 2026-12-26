@@ -3120,6 +3120,8 @@ Mad Riders:
         - os: windows
   id:
     lutris: mad-riders
+    steamExtra:
+      - 208881
   installDir:
     Mad Riders: {}
   launch:
@@ -34870,6 +34872,58 @@ Money Master:
           - store: steam
   steam:
     id: 929460
+"Money for Girls: Amortized":
+  cloud:
+    steam: true
+  files:
+    "<base>/game/saves/*.save":
+      tags:
+        - save
+      when:
+        - os: windows
+        - os: mac
+        - os: linux
+    "<base>/game/saves/persistent":
+      tags:
+        - config
+      when:
+        - os: windows
+        - os: mac
+        - os: linux
+    "<home>/.renpy/MoneyForGirls-6667770143/*.save":
+      tags:
+        - save
+      when:
+        - os: linux
+    "<home>/.renpy/MoneyForGirls-6667770143/persistent":
+      tags:
+        - config
+      when:
+        - os: linux
+    "<home>/Library/RenPy/MoneyForGirls-6667770143/*.save":
+      tags:
+        - save
+      when:
+        - os: mac
+    "<home>/Library/RenPy/MoneyForGirls-6667770143/persistent":
+      tags:
+        - config
+      when:
+        - os: mac
+    "<winAppData>/RenPy/MoneyForGirls-6667770143/*.save":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<winAppData>/RenPy/MoneyForGirls-6667770143/persistent":
+      tags:
+        - config
+      when:
+        - os: windows
+  id:
+    lutris: money-for-girls-amortized
+  steam:
+    id: 4833450
 Mongrel:
   installDir:
     Mongrel: {}

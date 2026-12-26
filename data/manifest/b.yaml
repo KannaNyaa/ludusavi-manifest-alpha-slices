@@ -24243,6 +24243,8 @@ Black Mirror:
     gogExtra:
       - 2059261950
     lutris: black-mirror-2017
+    steamExtra:
+      - 755700
   installDir:
     Black Mirror IV: {}
   launch:
