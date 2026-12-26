@@ -13984,6 +13984,15 @@ Deadly Kingdom:
 Deadly Metal:
   steam:
     id: 513540
+Deadly Night:
+  files:
+    "<home>/AppData/LocalLow/Cubyte Games/Deadly Night":
+      tags:
+        - save
+      when:
+        - os: windows
+  steam:
+    id: 2026880
 Deadly Path:
   installDir:
     Deadly Path: {}
@@ -49066,6 +49075,9 @@ Drink the Ocean:
         - save
       when:
         - os: windows
+  id:
+    steamExtra:
+      - 5870080
   steam:
     id: 3498670
 Drinks With Abbey:

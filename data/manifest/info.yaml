@@ -1,7 +1,7 @@
 # Ludusavi manifest shard index - generated file, do not edit.
 # https://github.com/mtkennerly/ludusavi-manifest for the source data.
 formatVersion: 1
-generatedAt: "2026-12-26T10:09:45Z"
+generatedAt: "2026-12-26T19:26:41Z"
 generator: "ludusavi-manifest-shards"
 
 source:
@@ -9,28 +9,28 @@ source:
   ref: "master"
   file: "data/manifest.yaml"
   url: "https://raw.githubusercontent.com/mtkennerly/ludusavi-manifest/master/data/manifest.yaml"
-  etag: "\"fa89c03d4db8d02c91a7b6f3ef504c078ee826adc6109f4a271b422008b147ab\""
+  etag: "\"8093f499a9829b4312c774a73447b33791b99a351eb7cfe0287963fa3113c26a\""
   lastModified: ""
-  sha256: "149d432f6445bd65044437d1a185a2fa5440573605d7db4d8041034060e9258f"
-  sizeBytes: 17883216
-  lines: 890713
+  sha256: "7e7dbfd8e51b6ccb60c7ce5f842d2b68cfdafce9e0657fa0a7e698d2d321b7ac"
+  sizeBytes: 17883498
+  lines: 890730
 
 manifest:
-  games: 53736
+  games: 53738
   shards: 29
   files: 30
-  bytes: 17883328
-  withSaveTag: 13775
+  bytes: 17883610
+  withSaveTag: 13776
   sections:
     alias: 1146
     cloud: 15860
-    files: 22755
+    files: 22756
     gog: 5647
-    id: 10445
+    id: 10446
     installDir: 44100
     launch: 39832
     registry: 2881
-    steam: 49518
+    steam: 49520
 
 sharding:
   rule: "first-character"
@@ -42,8 +42,8 @@ shards:
     key: "A"
     group: "letter"
     games: 3337
-    bytes: 1121462
-    sha256: "1dfe6444b7db84da5d9d648ad1e74b672db735fdeb9c8f102eee72ffbe8b758a"
+    bytes: 1121493
+    sha256: "242c73ba7c764c5f45441c838925dcbb3e6a50495dcfc3a7fadaf51f3e742470"
     first: "A Bastard's Tale"
     last: "Azusa RP Online"
   - path: "b.yaml"
@@ -57,17 +57,17 @@ shards:
   - path: "c.yaml"
     key: "C"
     group: "letter"
-    games: 3512
-    bytes: 1195437
-    sha256: "6479e2be9296ddfb2be251b125e6f6f77af395660de8997465ad408b3c16bbce"
+    games: 3513
+    bytes: 1195484
+    sha256: "b27de72b12ff1766d51958b2588ec342d2c864f74e98bada3b9a7dd0c225791c"
     first: "C"
     last: "CyubeVR"
   - path: "d.yaml"
     key: "D"
     group: "letter"
-    games: 3465
-    bytes: 1173285
-    sha256: "8d7bec082d215a0e4164f658eb23d52673dc28cc1d956e05221b88c4aeff6fa2"
+    games: 3466
+    bytes: 1173489
+    sha256: "efafdb4d64a0b85f6425217f5566d4567f240798e75ee9ada4fd0676639fcc7b"
     first: "D Series Off Road Racing Simulation"
     last: "Dōkyūsei: Bangin' Summer"
   - path: "digits.yaml"

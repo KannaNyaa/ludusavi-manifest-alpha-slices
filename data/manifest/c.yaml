@@ -10595,6 +10595,9 @@ Castle Woodwarf 2:
             store: steam
   steam:
     id: 1065580
+Castle in The Clouds:
+  steam:
+    id: 1281160
 Castle in the Darkness:
   files:
     "<base>/citdt":

@@ -32518,6 +32518,8 @@ Angry Video Game Nerd Adventures:
         - os: windows
   id:
     lutris: angry-video-game-nerd-adventures
+    steamExtra:
+      - 409750
   installDir:
     Angry Video Game Nerd Adventures: {}
   launch:
