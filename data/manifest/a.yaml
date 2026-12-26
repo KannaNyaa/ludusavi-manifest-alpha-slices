@@ -2973,35 +2973,14 @@ A Place Out Here:
   steam:
     id: 3149450
 A Place for Every Potion:
+  cloud:
+    steam: true
   files:
-    "<home>/AppData/LocalLow/CubeQuad/A Place for Every Potion/GlobalProgress":
+    "<home>/AppData/LocalLow/CubeQuad/A Place for Every Potion":
+      tags:
+        - save
       when:
-        - store: steam
-    "<home>/AppData/LocalLow/CubeQuad/A Place for Every Potion/PlayerProgress":
-      when:
-        - store: steam
-    "<home>/AppData/LocalLow/CubeQuad/A Place for Every Potion/PlayerSettings":
-      when:
-        - store: steam
-    "<home>/AppData/LocalLow/CubeQuad/A Place for Every Potion/PotionsPersistentData_*":
-      when:
-        - store: steam
-    "<home>/Library/Application Support/CubeQuad/A Place for Every Potion/GlobalProgress":
-      when:
-        - os: mac
-          store: steam
-    "<home>/Library/Application Support/CubeQuad/A Place for Every Potion/PlayerProgress":
-      when:
-        - os: mac
-          store: steam
-    "<home>/Library/Application Support/CubeQuad/A Place for Every Potion/PlayerSettings":
-      when:
-        - os: mac
-          store: steam
-    "<home>/Library/Application Support/CubeQuad/A Place for Every Potion/PotionsPersistentData_*":
-      when:
-        - os: mac
-          store: steam
+        - os: windows
   installDir:
     A Place for Every Potion: {}
   launch:

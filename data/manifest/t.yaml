@@ -62717,11 +62717,16 @@ Theatre of War (2006):
     id: 63960
 "Theatre of War: Rearmed":
   cloud:
+    gog: true
     steam: true
   files:
-    "<base>/Users/**/*.*":
+    "<base>/Users":
+      tags:
+        - save
       when:
-        - store: steam
+        - os: windows
+  gog:
+    id: 1526275635
   installDir:
     Theatre of War Rearmed: {}
   launch:
@@ -63110,6 +63115,20 @@ Theory of Fear:
             store: steam
   steam:
     id: 605180
+"Theos: Cities of Myth":
+  cloud:
+    steam: true
+  files:
+    "<home>/AppData/LocalLow/Triskell Interactive/Theos/Saves":
+      tags:
+        - save
+      when:
+        - os: windows
+  id:
+    steamExtra:
+      - 4664450
+  steam:
+    id: 3002130
 There Are No Orcs:
   cloud:
     steam: true

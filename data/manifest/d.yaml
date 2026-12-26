@@ -4319,6 +4319,9 @@ Dark Deity 2:
             store: steam
   steam:
     id: 2446600
+Dark Deity 3:
+  steam:
+    id: 4576910
 "Dark Descent: The Blue Rose":
   installDir:
     Dark Descent The Blue Rose: {}

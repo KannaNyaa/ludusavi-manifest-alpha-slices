@@ -16046,22 +16046,21 @@ Whiskered Away:
 Whiskerwood:
   cloud:
     epic: true
+    gog: true
     steam: true
   files:
-    "<home>/Library/Application Support/Epic/Whiskerwood/Saved/SaveGames/_meta.sav":
-      when:
-        - os: mac
-          store: steam
-    "<home>/Library/Application Support/Epic/Whiskerwood/Saved/saves_player/*.whisker":
-      when:
-        - os: mac
-          store: steam
     "<winLocalAppData>/Whiskerwood/Saved/SaveGames/_meta.sav":
+      tags:
+        - save
       when:
-        - store: steam
+        - os: windows
     "<winLocalAppData>/Whiskerwood/Saved/saves_player/*.whisker":
+      tags:
+        - save
       when:
-        - store: steam
+        - os: windows
+  gog:
+    id: 1924240273
   installDir:
     Whiskerwood: {}
   launch:

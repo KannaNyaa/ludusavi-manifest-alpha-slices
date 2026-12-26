@@ -6438,6 +6438,9 @@ Imperium Romanum:
     id: 23400
 Imperium Romanum (2008):
   alias: Imperium Romanum
+Imperium Romanum II:
+  steam:
+    id: 1387490
 "Imperiums: Greek Wars":
   cloud:
     steam: true
