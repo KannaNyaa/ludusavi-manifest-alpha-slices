@@ -7949,6 +7949,21 @@ Basement:
         - save
       when:
         - os: windows
+    "<xdgConfig>/unity3d/Halfbus/Basement/Saves":
+      tags:
+        - save
+      when:
+        - os: linux
+    "<xdgConfig>/unity3d/Halfbus/Basement/config.json":
+      tags:
+        - config
+      when:
+        - os: linux
+    "<xdgConfig>/unity3d/Halfbus/Basement/prefs":
+      tags:
+        - config
+      when:
+        - os: linux
   gog:
     id: 1324265046
   installDir:

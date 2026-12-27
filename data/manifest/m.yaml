@@ -28930,6 +28930,8 @@ Mindustry:
         - config
       when:
         - os: windows
+  id:
+    flatpak: com.github.Anuken.Mindustry
   installDir:
     Mindustry: {}
   launch:
@@ -49514,6 +49516,12 @@ MySims Kingdom:
     "<winLocalAppData>/Electronic Arts/MySimsKingdom/Steam/<storeUserId>/*.sav":
       tags:
         - save
+      when:
+        - os: windows
+          store: steam
+    "<winLocalAppData>/Electronic Arts/MySimsKingdom/Steam/<storeUserId>/GameConfig.ini":
+      tags:
+        - config
       when:
         - os: windows
           store: steam

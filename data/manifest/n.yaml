@@ -689,6 +689,13 @@ NBA 2K11:
   steam:
     id: 65950
 NBA 2K12:
+  files:
+    "<winAppData>/2K Sports/NBA 2K12/Saves":
+      tags:
+        - config
+        - save
+      when:
+        - os: windows
   installDir:
     NBA 2K12: {}
   launch:

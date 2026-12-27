@@ -496,6 +496,8 @@ S.T.A.L.K.E.R. 2:
 S.T.O.R.M.:
   gog:
     id: 1364612036
+  steam:
+    id: 3254260
 S.T.R.E.T.C.H.:
   installDir:
     STRETCH: {}

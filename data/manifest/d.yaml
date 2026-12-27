@@ -19527,6 +19527,7 @@ Defenders:
     id: 431000
 Defenders of Ardania:
   id:
+    lutris: defenders-of-ardania
     steamExtra:
       - 200300
       - 200310
@@ -31928,6 +31929,8 @@ Dirt Bike Insanity:
   steam:
     id: 851940
 Dirt Town:
+  cloud:
+    steam: true
   files:
     "<home>/Library/Application Support/Dirt Town/<storeUserId>/player/**/*.toml":
       when:
@@ -31973,6 +31976,8 @@ Dirt Town:
           store: steam
   id:
     lutris: dirt-town
+    steamExtra:
+      - 5471710
   installDir:
     Dirt Town: {}
   launch:
