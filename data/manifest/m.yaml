@@ -26530,19 +26530,7 @@ Might & Magic X - Legacy:
   steam:
     id: 256410
 "Might & Magic: Fates TCG":
-  id:
-    lutris: might-and-magic-fates-the-trading-card-game
-  installDir:
-    FATES: {}
-  launch:
-    "<base>/fates.exe":
-      - arguments: "--steam"
-        when:
-          - bit: 64
-            os: windows
-            store: steam
-  steam:
-    id: 3918850
+  alias: "Might and Magic: The Card Game"
 Might & Mayhem:
   installDir:
     Might & Mayhem: {}
@@ -26713,6 +26701,20 @@ Might and Magic IX:
   id:
     gogExtra:
       - 1207658788
+"Might and Magic: The Card Game":
+  id:
+    lutris: might-and-magic-fates-the-trading-card-game
+  installDir:
+    FATES: {}
+  launch:
+    "<base>/fates.exe":
+      - arguments: "--steam"
+        when:
+          - bit: 64
+            os: windows
+            store: steam
+  steam:
+    id: 3918850
 "Might and Magic: World of Xeen":
   cloud:
     gog: true

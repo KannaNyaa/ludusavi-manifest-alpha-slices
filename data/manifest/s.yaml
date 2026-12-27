@@ -84944,6 +84944,10 @@ Sublevel Zero Redux:
         - os: windows
   gog:
     id: 1443519435
+  id:
+    lutris: sublevel-zero
+    steamExtra:
+      - 405460
   installDir:
     Sublevel Zero: {}
   launch:

@@ -2947,6 +2947,8 @@ Bad Day L.A.:
         - save
       when:
         - os: windows
+  id:
+    lutris: american-mcgee-presents-bad-day-la
 "Bad Dream: Afterlife":
   cloud:
     steam: true

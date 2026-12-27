@@ -1,7 +1,7 @@
 # Ludusavi manifest shard index - generated file, do not edit.
 # https://github.com/mtkennerly/ludusavi-manifest for the source data.
 formatVersion: 1
-generatedAt: "2026-12-26T19:26:41Z"
+generatedAt: "2026-12-27T00:52:55Z"
 generator: "ludusavi-manifest-shards"
 
 source:
@@ -9,24 +9,24 @@ source:
   ref: "master"
   file: "data/manifest.yaml"
   url: "https://raw.githubusercontent.com/mtkennerly/ludusavi-manifest/master/data/manifest.yaml"
-  etag: "\"8093f499a9829b4312c774a73447b33791b99a351eb7cfe0287963fa3113c26a\""
+  etag: "\"b81ff08cf2617646afe292de22ac8947556a374b63610fafdaf929352e4e85c8\""
   lastModified: ""
-  sha256: "7e7dbfd8e51b6ccb60c7ce5f842d2b68cfdafce9e0657fa0a7e698d2d321b7ac"
-  sizeBytes: 17883498
-  lines: 890730
+  sha256: "6a942a1d440b124043fcf63c39fbe3d4db9d7f45a0d89ebcb8bce0dc4350608d"
+  sizeBytes: 17883457
+  lines: 890738
 
 manifest:
-  games: 53738
+  games: 53739
   shards: 29
   files: 30
-  bytes: 17883610
-  withSaveTag: 13776
+  bytes: 17883569
+  withSaveTag: 13777
   sections:
-    alias: 1146
+    alias: 1147
     cloud: 15860
     files: 22756
     gog: 5647
-    id: 10446
+    id: 10449
     installDir: 44100
     launch: 39832
     registry: 2881
@@ -50,8 +50,8 @@ shards:
     key: "B"
     group: "letter"
     games: 3023
-    bytes: 992696
-    sha256: "31508bf58011094204456f755b3e0153fd823f697a22f9b648ff5b8b5a3b37c9"
+    bytes: 992749
+    sha256: "640733538f656051e2a88b4b7d9d0f579acb7a0cf03eb3f5962260215cd5897e"
     first: "B"
     last: "B画少说"
   - path: "c.yaml"
@@ -98,8 +98,8 @@ shards:
     key: "G"
     group: "letter"
     games: 1932
-    bytes: 623811
-    sha256: "610645539ad82931afd7698443ccd7aa77051b42336b318a2818fc5fdf0b912f"
+    bytes: 623578
+    sha256: "2425d724615c2cc8dee921868515cb286e4143ebde0fb008da66742bcd99c3e7"
     first: "G Prime"
     last: "Gökbörü"
   - path: "h.yaml"
@@ -145,9 +145,9 @@ shards:
   - path: "m.yaml"
     key: "M"
     group: "letter"
-    games: 3195
-    bytes: 1033568
-    sha256: "b1c781ecd63611cee8aafb11a73218d2a23912a2b29470186f843d444808bcb2"
+    games: 3196
+    bytes: 1033644
+    sha256: "cf6c77307becfbb50a30fc7ce23ad0ac17feaee7fa908b56ee099a94b2757050"
     first: "M Mania"
     last: "Möbius Front '83"
   - path: "n.yaml"
@@ -194,8 +194,8 @@ shards:
     key: "S"
     group: "letter"
     games: 5964
-    bytes: 2068385
-    sha256: "53e92dd86a0a8863ba9e9f0ccb5739272f19e5059df21bc73ab553eef51cd89d"
+    bytes: 2068448
+    sha256: "a7cdaada000751b5af9460b08b8f830197be133d3dab5ad6d32f042bc5747411"
     first: "S-COPTER: Trials of Quick Fingers and Logic"
     last: "Söldner: Secret Wars Remastered"
   - path: "symbols.yaml"

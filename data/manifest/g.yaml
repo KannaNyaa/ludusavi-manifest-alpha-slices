@@ -15465,19 +15465,19 @@ Go Kart Survival:
     id: 713570
 Go Mecha Ball:
   cloud:
+    epic: true
     steam: true
   files:
-    "<home>/.config/unity3d/GMBSaveData/<storeUserId>/WhalePeakGames/GoMechaBall/GMBSaveData/<storeUserId>/*.bin":
+    "<home>/AppData/LocalLow/WhalePeakGames/GoMechaBall/GMBSaveData":
+      tags:
+        - config
+        - save
       when:
-        - os: linux
-          store: steam
-    "<home>/AppData/LocalLow/WhalePeakGames/GoMechaBall/GMBSaveData/<storeUserId>/*.bin":
-      when:
-        - store: steam
-    "<xdgData>/unity3d/GMBSaveData/<storeUserId>/WhalePeakGames/GoMechaBall/GMBSaveData/<storeUserId>/*.bin":
-      when:
-        - os: linux
-          store: steam
+        - os: windows
+  id:
+    lutris: go-mecha-ball
+    steamExtra:
+      - 2717500
   installDir:
     Go Mecha Ball: {}
   launch:
