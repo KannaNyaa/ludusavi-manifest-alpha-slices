@@ -13415,6 +13415,7 @@ Sea of Solitude:
     id: 1225590
 Sea of Stars:
   cloud:
+    epic: true
     steam: true
   files:
     "<home>/AppData/LocalLow/Sabotage Studio/Sea of Stars":

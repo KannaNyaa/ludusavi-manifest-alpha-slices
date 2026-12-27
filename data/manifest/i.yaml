@@ -9398,6 +9398,8 @@ Indika:
     lutris: indika
     steamExtra:
       - 2786570
+      - 2789950
+      - 2789960
   installDir:
     INDIKA: {}
   launch:

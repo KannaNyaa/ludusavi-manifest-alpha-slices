@@ -28754,6 +28754,17 @@ Mindnight:
         - config
   steam:
     id: 667870
+Minds Beneath Us:
+  cloud:
+    steam: true
+  files:
+    "<home>/AppData/LocalLow/BearBone/MindsBeneathUs/save":
+      tags:
+        - save
+      when:
+        - os: windows
+  steam:
+    id: 1610440
 Minds Eyes:
   installDir:
     Minds Eyes: {}

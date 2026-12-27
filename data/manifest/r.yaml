@@ -37226,6 +37226,7 @@ Rubinite:
   files:
     "<home>/AppData/LocalLow/Cup Dog Games/Rubinite/Release":
       tags:
+        - config
         - save
       when:
         - os: windows

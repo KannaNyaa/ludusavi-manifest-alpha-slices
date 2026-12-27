@@ -29546,10 +29546,11 @@ Hotel Spring:
     id: 818990
 "Hotel Transylvania 3: Monsters Overboard":
   files:
-    "<home>/AppData/LocalLow/Outright Games Ltd/Hotel Transylvania 3/*.sav":
+    "<home>/AppData/LocalLow/Outright Games Ltd/Hotel Transylvania 3":
+      tags:
+        - save
       when:
         - os: windows
-          store: steam
   installDir:
     Hotel Transylvania 3 Monsters Overboard: {}
   launch:

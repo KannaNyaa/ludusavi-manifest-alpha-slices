@@ -1,7 +1,7 @@
 # Ludusavi manifest shard index - generated file, do not edit.
 # https://github.com/mtkennerly/ludusavi-manifest for the source data.
 formatVersion: 1
-generatedAt: "2026-12-27T00:52:55Z"
+generatedAt: "2026-12-27T10:24:28Z"
 generator: "ludusavi-manifest-shards"
 
 source:
@@ -9,28 +9,28 @@ source:
   ref: "master"
   file: "data/manifest.yaml"
   url: "https://raw.githubusercontent.com/mtkennerly/ludusavi-manifest/master/data/manifest.yaml"
-  etag: "\"b81ff08cf2617646afe292de22ac8947556a374b63610fafdaf929352e4e85c8\""
+  etag: "\"8c0a96394f047c2125c2d1b6853ac6e59288a2edbcbf609f4ed5327aaf494230\""
   lastModified: ""
-  sha256: "6a942a1d440b124043fcf63c39fbe3d4db9d7f45a0d89ebcb8bce0dc4350608d"
-  sizeBytes: 17883457
-  lines: 890738
+  sha256: "55222b39f35a2dbdddaeb63a252504d8b8811be748ca38f95f59305224d71670"
+  sizeBytes: 17883717
+  lines: 890754
 
 manifest:
-  games: 53739
+  games: 53740
   shards: 29
   files: 30
-  bytes: 17883569
-  withSaveTag: 13777
+  bytes: 17883829
+  withSaveTag: 13779
   sections:
     alias: 1147
-    cloud: 15860
-    files: 22756
+    cloud: 15861
+    files: 22757
     gog: 5647
     id: 10449
     installDir: 44100
     launch: 39832
     registry: 2881
-    steam: 49520
+    steam: 49521
 
 sharding:
   rule: "first-character"
@@ -106,16 +106,16 @@ shards:
     key: "H"
     group: "letter"
     games: 2190
-    bytes: 719329
-    sha256: "4abc7bd3495d774d4ff660317aba806b746446859e0ce42c47c1e57d8431398f"
+    bytes: 719327
+    sha256: "61429f98b3f24524cac42d3498a20129def679168da8cdbb57535fb22a3c2004"
     first: "H Chan: Girl"
     last: "Höllenjob"
   - path: "i.yaml"
     key: "I"
     group: "letter"
     games: 1219
-    bytes: 401161
-    sha256: "48471322bfb60483a4f4e0ab34384ac7872bffa43411b61a35a28943637de2f7"
+    bytes: 401193
+    sha256: "bf30d769417c777fcb639c37e6e9c2df9b0beb8d6213c9524af88191cfd4ed1e"
     first: "I (Don't) Hate Hentai Puzzles"
     last: "I・S・U"
   - path: "j.yaml"
@@ -145,9 +145,9 @@ shards:
   - path: "m.yaml"
     key: "M"
     group: "letter"
-    games: 3196
-    bytes: 1033644
-    sha256: "cf6c77307becfbb50a30fc7ce23ad0ac17feaee7fa908b56ee099a94b2757050"
+    games: 3197
+    bytes: 1033842
+    sha256: "f304254d43579ff4dfd6ac7126dd60327083203142f53661356702179030eef3"
     first: "M Mania"
     last: "Möbius Front '83"
   - path: "n.yaml"
@@ -186,16 +186,16 @@ shards:
     key: "R"
     group: "letter"
     games: 2492
-    bytes: 821562
-    sha256: "9e021a37b898934ad07abbe2820906cc6e2d5e7a841cbf106c113f46c5a7ad1f"
+    bytes: 821579
+    sha256: "f82f8bf7ef1b2512913a92b68cf72318c6617aa38ff7e6168d3ec4a1387ba0ea"
     first: "R Academy"
     last: "RŌA"
   - path: "s.yaml"
     key: "S"
     group: "letter"
     games: 5964
-    bytes: 2068448
-    sha256: "a7cdaada000751b5af9460b08b8f830197be133d3dab5ad6d32f042bc5747411"
+    bytes: 2068463
+    sha256: "46ed2d222c30072dbc290b4bb2d2f3e38ead42f7f49b36cf1f0811b0c5acc00e"
     first: "S-COPTER: Trials of Quick Fingers and Logic"
     last: "Söldner: Secret Wars Remastered"
   - path: "symbols.yaml"
