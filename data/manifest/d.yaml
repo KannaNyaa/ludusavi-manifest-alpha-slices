@@ -9323,16 +9323,19 @@ Dawn of the Monsters:
     gog: true
     steam: true
   files:
-    "<home>/AppData/LocalLow/13AM Games/Dawn of the Monsters/DotmSave1":
+    "<home>/AppData/LocalLow/13AM Games/Dawn of the Monsters":
+      tags:
+        - save
       when:
         - os: windows
-          store: steam
-    "<home>/AppData/LocalLow/13AM Games/Dawn of the Monsters/DotmSaveGlobal":
-      when:
-        - os: windows
-          store: steam
   gog:
     id: 2057536907
+  id:
+    gogExtra:
+      - 1505713539
+    lutris: dawn-of-the-monsters
+    steamExtra:
+      - 2330620
   installDir:
     Dawn of the Monsters: {}
   launch:
@@ -12575,8 +12578,6 @@ Dead Tropics:
   steam:
     id: 842640
 Dead Watch:
-  cloud:
-    steam: true
   id:
     lutris: dead-watch
     steamExtra:

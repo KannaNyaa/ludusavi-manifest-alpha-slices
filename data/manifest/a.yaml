@@ -27336,6 +27336,10 @@ Always Sometimes Monsters:
         - os: mac
   gog:
     id: 1207664583
+  id:
+    lutris: always-sometimes-monsters
+    steamExtra:
+      - 303780
   installDir:
     Always Sometimes Monsters: {}
   launch:

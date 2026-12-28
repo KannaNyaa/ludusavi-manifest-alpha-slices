@@ -1,7 +1,7 @@
 # Ludusavi manifest shard index - generated file, do not edit.
 # https://github.com/mtkennerly/ludusavi-manifest for the source data.
 formatVersion: 1
-generatedAt: "2026-12-28T01:15:13Z"
+generatedAt: "2026-12-28T11:41:02Z"
 generator: "ludusavi-manifest-shards"
 
 source:
@@ -9,24 +9,24 @@ source:
   ref: "master"
   file: "data/manifest.yaml"
   url: "https://raw.githubusercontent.com/mtkennerly/ludusavi-manifest/master/data/manifest.yaml"
-  etag: "\"2aacff289c39aa512194a15d3b41872e5b3b820de4cf1fcdbcd778acadfa8bad\""
+  etag: "\"5aae25f56bac3b30c75eef288f41aef078f39a82f7d9ae231800fcb344f3a8d6\""
   lastModified: ""
-  sha256: "328d5abe85c04094c6dd78203176a5a8c92a0cd574233522473155f7708d4047"
-  sizeBytes: 17884954
-  lines: 890809
+  sha256: "45ac7df44e9606380a20a61c6ab74bf29249a81004fde3482a4e649d1dbf84f6"
+  sizeBytes: 17886003
+  lines: 890879
 
 manifest:
   games: 53740
   shards: 29
   files: 30
-  bytes: 17885066
-  withSaveTag: 13780
+  bytes: 17886115
+  withSaveTag: 13781
   sections:
     alias: 1147
-    cloud: 15862
+    cloud: 15861
     files: 22759
     gog: 5647
-    id: 10451
+    id: 10457
     installDir: 44100
     launch: 39832
     registry: 2881
@@ -42,32 +42,32 @@ shards:
     key: "A"
     group: "letter"
     games: 3337
-    bytes: 1121815
-    sha256: "b7e7af7c30899e0c8b4b826f4d0023066b6fb587637bddf2126985662462c765"
+    bytes: 1121890
+    sha256: "a396926a2e92432e44a41bfbfc41e0fb4696e494095fba3d2142fbc5a4d2ae00"
     first: "A Bastard's Tale"
     last: "Azusa RP Online"
   - path: "b.yaml"
     key: "B"
     group: "letter"
     games: 3023
-    bytes: 993086
-    sha256: "074cf7f832d5ed7709fcc37b7f98f790649166eb9c99c65c0eedd2e951a419d7"
+    bytes: 993161
+    sha256: "42caac5a84ac2a0433c3c3a123bf93d0092ba33c7eb369fd89d92010b8472e80"
     first: "B"
     last: "B画少说"
   - path: "c.yaml"
     key: "C"
     group: "letter"
     games: 3513
-    bytes: 1195484
-    sha256: "b27de72b12ff1766d51958b2588ec342d2c864f74e98bada3b9a7dd0c225791c"
+    bytes: 1195535
+    sha256: "abfd58c07a728eded1256678a42966c82fadf722b19cd2547dd469aa9ceb3467"
     first: "C"
     last: "CyubeVR"
   - path: "d.yaml"
     key: "D"
     group: "letter"
     games: 3466
-    bytes: 1173579
-    sha256: "f23ab6f559ba1366a37599392164ba25e9c5859a8114f14af8d287e66f7eeb4b"
+    bytes: 1173517
+    sha256: "2a96030a2a77f95033de84e3bc81416a8b6796ec7364b71aebf1a9437cb96835"
     first: "D Series Off Road Racing Simulation"
     last: "Dōkyūsei: Bangin' Summer"
   - path: "digits.yaml"
@@ -98,16 +98,16 @@ shards:
     key: "G"
     group: "letter"
     games: 1932
-    bytes: 623578
-    sha256: "2425d724615c2cc8dee921868515cb286e4143ebde0fb008da66742bcd99c3e7"
+    bytes: 624216
+    sha256: "12dd39471b02da1e38070d43a0598e3d913be5d997f65e14b4f1584bb95d6110"
     first: "G Prime"
     last: "Gökbörü"
   - path: "h.yaml"
     key: "H"
     group: "letter"
     games: 2190
-    bytes: 719327
-    sha256: "61429f98b3f24524cac42d3498a20129def679168da8cdbb57535fb22a3c2004"
+    bytes: 719487
+    sha256: "915f09cb61367f816bbf2dd08090b7dcc7929b50e2b9b4a1257ae63fbea49cd9"
     first: "H Chan: Girl"
     last: "Höllenjob"
   - path: "i.yaml"
@@ -162,8 +162,8 @@ shards:
     key: "O"
     group: "letter"
     games: 1085
-    bytes: 359901
-    sha256: "67042d46687bd3cc9eb108b13d5853ca4059b0e913688697ae00594a22da2c4c"
+    bytes: 359997
+    sha256: "437afaeb2385448b277f113ad60a572adf70b906d54e6a50b3994069955c118a"
     first: "O Rei"
     last: "Ozymandias"
   - path: "p.yaml"
@@ -266,7 +266,7 @@ shards:
     key: "Z"
     group: "letter"
     games: 467
-    bytes: 135636
-    sha256: "6f5433438299fa7a92e695b015b588782a5b876d1951f8bcdeb82a65c75c9c79"
+    bytes: 135652
+    sha256: "e66c53cb78fb1bf165b53aaff6a4dee01253573ec69a95101b2f6b413fec7533"
     first: "Z (2012)"
     last: "Zzzzz"

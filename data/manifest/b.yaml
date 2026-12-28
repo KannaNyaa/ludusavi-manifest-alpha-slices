@@ -32624,6 +32624,8 @@ BlowOut:
         - os: windows
   gog:
     id: 1514251494
+  id:
+    lutris: blowout
   installDir:
     BlowOut: {}
   launch:
@@ -44874,6 +44876,8 @@ Brotherhood United:
         - os: windows
   gog:
     id: 1796017250
+  id:
+    lutris: brothers-in-arms-hells-highway
   installDir:
     Brothers in Arms Hells Highway: {}
   launch:

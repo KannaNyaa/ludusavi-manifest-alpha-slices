@@ -29073,6 +29073,16 @@ Hot Wheels World Race:
         - store: steam
   id:
     lutris: hot-wheels-infinite-rush
+    steamExtra:
+      - 4715480
+      - 4715490
+      - 4715500
+      - 4715510
+      - 4715520
+      - 4715530
+      - 4715540
+      - 4715550
+      - 4795590
   installDir:
     HOT WHEELS™ Infinite Rush: {}
   launch:

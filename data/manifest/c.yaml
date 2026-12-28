@@ -48663,8 +48663,10 @@ Creepy Tale 2:
   cloud:
     steam: true
   id:
+    lutris: creepy-tale-snow-child
     steamExtra:
       - 3542280
+      - 3542290
   installDir:
     CreepyTaleSnowChild: {}
   launch:

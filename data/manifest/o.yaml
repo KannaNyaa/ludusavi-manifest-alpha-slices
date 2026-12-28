@@ -15547,6 +15547,12 @@ Outcome:
         - os: windows
   id:
     lutris: outcore-desktop-adventure
+    steamExtra:
+      - 1304570
+      - 2127090
+      - 2128470
+      - 2133260
+      - 2133270
   installDir:
     Outcore: {}
   launch:
