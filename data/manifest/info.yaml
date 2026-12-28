@@ -1,7 +1,7 @@
 # Ludusavi manifest shard index - generated file, do not edit.
 # https://github.com/mtkennerly/ludusavi-manifest for the source data.
 formatVersion: 1
-generatedAt: "2026-12-27T19:50:27Z"
+generatedAt: "2026-12-28T01:15:13Z"
 generator: "ludusavi-manifest-shards"
 
 source:
@@ -9,24 +9,24 @@ source:
   ref: "master"
   file: "data/manifest.yaml"
   url: "https://raw.githubusercontent.com/mtkennerly/ludusavi-manifest/master/data/manifest.yaml"
-  etag: "\"fd74b04d370e35bc8d6bfcad973f02cb307faa304a765a0c9d9c8558194985db\""
+  etag: "\"2aacff289c39aa512194a15d3b41872e5b3b820de4cf1fcdbcd778acadfa8bad\""
   lastModified: ""
-  sha256: "147108bbe503e93d22786fd5f336118f47ea1ae4da1d8512104bff78fe2045d9"
-  sizeBytes: 17884524
-  lines: 890791
+  sha256: "328d5abe85c04094c6dd78203176a5a8c92a0cd574233522473155f7708d4047"
+  sizeBytes: 17884954
+  lines: 890809
 
 manifest:
   games: 53740
   shards: 29
   files: 30
-  bytes: 17884636
+  bytes: 17885066
   withSaveTag: 13780
   sections:
     alias: 1147
     cloud: 15862
-    files: 22758
+    files: 22759
     gog: 5647
-    id: 10450
+    id: 10451
     installDir: 44100
     launch: 39832
     registry: 2881
@@ -42,8 +42,8 @@ shards:
     key: "A"
     group: "letter"
     games: 3337
-    bytes: 1121493
-    sha256: "242c73ba7c764c5f45441c838925dcbb3e6a50495dcfc3a7fadaf51f3e742470"
+    bytes: 1121815
+    sha256: "b7e7af7c30899e0c8b4b826f4d0023066b6fb587637bddf2126985662462c765"
     first: "A Bastard's Tale"
     last: "Azusa RP Online"
   - path: "b.yaml"
@@ -258,8 +258,8 @@ shards:
     key: "Y"
     group: "letter"
     games: 285
-    bytes: 101619
-    sha256: "34244a37e3f31eec2645805566d083d63fdd59f79a31452513dd80ee280fa1ed"
+    bytes: 101727
+    sha256: "f7a095c2d59834a820bf353addd3af4cc25fda7d5d4eaa6f2b37d999c7cc75dd"
     first: "YANKAI'S PEAK."
     last: "Yōdanji"
   - path: "z.yaml"

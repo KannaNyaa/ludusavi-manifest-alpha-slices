@@ -2283,6 +2283,12 @@ Yoltrund:
         - save
       when:
         - os: windows
+  id:
+    lutris: yomawari-lost-in-the-dark
+    steamExtra:
+      - 2134160
+      - 2134170
+      - 2183260
   installDir:
     Yomawari Lost in the Dark: {}
   launch:
