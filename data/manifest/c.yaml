@@ -48070,7 +48070,7 @@ Creature Lab:
     id: 356450
 Creature Shock:
   id:
-    lutris: "https://lutris.net/games/creature-shock-special-edition/"
+    lutris: creature-shock-special-edition
 Creature in the Well:
   cloud:
     epic: true

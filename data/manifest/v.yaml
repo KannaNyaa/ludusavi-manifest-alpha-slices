@@ -3014,6 +3014,17 @@ Vampire Hunters:
 Vampire Party:
   cloud:
     steam: true
+  files:
+    "<home>/AppData/LocalLow/DefaultCompany/WorkshopTools":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<home>/AppData/LocalLow/poncle/Vampire Party":
+      tags:
+        - config
+      when:
+        - os: windows
   id:
     lutris: vampire-party
   steam:
@@ -12329,6 +12340,7 @@ Volvox:
   files:
     "<winLocalAppData>/Volvys_Adventure_6/default":
       tags:
+        - config
         - save
       when:
         - os: windows

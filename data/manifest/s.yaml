@@ -86394,6 +86394,8 @@ Sudoku by Nestor Yavorskyy:
   steam:
     id: 1031560
 Sudokuball Detective:
+  id:
+    lutris: sudokuball-detective
   installDir:
     Sudokuball Detective: {}
   launch:

@@ -82540,6 +82540,16 @@ Trail Out:
         - os: windows
   gog:
     id: 1550416794
+  id:
+    steamExtra:
+      - 1905650
+      - 2444780
+      - 2444781
+      - 2444782
+      - 2444783
+      - 2444784
+      - 2444785
+      - 2444786
   installDir:
     TRAIL OUT: {}
   steam:

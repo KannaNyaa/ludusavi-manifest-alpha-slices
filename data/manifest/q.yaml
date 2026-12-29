@@ -1629,6 +1629,8 @@ Quantum Break:
           store: steam
   id:
     lutris: quantum-break
+    steamExtra:
+      - 514800
   installDir:
     QuantumBreak: {}
   launch:
