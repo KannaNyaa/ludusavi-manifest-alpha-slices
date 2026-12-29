@@ -12404,6 +12404,8 @@ Red Bow:
         - save
       when:
         - os: windows
+  id:
+    lutris: red-bow-strange-dream
   installDir:
     Red Bow Strange Dream: {}
   launch:
@@ -23288,6 +23290,8 @@ Rhome:
         - save
       when:
         - os: windows
+  id:
+    lutris: rhome
   installDir:
     Rhome: {}
   launch:

@@ -12056,6 +12056,10 @@ Adaca:
         - save
       when:
         - os: windows
+  id:
+    lutris: adaca
+    steamExtra:
+      - 1821300
   installDir:
     ADACA: {}
   launch:

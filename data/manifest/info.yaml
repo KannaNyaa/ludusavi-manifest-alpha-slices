@@ -1,7 +1,7 @@
 # Ludusavi manifest shard index - generated file, do not edit.
 # https://github.com/mtkennerly/ludusavi-manifest for the source data.
 formatVersion: 1
-generatedAt: "2026-12-28T11:41:02Z"
+generatedAt: "2026-12-29T00:12:53Z"
 generator: "ludusavi-manifest-shards"
 
 source:
@@ -9,28 +9,28 @@ source:
   ref: "master"
   file: "data/manifest.yaml"
   url: "https://raw.githubusercontent.com/mtkennerly/ludusavi-manifest/master/data/manifest.yaml"
-  etag: "\"5aae25f56bac3b30c75eef288f41aef078f39a82f7d9ae231800fcb344f3a8d6\""
+  etag: "\"833b40bdc845f1001b6df8d5052a4d818de0d1cc42a4344dc30ffa5d3c747cda\""
   lastModified: ""
-  sha256: "45ac7df44e9606380a20a61c6ab74bf29249a81004fde3482a4e649d1dbf84f6"
-  sizeBytes: 17886003
-  lines: 890879
+  sha256: "ed58359d43694e7d6227944e331b5831ee469777f9a967a2368e0f8b2ecd5b58"
+  sizeBytes: 17886497
+  lines: 890907
 
 manifest:
-  games: 53740
+  games: 53741
   shards: 29
   files: 30
-  bytes: 17886115
+  bytes: 17886609
   withSaveTag: 13781
   sections:
     alias: 1147
-    cloud: 15861
+    cloud: 15862
     files: 22759
     gog: 5647
-    id: 10457
+    id: 10465
     installDir: 44100
     launch: 39832
     registry: 2881
-    steam: 49522
+    steam: 49523
 
 sharding:
   rule: "first-character"
@@ -42,8 +42,8 @@ shards:
     key: "A"
     group: "letter"
     games: 3337
-    bytes: 1121890
-    sha256: "a396926a2e92432e44a41bfbfc41e0fb4696e494095fba3d2142fbc5a4d2ae00"
+    bytes: 1121946
+    sha256: "2e8d3e2d4ac94501058efaddc3a9c76111fcab614d4dd05b25e2fc83107f8384"
     first: "A Bastard's Tale"
     last: "Azusa RP Online"
   - path: "b.yaml"
@@ -58,8 +58,8 @@ shards:
     key: "C"
     group: "letter"
     games: 3513
-    bytes: 1195535
-    sha256: "abfd58c07a728eded1256678a42966c82fadf722b19cd2547dd469aa9ceb3467"
+    bytes: 1195713
+    sha256: "6ddf307071234a8657003d7eb30829db582a0245fe5bab9f82a2fea3acfa7341"
     first: "C"
     last: "CyubeVR"
   - path: "d.yaml"
@@ -186,16 +186,16 @@ shards:
     key: "R"
     group: "letter"
     games: 2492
-    bytes: 821579
-    sha256: "f82f8bf7ef1b2512913a92b68cf72318c6617aa38ff7e6168d3ec4a1387ba0ea"
+    bytes: 821643
+    sha256: "d568f08b858b247b22a96846ed704db0a64a43a79a1a72cfdf1c1892c2b0846a"
     first: "R Academy"
     last: "RŌA"
   - path: "s.yaml"
     key: "S"
     group: "letter"
     games: 5964
-    bytes: 2068488
-    sha256: "05108f9dcdcf87e8a7a266e725fb76b966c356b3d27c41b0ba6c519d20190ec4"
+    bytes: 2068570
+    sha256: "737e8fcf6838b5af2e53066a5ac2df621f3a38c70741e44322493f2eff85e722"
     first: "S-COPTER: Trials of Quick Fingers and Logic"
     last: "Söldner: Secret Wars Remastered"
   - path: "symbols.yaml"
@@ -209,9 +209,9 @@ shards:
   - path: "t.yaml"
     key: "T"
     group: "letter"
-    games: 5569
-    bytes: 1959359
-    sha256: "9093df4624538f1a3dfd42310e4f8d0d1331878c953291b36b1c65c1efe9ed98"
+    games: 5570
+    bytes: 1959473
+    sha256: "be6a65ebcfdfeae8cfd594f728129731900363c6a0969e3c872abc1411d59535"
     first: "T Simulator"
     last: "Tzompantli"
   - path: "u.yaml"

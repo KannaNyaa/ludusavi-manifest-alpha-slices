@@ -37046,6 +37046,10 @@ Skully:
         - save
       when:
         - os: windows
+  id:
+    lutris: skully
+    steamExtra:
+      - 1375600
   installDir:
     Skully: {}
   launch:
@@ -86222,6 +86226,8 @@ Sudeki:
         - os: windows
   gog:
     id: 1207664353
+  id:
+    lutris: sudeki
   installDir:
     Sudeki: {}
   launch:

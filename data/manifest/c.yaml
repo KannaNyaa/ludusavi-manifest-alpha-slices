@@ -18588,6 +18588,8 @@ Chessmaster Challenge:
         - save
       when:
         - os: windows
+  id:
+    lutris: chessmaster-challenge
   installDir:
     Chessmaster: {}
   launch:
@@ -48567,6 +48569,8 @@ Creepy Tale:
         - os: linux
   gog:
     id: 1632854179
+  id:
+    lutris: creepy-tale
   installDir:
     Creepy Tale: {}
   launch:
@@ -48611,6 +48615,7 @@ Creepy Tale 2:
   gog:
     id: 1248296550
   id:
+    lutris: creepy-tale-2
     steamExtra:
       - 1688410
   installDir:
@@ -48640,6 +48645,7 @@ Creepy Tale 2:
   gog:
     id: 1677197630
   id:
+    lutris: creepy-tale-3-ingrid-penance
     steamExtra:
       - 2310120
   installDir:
@@ -48688,6 +48694,7 @@ Creepy Tale 2:
   cloud:
     steam: true
   id:
+    lutris: creepy-tale-some-other-place
     steamExtra:
       - 3057540
   installDir:

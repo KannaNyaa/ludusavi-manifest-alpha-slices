@@ -92099,6 +92099,13 @@ Trüberbrook:
             store: steam
   steam:
     id: 757300
+Tsarevna. Age of Tales:
+  cloud:
+    steam: true
+  id:
+    lutris: tsarevna-age-of-tales
+  steam:
+    id: 3348640
 Tsioque:
   cloud:
     gog: true
