@@ -1,7 +1,7 @@
 # Ludusavi manifest shard index - generated file, do not edit.
 # https://github.com/mtkennerly/ludusavi-manifest for the source data.
 formatVersion: 1
-generatedAt: "2026-12-29T11:10:26Z"
+generatedAt: "2026-12-29T21:51:12Z"
 generator: "ludusavi-manifest-shards"
 
 source:
@@ -9,28 +9,28 @@ source:
   ref: "master"
   file: "data/manifest.yaml"
   url: "https://raw.githubusercontent.com/mtkennerly/ludusavi-manifest/master/data/manifest.yaml"
-  etag: "\"97b438fdbe09baeb96872446b2236549db5b7f80e5c2565d97631592389b9738\""
+  etag: "\"f47e55b3c28109dad0bbfcf39ca6cb0e8d4f52c06282b464217d874c033ba2e0\""
   lastModified: ""
-  sha256: "a02abf28c6971ff2a11afe10713b9c258a9f182be7fe3dac66acc5736349fdbb"
-  sizeBytes: 17887047
-  lines: 890939
+  sha256: "2acf2e49bf8a98bafec20c92e6a2010a748bf58b78e3168e5b59548a17341c97"
+  sizeBytes: 17887201
+  lines: 890951
 
 manifest:
-  games: 53741
+  games: 53742
   shards: 29
   files: 30
-  bytes: 17887159
-  withSaveTag: 13782
+  bytes: 17887313
+  withSaveTag: 13783
   sections:
     alias: 1147
-    cloud: 15862
+    cloud: 15863
     files: 22760
     gog: 5647
-    id: 10467
+    id: 10470
     installDir: 44100
     launch: 39832
     registry: 2881
-    steam: 49523
+    steam: 49524
 
 sharding:
   rule: "first-character"
@@ -58,8 +58,8 @@ shards:
     key: "C"
     group: "letter"
     games: 3513
-    bytes: 1195685
-    sha256: "69d0662622549e96971eab95273296430d18d70de948ece6b2b9cd1dc0231310"
+    bytes: 1195739
+    sha256: "294355b8850c57320211c5bab7dc8573b61e8c0e590c974548a78cafbb74a422"
     first: "C"
     last: "CyubeVR"
   - path: "d.yaml"
@@ -81,9 +81,9 @@ shards:
   - path: "e.yaml"
     key: "E"
     group: "letter"
-    games: 1597
-    bytes: 522152
-    sha256: "36afabf194321c8c0c44c8782ee0930bb41c7000f204cb72e6821319af414fb7"
+    games: 1598
+    bytes: 522261
+    sha256: "8cb25ab0158e778096b1131d357e533dd57ce7b436d1c38bfdc68b3464d6a687"
     first: "E-Ball"
     last: "Ezy"
   - path: "f.yaml"
@@ -210,8 +210,8 @@ shards:
     key: "T"
     group: "letter"
     games: 5570
-    bytes: 1959623
-    sha256: "3dbd52ff5e1290454071f2bcf46aa142bd92d18a1acea266b1f75315b82594c2"
+    bytes: 1959667
+    sha256: "9bfef743ed35bf985a0df82cdbc1eb3aa9219c228056471b47b01995905f63bc"
     first: "T Simulator"
     last: "Tzompantli"
   - path: "u.yaml"
@@ -234,8 +234,8 @@ shards:
     key: "V"
     group: "letter"
     games: 941
-    bytes: 263374
-    sha256: "9d193480a79c2fa3a32f40cdb615253cecff105ea2b5c42bee9bfb745130a80c"
+    bytes: 263321
+    sha256: "5826e3862412a3a577eddc47d5df3a6840c573c2620f4db1ee34f6dca27fd4a0"
     first: "V"
     last: "Vzerthos: The Heir of Thunder"
   - path: "w.yaml"

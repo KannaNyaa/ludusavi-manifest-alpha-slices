@@ -55073,6 +55073,8 @@ Cube Way 2:
   steam:
     id: 769280
 Cube World:
+  cloud:
+    steam: true
   files:
     "<base>/Save":
       tags:
@@ -55084,6 +55086,8 @@ Cube World:
         - config
       when:
         - os: windows
+  id:
+    lutris: cube-world
   installDir:
     Cube World: {}
   launch:

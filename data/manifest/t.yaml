@@ -51004,6 +51004,8 @@ The Room Two:
         - save
       when:
         - os: windows
+  id:
+    lutris: the-room-vr-a-dark-matter
   installDir:
     The Room VR: {}
   registry:
