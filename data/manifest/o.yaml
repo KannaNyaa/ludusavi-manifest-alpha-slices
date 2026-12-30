@@ -10269,6 +10269,8 @@ Operation Desert Road:
         - config
       when:
         - os: windows
+  id:
+    lutris: operation-flashpoint-red-river
   installDir:
     Operation Flashpoint Red River: {}
   launch:

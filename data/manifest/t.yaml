@@ -56253,14 +56253,11 @@ The Survey:
   steam:
     id: 718530
 The Survivalists:
-  cloud:
-    steam: true
   files:
-    "<home>/AppData/LocalLow/Team17 Digital Ltd_/The Survivalists":
-      tags:
-        - save
+    "<home>/AppData/LocalLow/Team17 Digital Ltd_/The Survivalists/**/*.sav":
       when:
         - os: windows
+          store: steam
   installDir:
     The Survivalists: {}
   steam:

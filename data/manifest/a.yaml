@@ -41577,8 +41577,6 @@ Arma Tactics:
         - save
       when:
         - os: linux
-  gog:
-    id: 1207658661
   id:
     lutris: arma-cold-war-assault
     steamExtra:

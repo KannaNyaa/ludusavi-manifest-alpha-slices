@@ -33046,6 +33046,8 @@ Colin McRae Rally (2014):
         - save
       when:
         - os: mac
+  id:
+    lutris: colin-mcrae-rally
   installDir:
     Colin McRae Rally: {}
   launch:

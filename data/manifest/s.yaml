@@ -86756,6 +86756,11 @@ Sulfur:
         - save
       when:
         - os: windows
+    "<home>/AppData/LocalLow/Perfect Random/Sulfur/*.sss":
+      tags:
+        - save
+      when:
+        - os: windows
   id:
     lutris: sulfur
     steamExtra:
