@@ -8600,15 +8600,6 @@ Batla:
       - 35020
       - 35060
       - 35140
-  installDir:
-    Batman Arkham Asylum: {}
-  launch:
-    "<base>/Binaries/BmLauncher.exe":
-      - when:
-          - store: steam
-        workingDir: "<base>/Binaries"
-  steam:
-    id: 35010
 "Batman: Arkham City":
   cloud:
     gog: true
@@ -12711,6 +12702,10 @@ Beach Ball Valley:
 Beach Body Bros:
   installDir:
     Beach Body Bros: {}
+  registry:
+    HKEY_CURRENT_USER/Software/Gentle Manhands/Beach Body Bros:
+      tags:
+        - config
   steam:
     id: 1157920
 Beach Bounce:
@@ -49450,6 +49445,10 @@ Button Tales:
 "Butts: The VR Experience":
   installDir:
     BUTTS: {}
+  registry:
+    HKEY_CURRENT_USER/Software/Tyler Hurd/BUTTS:
+      tags:
+        - config
   steam:
     id: 439260
 Buy Low Sell High:

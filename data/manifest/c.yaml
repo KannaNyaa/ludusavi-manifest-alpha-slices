@@ -40768,6 +40768,9 @@ Control:
     id: 2049187585
   id:
     lutris: control
+    steamExtra:
+      - 1538740
+      - 1538741
   installDir:
     Control: {}
   launch:

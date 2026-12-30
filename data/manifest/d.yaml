@@ -13571,6 +13571,11 @@ Deadlock:
         - config
       when:
         - store: steam
+    "<root>/userdata/<storeUserId>/1422450/remote":
+      tags:
+        - config
+      when:
+        - store: steam
   id:
     lutris: deadlock--2
   steam:
@@ -17519,12 +17524,30 @@ Deck Hunter:
     id: 905490
 Deck of Ashes:
   cloud:
+    gog: true
     steam: true
   files:
     "<home>/AppData/LocalLow/AYGames/Deck Of Ashes/<storeUserId>/**/*.sav":
       when:
         - os: windows
           store: steam
+  gog:
+    id: 2002194845
+  id:
+    gogExtra:
+      - 1578607546
+      - 1581686018
+      - 1698407297
+      - 1800709708
+      - 2116243002
+    steamExtra:
+      - 1066120
+      - 1066121
+      - 1066122
+      - 1155280
+      - 1337470
+      - 1337490
+      - 1684600
   installDir:
     Deck of Ashes: {}
   launch:
@@ -49217,6 +49240,15 @@ Drive Switch Evade:
           - store: steam
   steam:
     id: 881980
+"Drive UP: Together":
+  cloud:
+    steam: true
+  id:
+    steamExtra:
+      - 4749350
+      - 5565140
+  steam:
+    id: 4058120
 Drive for Your Life:
   installDir:
     Drive for Your Life: {}

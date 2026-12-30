@@ -15551,6 +15551,11 @@ Intrusion 2:
         - save
       when:
         - store: steam
+    "<winDocuments>/intrusion2":
+      tags:
+        - save
+      when:
+        - os: windows
   id:
     lutris: intrusion-2
     steamExtra:
@@ -19581,6 +19586,10 @@ It comes from hell:
           - bit: 64
             os: linux
             store: steam
+  registry:
+    "HKEY_CURRENT_USER/Software/BabaYaga/It's Spring Again":
+      tags:
+        - config
   steam:
     id: 434210
 "It's Too Rainy Day":

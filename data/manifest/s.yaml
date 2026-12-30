@@ -61512,6 +61512,8 @@ Sphoxie:
   steam:
     id: 486430
 Spice & Wolf VR:
+  id:
+    lutris: spice-and-wolf-vr
   installDir:
     Spice_and_Wolf_VR: {}
   steam:
@@ -61519,6 +61521,8 @@ Spice & Wolf VR:
 Spice & Wolf VR 2:
   cloud:
     steam: true
+  id:
+    lutris: spice-and-wolf-vr-2
   installDir:
     Spice&Wolf VR2: {}
   steam:
@@ -99605,6 +99609,11 @@ Swoon! Earth Escape:
             store: steam
   steam:
     id: 1673460
+"Sword & Fairy: The Twin Blades":
+  cloud:
+    steam: true
+  steam:
+    id: 4454130
 "Sword 'N' Board":
   installDir:
     Sword N Board: {}

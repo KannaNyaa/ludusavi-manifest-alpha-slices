@@ -2300,6 +2300,17 @@ Kardboard Kings:
   steam:
     id: 1298480
 Kards:
+  files:
+    "<winLocalAppData>/kards/Saved/Config/Windows/GameUserSettings.ini":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<winLocalAppData>/kards/Saved/SaveGames":
+      tags:
+        - config
+      when:
+        - os: windows
   installDir:
     KARDS: {}
   launch:

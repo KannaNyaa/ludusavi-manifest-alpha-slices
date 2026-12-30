@@ -30645,6 +30645,11 @@ Minion Masters:
   cloud:
     steam: true
   files:
+    "<base>/muted.txt":
+      tags:
+        - config
+      when:
+        - os: windows
     "<root>/userdata/<storeUserId>/489520/remote/deckSavings":
       tags:
         - save

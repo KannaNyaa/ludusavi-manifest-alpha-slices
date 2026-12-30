@@ -8690,6 +8690,13 @@ Tea Party Simulator 2015:
 Teacup:
   cloud:
     epic: true
+  files:
+    "<home>/AppData/LocalLow/Smarto Club/Teacup":
+      tags:
+        - config
+        - save
+      when:
+        - os: windows
   id:
     steamExtra:
       - 1527570
@@ -37430,6 +37437,13 @@ The Lab:
         - os: windows
   installDir:
     The Lab: {}
+  registry:
+    HKEY_CURRENT_USER/Software/Valve/Secret Shop:
+      tags:
+        - config
+    HKEY_CURRENT_USER/Software/Valve/TheLab:
+      tags:
+        - config
   steam:
     id: 450390
 The Labyrinth:
@@ -40796,6 +40810,18 @@ The Legend of Viccess:
         - os: linux
 "The Legend of Zelda: Ocarina of Time (Ship of Harkinian/unofficial PC port)":
   alias: "The Legend of Zelda: Ocarina of Time (Ship of Harkinian)"
+"The Legend of Zelda: Twilight Princess (Courage Reborn)":
+  files:
+    "<base>/config.ini":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<base>/saves":
+      tags:
+        - save
+      when:
+        - os: windows
 "The Legend of Zelda: Twilight Princess (Dusk)":
   alias: "The Legend of Zelda: Twilight Princess (Dusklight)"
 "The Legend of Zelda: Twilight Princess (Dusklight)":

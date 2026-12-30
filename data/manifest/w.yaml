@@ -5469,6 +5469,8 @@ Warhalla:
   steam:
     id: 1253190
 "Warhammer 40,000: Dark Heresy":
+  cloud:
+    steam: true
   gog:
     id: 1591170775
   id:

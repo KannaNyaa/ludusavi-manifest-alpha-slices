@@ -30569,6 +30569,9 @@ Ananias Roguelike:
             store: steam
   steam:
     id: 372080
+Ananta:
+  steam:
+    id: 4814120
 Anarchy Arcade:
   cloud:
     steam: true

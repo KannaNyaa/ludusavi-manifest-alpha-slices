@@ -3515,6 +3515,29 @@ Radiator 2:
       - when:
           - os: windows
             store: steam
+  registry:
+    "HKEY_CURRENT_USER/Software/Robert Yang/Radiator 2: Anniversary Edition":
+      tags:
+        - config
+  steam:
+    id: 385370
+Radiator Forever:
+  installDir:
+    Radiator 2: {}
+  launch:
+    "<base>/radiator2_steam_linux.x64":
+      - when:
+          - bit: 64
+            os: linux
+            store: steam
+    "<base>/radiator2_steam_mac-osx.app":
+      - when:
+          - os: mac
+            store: steam
+    "<base>/radiator2_steam_windows.exe":
+      - when:
+          - os: windows
+            store: steam
   steam:
     id: 385370
 Radical Dungeon Sweeper:
@@ -5017,6 +5040,8 @@ Railgrade:
         - os: windows
   gog:
     id: 1561070414
+  id:
+    lutris: railgrade
   installDir:
     Railgrade: {}
   launch:

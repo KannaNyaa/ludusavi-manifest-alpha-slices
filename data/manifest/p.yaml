@@ -27791,7 +27791,13 @@ Port Royale 4:
     id: 1782765325
   id:
     gogExtra:
+      - 1350128401
+      - 1729389276
       - 2106346549
+      - 2116299456
+    steamExtra:
+      - 1287820
+      - 1521130
   installDir:
     Port Royale 4: {}
   launch:
