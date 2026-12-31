@@ -10738,6 +10738,11 @@ Castle of no Escape 2:
             store: steam
   steam:
     id: 542350
+Castle of the Winds (2026):
+  cloud:
+    steam: true
+  steam:
+    id: 4313160
 Castle on the Coast:
   cloud:
     gog: true

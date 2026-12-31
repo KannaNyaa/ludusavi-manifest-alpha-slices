@@ -1,7 +1,7 @@
 # Ludusavi manifest shard index - generated file, do not edit.
 # https://github.com/mtkennerly/ludusavi-manifest for the source data.
 formatVersion: 1
-generatedAt: "2026-12-30T23:39:14Z"
+generatedAt: "2026-12-31T11:07:20Z"
 generator: "ludusavi-manifest-shards"
 
 source:
@@ -9,28 +9,28 @@ source:
   ref: "master"
   file: "data/manifest.yaml"
   url: "https://raw.githubusercontent.com/mtkennerly/ludusavi-manifest/master/data/manifest.yaml"
-  etag: "\"663d3b4b400549448b9fb68eb0d22bad4a042cdee342576fe790eb7a6fa9f2a4\""
+  etag: "\"e23433c05d97a9c2049ac59cd58c2ed4bf9310cb50808c151ec1b91a62a3e83e\""
   lastModified: ""
-  sha256: "1524f725b49e5788035b4545ed4eacb4e503dcd70efca2e3470ced076be3a6c3"
-  sizeBytes: 17889894
-  lines: 891085
+  sha256: "b8c13c646c995c7590471e79d2db678a6e8c1ed9c7453cc773f7758a32961e71"
+  sizeBytes: 17890323
+  lines: 891103
 
 manifest:
-  games: 53747
+  games: 53748
   shards: 29
   files: 30
-  bytes: 17890006
+  bytes: 17890435
   withSaveTag: 13784
   sections:
     alias: 1147
-    cloud: 15865
+    cloud: 15866
     files: 22763
     gog: 5647
     id: 10477
     installDir: 44100
     launch: 39832
     registry: 2886
-    steam: 49527
+    steam: 49528
 
 sharding:
   rule: "first-character"
@@ -57,9 +57,9 @@ shards:
   - path: "c.yaml"
     key: "C"
     group: "letter"
-    games: 3513
-    bytes: 1195823
-    sha256: "f900a3bdc8914ec6fe2150eae2cf8395a2a68673e7ed85909c5f3382181642d5"
+    games: 3514
+    bytes: 1195901
+    sha256: "d32e9e67de79939a3a6f247e0fe8081436724cbdfa0693c6cfc6f436121162f0"
     first: "C"
     last: "CyubeVR"
   - path: "d.yaml"
@@ -82,8 +82,8 @@ shards:
     key: "E"
     group: "letter"
     games: 1598
-    bytes: 522261
-    sha256: "8cb25ab0158e778096b1131d357e533dd57ce7b436d1c38bfdc68b3464d6a687"
+    bytes: 522404
+    sha256: "763665e2948b59d3ecbae5f177969e00c06a54ac9fa24d3332e56f0dea401db5"
     first: "E-Ball"
     last: "Ezy"
   - path: "f.yaml"
@@ -194,8 +194,8 @@ shards:
     key: "S"
     group: "letter"
     games: 5965
-    bytes: 2068887
-    sha256: "9f10285babfd8850cc1ada3ab55c4f15a7b4a59cb2a94ac76060d7bbcf1f052a"
+    bytes: 2069095
+    sha256: "2ef8f053394ff9b62585622101fabbebe40fb4634bac10e901c0e7d66e70a577"
     first: "S-COPTER: Trials of Quick Fingers and Logic"
     last: "Söldner: Secret Wars Remastered"
   - path: "symbols.yaml"

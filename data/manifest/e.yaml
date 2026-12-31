@@ -13482,6 +13482,11 @@ Energy Shock:
     id: 965120
 "Enforcer: Police Crime Action":
   files:
+    "<home>/AppData/LocalLow/OdinGameStudio/Enforcer/DATA_Config/pcconfig.xml":
+      tags:
+        - config
+      when:
+        - os: windows
     "<home>/AppData/LocalLow/OdinGameStudio/Enforcer/DATA_Saves/PROFILE*.xml":
       tags:
         - save

@@ -21993,6 +21993,11 @@ Shadowrun Returns:
         - config
       when:
         - os: linux
+    "<home>/Library/Application Support/Harebrained Schemes/Shadowrun Hong Kong/Saves":
+      tags:
+        - save
+      when:
+        - os: mac
     "<root>/userdata/<storeUserId>/346940/remote/saves":
       tags:
         - save
@@ -22010,6 +22015,9 @@ Shadowrun Returns:
       - 1234611193
       - 1439900139
       - 1440061546
+    lutris: shadowrun-hong-kong
+    steamExtra:
+      - 395260
   installDir:
     Shadowrun Hong Kong: {}
   launch:
