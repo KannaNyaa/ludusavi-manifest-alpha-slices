@@ -22359,6 +22359,7 @@ Higurashi When They Cry Hou - Ch.8 Matsuribayashi:
 Higurashi When They Cry Hou - Rei:
   cloud:
     gog: true
+    steam: true
   files:
     "<home>/AppData/LocalLow/MangaGamer/Higurashi When They Cry Rei/*.*":
       when:

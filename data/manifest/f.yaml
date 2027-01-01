@@ -35374,6 +35374,11 @@ Frutakia 2:
             store: steam
   steam:
     id: 755220
+Frutiger Home:
+  cloud:
+    steam: true
+  steam:
+    id: 3935530
 Fuck Putin:
   cloud:
     steam: true

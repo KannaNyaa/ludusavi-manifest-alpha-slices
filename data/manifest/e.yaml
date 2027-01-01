@@ -8667,6 +8667,12 @@ Elite Escape:
 "Elite Warriors: Vietnam":
   cloud:
     gog: true
+  files:
+    "<base>/Saves":
+      tags:
+        - save
+      when:
+        - os: windows
   gog:
     id: 1663498890
   id:
@@ -13957,6 +13963,9 @@ Enshrouded:
         - save
       when:
         - store: steam
+  id:
+    steamExtra:
+      - 4951850
   installDir:
     Enshrouded: {}
   launch:

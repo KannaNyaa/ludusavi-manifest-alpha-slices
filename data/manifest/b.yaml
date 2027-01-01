@@ -22027,6 +22027,8 @@ Bionic Commando Rearmed:
         - save
       when:
         - os: windows
+  id:
+    lutris: bionic-commando-rearmed
   installDir:
     Bionic Commando Rearmed: {}
   launch:
@@ -30171,6 +30173,8 @@ Blood:
   steam:
     id: 413710
 "Blood 'n Bikinis":
+  cloud:
+    steam: true
   files:
     "<winAppData>/BnB_Saves/*.*":
       when:

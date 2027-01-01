@@ -13433,21 +13433,30 @@ Werewolf Voice - Party Game:
     gog: true
     steam: true
   files:
-    "<home>/.config/unity3d/Different Tales/Purgatory/Saves/*.json":
+    "<home>/.config/unity3d/Different Tales/Purgatory/Saves":
+      tags:
+        - save
       when:
         - os: linux
-          store: steam
-    "<home>/AppData/LocalLow/Different Tales/Purgatory/Saves/*.json":
+    "<home>/AppData/LocalLow/Different Tales/Purgatory/Saves":
+      tags:
+        - save
       when:
         - os: windows
-          store: steam
-    "<home>/Library/Application Support/Different Tales/Purgatory/Saves/*.json":
+    "<home>/Library/Application Support/Different Tales/Purgatory/Saves":
+      tags:
+        - save
       when:
-        - store: steam
+        - os: mac
   gog:
     id: 1235178901
   id:
+    gogExtra:
+      - 1144409819
+      - 1376044607
     lutris: werewolf-the-apocalypse-purgatory
+    steamExtra:
+      - 2821430
   installDir:
     Purgatory: {}
   launch:

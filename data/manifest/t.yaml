@@ -8761,7 +8761,37 @@ Team Fortress 2:
   cloud:
     steam: true
   files:
+    "<base>/tf/*.dem":
+      tags:
+        - save
+      when:
+        - store: steam
+    "<base>/tf/*config.vdf":
+      tags:
+        - config
+      when:
+        - store: steam
     "<base>/tf/cfg":
+      tags:
+        - config
+      when:
+        - store: steam
+    "<base>/tf/demos":
+      tags:
+        - save
+      when:
+        - store: steam
+    "<base>/tf/replay":
+      tags:
+        - save
+      when:
+        - store: steam
+    "<base>/tf/trainingprogress.txt":
+      tags:
+        - save
+      when:
+        - store: steam
+    "<root>/userdata/<storeUserId>/440/remote":
       tags:
         - config
       when:
@@ -8799,6 +8829,10 @@ Team Fortress 2:
           - bit: 64
             os: windows
             store: steam
+  registry:
+    HKEY_CURRENT_USER/Software/Valve/Source/tf/Settings:
+      tags:
+        - config
   steam:
     id: 440
 Team Fortress 2 Classic:
@@ -75159,6 +75193,8 @@ Tombo Breaker VR:
   steam:
     id: 778270
 Tomboys Need Love Too!:
+  cloud:
+    steam: true
   files:
     "<base>/game/saves":
       when:
@@ -78715,6 +78751,46 @@ Touhou Blooming Chaos 2:
             store: steam
   steam:
     id: 1260810
+Touhou Blooming Soul:
+  cloud:
+    steam: true
+  files:
+    "<home>/AppData/LocalLow/Epicomic/Touhou Blooming Soul/SaveData/*.fow":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<home>/AppData/LocalLow/Epicomic/Touhou Blooming Soul/SaveData/*.json":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<home>/AppData/LocalLow/Epicomic/Touhou Blooming Soul/SaveData/*.save":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<home>/AppData/LocalLow/Epicomic/Touhou Blooming Soul/SaveData/SettingData":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<home>/Library/Application Support/Epicomic/Touhou Blooming Soul/SaveData/*.fow":
+      tags:
+        - save
+      when:
+        - os: mac
+    "<home>/Library/Application Support/Epicomic/Touhou Blooming Soul/SaveData/*.save":
+      tags:
+        - save
+      when:
+        - os: mac
+  id:
+    lutris: touhou-blooming-soul
+    steamExtra:
+      - 4261310
+  steam:
+    id: 1970030
 Touhou Chaos of Black Loong:
   files:
     "<winAppData>/lonhong/DFLYT":
@@ -92264,6 +92340,8 @@ Tsun-Tsun VR:
   steam:
     id: 867090
 Tsundere Idol:
+  cloud:
+    steam: true
   installDir:
     TsundereIdol: {}
   launch:

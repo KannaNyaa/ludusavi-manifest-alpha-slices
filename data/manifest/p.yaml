@@ -36629,6 +36629,8 @@ Project OutFox:
   steam:
     id: 1751820
 Project P.I.T.T.:
+  cloud:
+    steam: true
   files:
     "<home>/.local/share/godot/app_userdata/Project P.I.T.T":
       tags:
@@ -39829,6 +39831,8 @@ Pulut Adventure:
   steam:
     id: 385220
 Pummel Party:
+  cloud:
+    steam: true
   files:
     "<home>/AppData/LocalLow/Rebuilt Games/Pummel Party":
       tags:

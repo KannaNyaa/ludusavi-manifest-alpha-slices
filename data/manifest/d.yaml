@@ -11470,6 +11470,8 @@ Dead Island 2:
   steam:
     id: 222900
 "Dead Island: Retro Revenge":
+  cloud:
+    steam: true
   id:
     lutris: dead-island-retro-revenge
   installDir:
@@ -13578,6 +13580,10 @@ Deadlock:
         - store: steam
   id:
     lutris: deadlock--2
+  registry:
+    HKEY_CURRENT_USER/Software/Valve/Citadel:
+      tags:
+        - config
   steam:
     id: 1422450
 Deadlock (2016):
@@ -44909,6 +44915,9 @@ Dragon of Legends:
         - save
       when:
         - store: steam
+  id:
+    steamExtra:
+      - 2593290
   installDir:
     Dragons Dogma 2: {}
   launch:

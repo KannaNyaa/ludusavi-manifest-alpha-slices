@@ -6610,6 +6610,20 @@ Zuma:
             store: steam
   steam:
     id: 3330
+Zuma Girls:
+  files:
+    "<base>/ZuMaGirl_Data/Config.sav":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<base>/ZuMaGirl_Data/File_UserSaveData*.sav":
+      tags:
+        - save
+      when:
+        - os: windows
+  steam:
+    id: 1808780
 Zuma Legend VR:
   installDir:
     Zuma Legend VR: {}

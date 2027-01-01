@@ -3538,6 +3538,10 @@ Radiator Forever:
       - when:
           - os: windows
             store: steam
+  registry:
+    HKEY_CURRENT_USER/Software/RobertYang/RadiatorForever:
+      tags:
+        - config
   steam:
     id: 385370
 Radical Dungeon Sweeper:

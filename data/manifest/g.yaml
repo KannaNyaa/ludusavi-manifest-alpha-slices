@@ -4941,6 +4941,8 @@ Ganbatte:
   steam:
     id: 691680
 Gang Beasts:
+  cloud:
+    steam: true
   files:
     "<home>/.config/unity3d/Boneloaf/Gang Beasts":
       tags:

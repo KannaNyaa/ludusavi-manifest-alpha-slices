@@ -1199,6 +1199,8 @@ A Game About:
   steam:
     id: 927990
 A Game About Digging A Hole:
+  cloud:
+    steam: true
   files:
     "<base>/DiggingGame/Saved/Config/Windows":
       tags:
@@ -27426,7 +27428,6 @@ Am I Nima:
 Amairo Chocolate:
   cloud:
     gog: true
-    steam: true
   files:
     "<base>/UserData/*.*":
       when:
@@ -29617,7 +29618,7 @@ Among Trees:
     id: 897730
 Among Us:
   files:
-    "<home>/AppData/LocalLow/Innersloth/Among Us":
+    "<home>/AppData/LocalLow/Innersloth/Among Us/*.amogus":
       tags:
         - config
       when:
@@ -29625,6 +29626,11 @@ Among Us:
     "<home>/AppData/LocalLow/Innersloth/Among Us/playerStats3":
       tags:
         - save
+      when:
+        - os: windows
+    "<home>/AppData/LocalLow/Innersloth/Among Us/twitch":
+      tags:
+        - config
       when:
         - os: windows
     "<winLocalAppData>/Packages/Innersloth.AmongUs_fw5x688tam7rm/SystemAppData/wgs":
@@ -34748,6 +34754,11 @@ Anomaly Korea:
             store: steam
   steam:
     id: 251530
+Anomaly President:
+  cloud:
+    steam: true
+  steam:
+    id: 3156330
 Anomaly Warzone Earth:
   cloud:
     steam: true
@@ -46033,8 +46044,8 @@ Asphyxia:
       tags:
         - save
       when:
-        - os: windows
-          store: uplay
+        - store: steam
+        - store: uplay
     "<winDocuments>/Assassin's Creed III Remaster":
       tags:
         - config
