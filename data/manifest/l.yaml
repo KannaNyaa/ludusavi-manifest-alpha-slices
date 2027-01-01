@@ -2010,20 +2010,24 @@ Laika 2.0:
             store: steam
   steam:
     id: 675140
-"Laika: Aged through Blood":
+"Laika: Aged Through Blood":
   cloud:
     gog: true
     steam: true
   files:
     "<home>/AppData/LocalLow/Brainwash Gang/Laika_ Aged through Blood/saves/*.lk":
+      tags:
+        - save
       when:
         - os: windows
-          store: steam
   gog:
     id: 1111605612
   id:
     gogExtra:
       - 1508160371
+    lutris: laika-aged-through-blood
+    steamExtra:
+      - 2478170
   installDir:
     Laika - Aged Through Blood: {}
   launch:

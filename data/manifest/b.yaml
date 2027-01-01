@@ -49263,10 +49263,28 @@ Butcher:
   steam:
     id: 474210
 "Butcher's Creek":
+  cloud:
+    steam: true
   files:
-    "<base>/saves/*.*":
+    "<base>/saves":
+      tags:
+        - save
       when:
-        - store: steam
+        - os: windows
+    "<base>/settings.ini":
+      tags:
+        - config
+      when:
+        - os: windows
+  gog:
+    id: 2034344835
+  id:
+    gogExtra:
+      - 2095120106
+    lutris: butchers-creek
+    steamExtra:
+      - 3144590
+      - 3437740
   installDir:
     "Butcher's Creek": {}
   launch:

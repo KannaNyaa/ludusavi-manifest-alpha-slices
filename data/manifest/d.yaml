@@ -29999,6 +29999,17 @@ Dig Dog:
             store: steam
   steam:
     id: 655380
+Dig Island:
+  cloud:
+    steam: true
+  files:
+    "<winLocalAppData>/GraveLayer/Saved/SaveGames":
+      tags:
+        - save
+      when:
+        - os: windows
+  steam:
+    id: 3919360
 Dig It! - A Digger Simulator:
   installDir:
     DIG IT! - A Digger Simulator: {}
@@ -32701,39 +32712,12 @@ Discounty:
   cloud:
     steam: true
   files:
-    "<home>/AppData/LocalLow/Crinkle Cut Games/Discounty/Chapter4Save0.json":
+    "<home>/AppData/LocalLow/Crinkle Cut Games/Discounty":
+      tags:
+        - config
+        - save
       when:
-        - store: steam
-    "<home>/AppData/LocalLow/Crinkle Cut Games/Discounty/Chapter4Save1.json":
-      when:
-        - store: steam
-    "<home>/AppData/LocalLow/Crinkle Cut Games/Discounty/Chapter4Save2.json":
-      when:
-        - store: steam
-    "<home>/AppData/LocalLow/Crinkle Cut Games/Discounty/Chapter4SaveState.json":
-      when:
-        - store: steam
-    "<home>/AppData/LocalLow/Crinkle Cut Games/Discounty/Save0.json":
-      when:
-        - store: steam
-    "<home>/AppData/LocalLow/Crinkle Cut Games/Discounty/Save1.json":
-      when:
-        - store: steam
-    "<home>/AppData/LocalLow/Crinkle Cut Games/Discounty/Save2.json":
-      when:
-        - store: steam
-    "<home>/AppData/LocalLow/Crinkle Cut Games/Discounty/SaveData0.json":
-      when:
-        - store: steam
-    "<home>/AppData/LocalLow/Crinkle Cut Games/Discounty/SaveData1.json":
-      when:
-        - store: steam
-    "<home>/AppData/LocalLow/Crinkle Cut Games/Discounty/SaveData2.json":
-      when:
-        - store: steam
-    "<home>/AppData/LocalLow/Crinkle Cut Games/Discounty/synched.json":
-      when:
-        - store: steam
+        - os: windows
   gog:
     id: 1078493913
   installDir:

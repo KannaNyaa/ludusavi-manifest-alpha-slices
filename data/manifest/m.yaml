@@ -28233,6 +28233,19 @@ Minako:
           - store: steam
   steam:
     id: 861010
+"Minako: Beloved Wife in the Countryside":
+  files:
+    "<base>/Save*.rvdata2":
+      tags:
+        - save
+      when:
+        - os: windows
+  registry:
+    HKEY_CURRENT_USER/SOFTWARE/Enterbrain/RGSS3:
+      tags:
+        - config
+  steam:
+    id: 2820940
 Minami Lane:
   cloud:
     steam: true

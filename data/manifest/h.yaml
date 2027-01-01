@@ -29766,6 +29766,19 @@ Hotshot Racing:
             store: steam
   steam:
     id: 609920
+Hot“Sento Girls”and love:
+  cloud:
+    steam: true
+  files:
+    "<base>/savedata":
+      tags:
+        - save
+      when:
+        - os: windows
+  gog:
+    id: 1597557981
+  steam:
+    id: 1934180
 Houdini Redux:
   installDir:
     Houdini Redux: {}
