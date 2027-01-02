@@ -3121,6 +3121,7 @@ IXION:
   gog:
     id: 2014295976
   id:
+    lutris: ixion--1
     steamExtra:
       - 1869380
       - 2115940
@@ -4600,6 +4601,32 @@ Idol Showdown:
         - config
   steam:
     id: 1742020
+IdolDays:
+  files:
+    "<base>/savedata/save*.dat":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<base>/savedata/save*.png":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<base>/savedata/saveg.dat":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<base>/savedata/system.dat":
+      tags:
+        - config
+      when:
+        - os: windows
+  gog:
+    id: 1527570882
+  steam:
+    id: 1576130
 Idols of Ash:
   installDir:
     IdolsOfAsh: {}

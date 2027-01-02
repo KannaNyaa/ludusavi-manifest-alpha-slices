@@ -41601,6 +41601,25 @@ Breakout (2000):
     HKEY_LOCAL_MACHINE/SOFTWARE/WOW6432Node/Atari/Breakout/Setup:
       tags:
         - config
+Breakout 13:
+  cloud:
+    steam: true
+  files:
+    "<root>/userdata/<storeUserId>/2095300/remote/plot.sav":
+      tags:
+        - save
+      when:
+        - store: steam
+    "<root>/userdata/<storeUserId>/2095300/remote/setting.sav":
+      tags:
+        - config
+      when:
+        - store: steam
+  id:
+    steamExtra:
+      - 2099930
+  steam:
+    id: 2095300
 Breakout Beyond:
   cloud:
     epic: true

@@ -7866,6 +7866,8 @@ Elemental War 2:
   id:
     gogExtra:
       - 1448987168
+    steamExtra:
+      - 225700
   installDir:
     Elemental Fallen Enchantress: {}
   launch:
@@ -7875,13 +7877,23 @@ Elemental War 2:
   steam:
     id: 216390
 "Elemental: Reforged":
+  cloud:
+    steam: true
   files:
-    "<winDocuments>/my games/ElementalReforged/Saves/**/*.EleSav":
+    "<winDocuments>/My Games/ElementalReforged/Saves/*.EleSav":
+      tags:
+        - save
       when:
-        - store: steam
-    "<winDocuments>/my games/ElementalReforged/Saves/Campaign/*.EleSav":
+        - os: windows
+    "<winDocuments>/My Games/ElementalReforged/Saves/Campaign/*.EleSav":
+      tags:
+        - save
       when:
-        - store: steam
+        - os: windows
+  id:
+    steamExtra:
+      - 4561820
+      - 5781360
   installDir:
     Elemental Reforged: {}
   launch:

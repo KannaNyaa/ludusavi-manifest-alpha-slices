@@ -4872,6 +4872,106 @@ Sakura Fantasy Chapter 1:
             store: steam
   steam:
     id: 375200
+Sakura Forest Girls:
+  files:
+    "<base>/game/saves/*.save":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<base>/game/saves/persistent":
+      tags:
+        - config
+        - save
+      when:
+        - os: windows
+    "<winAppData>/RenPy/SakuraForestGirls-1564659446/*.save":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<winAppData>/RenPy/SakuraForestGirls-1564659446/persistent":
+      tags:
+        - config
+        - save
+      when:
+        - os: windows
+  steam:
+    id: 1524650
+Sakura Forest Girls 2:
+  files:
+    "<base>/game/saves/*.save":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<base>/game/saves/persistent":
+      tags:
+        - config
+        - save
+      when:
+        - os: windows
+    "<home>/.renpy/SakuraForestGirls2-1564659446/*.save":
+      tags:
+        - save
+      when:
+        - os: linux
+    "<home>/.renpy/SakuraForestGirls2-1564659446/persistent":
+      tags:
+        - config
+        - save
+      when:
+        - os: linux
+    "<winAppData>/RenPy/SakuraForestGirls2-1564659446/*.save":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<winAppData>/RenPy/SakuraForestGirls2-1564659446/persistent":
+      tags:
+        - config
+        - save
+      when:
+        - os: windows
+  steam:
+    id: 1630490
+Sakura Forest Girls 3:
+  files:
+    "<base>/game/saves/*.save":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<base>/game/saves/persistent":
+      tags:
+        - config
+        - save
+      when:
+        - os: windows
+    "<home>/.renpy/SakuraForestGirls3-1564659446/*.save":
+      tags:
+        - save
+      when:
+        - os: linux
+    "<home>/.renpy/SakuraForestGirls3-1564659446/persistent":
+      tags:
+        - config
+        - save
+      when:
+        - os: linux
+    "<winAppData>/RenPy/SakuraForestGirls3-1564659446/*.save":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<winAppData>/RenPy/SakuraForestGirls3-1564659446/persistent":
+      tags:
+        - config
+        - save
+      when:
+        - os: windows
+  steam:
+    id: 1665210
 Sakura Fox Adventure:
   installDir:
     Sakura Fox Adventure: {}
@@ -4941,6 +5041,45 @@ Sakura Gozen:
           - store: steam
   steam:
     id: 3800850
+Sakura Gym Girls:
+  files:
+    "<base>/game/saves/*.save":
+      tags:
+        - save
+      when:
+        - os: windows
+        - os: linux
+    "<base>/game/saves/persistent":
+      tags:
+        - config
+        - save
+      when:
+        - os: windows
+        - os: linux
+    "<home>/.renpy/SakuraGymGirls-1564659446/*.save":
+      tags:
+        - save
+      when:
+        - os: linux
+    "<home>/.renpy/SakuraGymGirls-1564659446/persistent":
+      tags:
+        - config
+        - save
+      when:
+        - os: linux
+    "<winAppData>/RenPy/SakuraGymGirls-1564659446/*.save":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<winAppData>/RenPy/SakuraGymGirls-1564659446/persistent":
+      tags:
+        - config
+        - save
+      when:
+        - os: windows
+  steam:
+    id: 2017640
 Sakura Knight:
   installDir:
     SakuraKnight: {}

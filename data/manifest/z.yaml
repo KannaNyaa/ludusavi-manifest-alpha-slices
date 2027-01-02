@@ -5763,6 +5763,20 @@ Zone 22:
             store: steam
   steam:
     id: 321390
+Zone 66:
+  files:
+    "<base>/HIGHS.Z66":
+      tags:
+        - save
+      when:
+        - os: dos
+    "<base>/PREFS.Z66":
+      tags:
+        - config
+      when:
+        - os: dos
+  id:
+    lutris: zone-66
 Zone Anomaly:
   steam:
     id: 979830

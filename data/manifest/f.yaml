@@ -16929,6 +16929,51 @@ Finding Paradise:
             store: steam
   steam:
     id: 337340
+"Finding Paradise (16:9 remaster)":
+  cloud:
+    steam: true
+  files:
+    "<home>/AppData/LocalLow/Serenity Forge/Finding Paradise/Savegame?.dat":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<home>/AppData/LocalLow/Serenity Forge/Finding Paradise/UserSettings.dat":
+      tags:
+        - config
+      when:
+        - os: windows
+  id:
+    steamExtra:
+      - 770780
+      - 1028530
+  installDir:
+    Finding Paradise: {}
+  launch:
+    "<base>/Finding Paradise/Finding Paradise.exe":
+      - when:
+          - os: windows
+            store: steam
+        workingDir: "<base>/Finding Paradise"
+    "<base>/FindingParadise.app/Contents/MacOS/steamshim_parent":
+      - arguments: FindingParadise.app/Contents/MacOS/mkxp
+        when:
+          - os: mac
+            store: steam
+    "<base>/steamshim/parent.amd64":
+      - arguments: "./FindingParadise.amd64"
+        when:
+          - bit: 64
+            os: linux
+            store: steam
+    "<base>/steamshim/parent.x86":
+      - arguments: "./FindingParadise.x86"
+        when:
+          - bit: 32
+            os: linux
+            store: steam
+  steam:
+    id: 337340
 Finding Teddy:
   installDir:
     FindingTeddy: {}
@@ -34667,6 +34712,8 @@ Frostage:
         - save
       when:
         - os: windows
+  id:
+    lutris: frostbite-deadly-climate
   installDir:
     FROSTBITE Deadly Climate: {}
   launch:

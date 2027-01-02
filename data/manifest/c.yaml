@@ -10741,6 +10741,12 @@ Castle of no Escape 2:
 Castle of the Winds (2026):
   cloud:
     steam: true
+  files:
+    "<base>/Saves/*.cwg":
+      tags:
+        - save
+      when:
+        - os: windows
   steam:
     id: 4313160
 Castle on the Coast:
@@ -19400,6 +19406,9 @@ Child of the Wind:
     Child of the Wind: {}
   steam:
     id: 490040
+Childhood Friends:
+  steam:
+    id: 1549160
 Children of Apollo:
   installDir:
     Children of Apollo: {}
@@ -46091,6 +46100,8 @@ Crash Time 2:
         - save
       when:
         - os: windows
+  id:
+    lutris: crash-time-ii
   installDir:
     Crash Time II: {}
   launch:

@@ -3874,6 +3874,14 @@ Office lovers:
             store: steam
   steam:
     id: 649730
+Officescape:
+  registry:
+    HKEY_CURRENT_USER/Software/b3boys/OFFICESCAPE:
+      tags:
+        - config
+        - save
+  steam:
+    id: 1678960
 Offroad Mania:
   installDir:
     Offroad Mania: {}

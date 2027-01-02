@@ -11520,6 +11520,22 @@ Lessaria:
 Lessons learned:
   steam:
     id: 918030
+Lessons with Chii-chan:
+  files:
+    "<winDocuments>/orcsoft/lessons with chii-chan":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<winDocuments>/orcsoft/lessons with chii-chan/datasc.ksd":
+      tags:
+        - config
+      when:
+        - os: windows
+  gog:
+    id: 1424863008
+  steam:
+    id: 1217570
 Let Hawaii Happen VR:
   installDir:
     Let Hawaii Happen VR: {}
@@ -26410,6 +26426,22 @@ Lovecraft Tales:
 Loveless cat:
   steam:
     id: 946190
+Lovelorn SanatoriumⅠ:
+  files:
+    "<home>/AppData/LocalLow/DSGame/Lovelorn Sanatorium Ⅰ/SaveData":
+      tags:
+        - save
+      when:
+        - os: windows
+  id:
+    steamExtra:
+      - 2126820
+  registry:
+    HKEY_CURRENT_USER/Software/DSGame/Lovelorn Sanatorium Ⅰ:
+      tags:
+        - config
+  steam:
+    id: 2078780
 Lovely Crush:
   installDir:
     Lovely Crush: {}

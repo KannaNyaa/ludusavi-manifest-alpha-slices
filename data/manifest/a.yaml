@@ -5436,6 +5436,8 @@ A.W.O.L.:
       when:
         - os: windows
         - os: linux
+  id:
+    lutris: awol
   installDir:
     AWOL: {}
   launch:
@@ -24835,6 +24837,20 @@ Alisa:
         - config
   steam:
     id: 1335530
+Alisa Quest:
+  files:
+    "<base>/www/save/file*.rpgsave":
+      tags:
+        - save
+      when:
+        - os: windows
+    "<base>/www/save/global.rpgsave":
+      tags:
+        - save
+      when:
+        - os: windows
+  steam:
+    id: 1148360
 "Alisa: The Parting":
   steam:
     id: 3547910
@@ -27443,6 +27459,9 @@ Amairo Chocolate:
             store: steam
   steam:
     id: 1238680
+Amairo Chocolate 2:
+  steam:
+    id: 2022290
 Amalgam:
   files:
     "<base>/amalgam/cfg/config.cfg":

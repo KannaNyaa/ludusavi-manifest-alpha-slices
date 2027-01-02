@@ -37612,6 +37612,7 @@ Rugby League Live 3:
         - os: windows
           store: steam
   id:
+    lutris: rugby-league-live-3
     steamExtra:
       - 312930
   installDir:
@@ -37631,6 +37632,8 @@ Rugby League Live 4:
       when:
         - os: windows
           store: steam
+  id:
+    lutris: rugby-league-live-4
   installDir:
     Rugby League Live 4: {}
   launch:

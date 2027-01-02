@@ -29480,22 +29480,12 @@ The Final Take:
     id: 400510
 The Finals:
   files:
-    "<winLocalAppData>/Discovery/Saved/Config/WindowsClient":
+    "<winLocalAppData>/Discovery/Saved":
       tags:
         - config
       when:
         - os: windows
-    "<winLocalAppData>/Discovery/Saved/SaveGames":
-      tags:
-        - config
-      when:
-        - os: windows
-    "<winLocalAppData>/Discovery_Entrophy/Saved/Config/WindowsClient":
-      tags:
-        - config
-      when:
-        - os: windows
-    "<winLocalAppData>/Discovery_Entrophy/Saved/SaveGames":
+    "<winLocalAppData>/Discovery_Entrophy/Saved":
       tags:
         - config
       when:
@@ -45817,6 +45807,20 @@ The Neverhood:
     HKEY_LOCAL_MACHINE/SOFTWARE/DreamWorks Interactive/Neverhood/Saved Games:
       tags:
         - save
+The New Adventures of Zak McKracken:
+  files:
+    "<base>/acsetup.cfg":
+      tags:
+        - config
+      when:
+        - os: windows
+    "<base>/agssave.*":
+      tags:
+        - save
+      when:
+        - os: windows
+  id:
+    lutris: the-new-adventures-of-zak-mckracken
 The New Adventures of the Time Machine:
   files:
     "<base>/Save":

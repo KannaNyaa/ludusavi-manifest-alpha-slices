@@ -4115,6 +4115,8 @@ Ys Seven:
         - os: windows
   gog:
     id: 1344324173
+  id:
+    lutris: ys-seven
   installDir:
     Ys SEVEN: {}
   launch:
